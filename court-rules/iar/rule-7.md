@@ -1,0 +1,7 @@
+# Rule 7. Substitution of party Upon the death or disability of a party to a proceeding governed by these rules, or upon the assignment, transfer, or the accession to the interest or office of party to a proceeding governed by these rules by another person, the representative, or successor in interest of such party shall file a notification of substitution of party and serve the same on all parties to the proceeding or appeal. The substitution shall be effective unless an objection thereto is made within fourteen (14) days of service, by a motion to disallow such substitution, in the manner provided for motions under Rule 32. (Adopted March 25, 1977, effective July 1, 1977; amended April 11, 1979, effective July 1, 1979.) Printer-friendly version
+
+Upon the death or disability of a party to a proceeding governed by these rules, or upon the assignment, transfer, or the accession to the interest or office of party to a proceeding governed by these rules by another person, the representative, or successor in interest of such party shall file a notification of substitution of party and serve the same on all parties to the proceeding or appeal. The substitution shall be effective unless an objection thereto is made within fourteen (14) days of service, by a motion to disallow such substitution, in the manner provided for motions under Rule 32.
+
+(Adopted March 25, 1977, effective July 1, 1977; amended April 11, 1979, effective July 1, 1979.)
+
+Printer-friendly version
