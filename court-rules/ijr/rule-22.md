@@ -1,0 +1,7 @@
+# Rule 22. Proceedings by telephone conference or video teleconference (J.C.A.) The court may hold a hearing on the initial appearance, detention hearings, and motion hearings by telephone conference or video teleconference to which the juvenile; the juvenile's attorney, if any; the prosecuting attorney; the parent(s), guardian, or custodian, if available; and the judge are joined in one telephone conference or video teleconference. The audio of the telephone conference or video teleconference shall be recorded by the court, and the court shall cause minutes of the hearing to be prepared and filed in the action. (Rescinded and revised April 3, 1996, effective July 1, 1996; amended March 2, 2001, effective April 1, 2001.) Printer-friendly version
+
+The court may hold a hearing on the initial appearance, detention hearings, and motion hearings by telephone conference or video teleconference to which the juvenile; the juvenile's attorney, if any; the prosecuting attorney; the parent(s), guardian, or custodian, if available; and the judge are joined in one telephone conference or video teleconference. The audio of the telephone conference or video teleconference shall be recorded by the court, and the court shall cause minutes of the hearing to be prepared and filed in the action.
+
+(Rescinded and revised April 3, 1996, effective July 1, 1996; amended March 2, 2001, effective April 1, 2001.)
+
+Printer-friendly version
