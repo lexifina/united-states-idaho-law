@@ -1,0 +1,312 @@
+# 2001 Session Laws, Chapter 118 (H.B. No. 318)
+
+CHAPTER 118 
+(H.B. No. 318) 
+AN ACT 
+RELATING TO THE APPROPRIATION FOR THE DEPARTMENT OF CORRECTION; REPEAL­
+ING CHAPTER ·408, LAWS OF 2000; REPEALING SECTION 7, CHAPTER 481, 
+LAWS OF 2000; AMENDING SECTION 1, CHAPTER 394, LAWS OF 2000, TO 
+APP ROPRIATE ADDITIONAL MONEYS TO THE DEPARTMENT OF CORRECTION; AND 
+DECLARING AN EMERGENCY. 
+Be It Enacted by the Legislature of the State of Idaho: 
+SECTION 1. That Chapter 408, Laws of 2000, is hereby repealed. 
+SECTION 2. That Section 7, Chapter 481, Laws of 2000, is hereby 
+repealed. 
+SECTION 3. That Section 1, Chapter 394, Laws of 2000, be, and the 
+same is hereby amended to read as follows: 
+SECTION 1. There is hereby appropriated to the Department of Cor­
+rection the following amounts, to be expended for the designated pro­
+grams according to the designated expense classes from the listed funds 
+for the period July 1, 2000, through June 30, 2001: 
+
+410 IDAHO SESSION LAWS c. 118 2001
+FOR 
+FOR FOR FOR TRUSTEE AND 
+PERSONNEL OPERATING CAPITAL BENEFIT 
+COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL 
+I, ADMINISTRATION DIVISION: 
+FROM: 
+General 
+Fund $ 3,080,300 $ z;-H9,499 $ 240,200 $ 5,539,999 2,298,300 5,618,800 
+Parolee 
+Supervision 
+Fund 55,200 i4,-r99 100,000 i69,999 
+23,700 178,900 
+Federal Grant 
+Fund 180,500 $901,700 1,082,200 
+Miscellaneous 
+Revenue 
+Fund 50,200 7,200 57,400 
+TOTAL $ 3,185, 700 $ z,4H,890 $ 340,200 $901,700 $ 6,840,400 
+2,509,700 6,937,300 
+II, PRISONS DIVISION: 
+A. PRISONS ADMINISTRATION:
+FROM:
+'General
+Fund $ 806,200 $ 3;-8-r3,999 $ 4,689,i99 
+4,574,800 5,381,000 
+Miscellaneous 
+Revenue 
+Fund 48,500 99,200 147,700 
+Federal Grant 
+Fund 999,699 999,699 
+l.2!!:Q.fiQQ 1.,!iQ.fiQQ 
+TOTAL $ 854,700 $ 4,963,-100 $ 5,8f8,406 
+5,914,600 6,769,300 
+B, IDAHO STATE CORRECTIONAL INSTITUTION - BOISE: 
+FROM: 
+General 
+Fund $14,850,000 $ 2,435,500 $ 120,700 $ 17,406,200 Penitentiary 
+Endowment Fund 1,193,900 158,700 1,352,600 
+Federal Grant 
+Fund 7,000 7,000 
+Miscellaneous 
+Revenue 
+Fund 279,000 70,300 44,400 393,700 
+TOTAL $15,129,000 � 3,706,700 $ 323,800 $ 19,159,500 
+C, IDAHO CORRECTIONAL INSTITUTION - OROFINO: 
+FROM: 
+General 
+Fund $ 4,421,200 $ 1,303,100 $ 164,400 $ 5,888,700 
+Inmate Labor 
+Fund 35i;-899 341,300 59,300 -r5z,400 538,800 939,400 
+
+c. 118 2001 IDAHO SESSION LAWS 
+FOR 
+PERSONNEL 
+COSTS 
+FOR 
+OPERATING 
+EXPENDITURES 
+FOR 
+CAPITAL 
+OUTLAY 
+Miscellaneous 
+Revenue 
+Fund 
+TOTAL 
+85,400 31,800 16,500 
+$ 4,858,499 $ 1,676,200 $ 240,200 
+5,045,400 
+FOR 
+TRUSTEE AND 
+BENEFIT 
+PAYMENTS 
+D. NORTH IDAHO CORRECTIONAL INSTITUTION - COTTONWOOD:
+FROM:
+General
+Fund $ 2,019,700 $ 803,600 $ 130,500 
+Miscellaneous 
+Revenue 
+Fund 37,600 118,200 9,100 
+TOTAL $ 2,057,300 $ 921,800 $ 139,600 
+E. SOUTH IDAHO CORRECTIONAL INSTITUTION - BOISE:
+FROM:
+General
+Fund $ 4,i53,499 $ i,496,699 $ 228,100 
+3,861,700 
+Inmate Labor 
+1,204,100 81,800 
+Fund 703,300 
+Miscellaneous 
+Revenue 
+400,200 
+Fund 43,699 34,999 
+69,000 
+� � 19,300 
+TOTAL $ 4,900,300 $ i,93i,"t00 $ 3!6,400 
+4,614,600 1,645,200 170,100 
+F. IDAHO MAXIMUM SECURITY INSTITUTION - BOISE:
+FROM:
+General
+Fund $ 6,572,900 $ 1,735,500 $
+Miscellaneous 
+Revenue 
+Fund 39,100 53,600 
+TOTAL $ 6,612,000 $ 1,789,100 $ 
+G. ST. ANTHONY WORK CAMP:
+FROM:
+General
+Fund $ 1,346,900 $
+Inmate Labor
+Fund 3zz,799 
+382,700 
+Miscellaneous 
+222,600 $
+464,399 
+564,300 
+87,100 
+19,800 
+106,900 
+23,000 
+79,599 
+119,500 
+Revenue 
+Fund 
+TOTAL 
+6,200 3,700 
+$ f,669,600 A$�-,,6"""'9,.-3-'--,,frr9""9 $ fe6,299 
+1,729,600 793,100 146,200 
+H. POCATELLO WOMEN'S CORRECTIONAL CENTER:
+FROM:
+General
+Fund $ 2,862,300 $ 937,000 $ 38,500 
+411 
+TOTAL 
+133, 700 
+$ 6,774,899 
+6,961,800 
+$ 2,953,800 
+164,900 
+$ 3,118,700 
+$ 5,878,i99 
+5,147,600 
+1,172,500 
+97,899 
+1,H,a,400 
+6,429,900 
+$ 8,395,500 
+112,500 
+$ 8,508,000 
+$ 1,592,500 
+866,599 
+1,066,500 
+9,900 
+$ 2,468,909 
+2,668,900 
+$ 3,837,800 
+
+412 IDAHO SESSION LAWS 
+FOR 
+PERSONNEL 
+COSTS 
+Federal Grant 
+Fund 
+Inmate Labor 
+Fund 178,900 
+Miscellaneous 
+FOR 
+OPERATING 
+EXPENDITURES 
+5z,300 
+83,900 
+21,000 
+Revenue 
+Fund 
+TOTAL 
+153,200 14,800 
+DIVISION 
+$ 3,194,400 $ f,025,fee $ 
+1,056,700 
+FOR 
+CAPITAL 
+OUTLAY 
+61,900 
+8,600 
+109,000 
+TOTAL $39,zT5,T00 $i6,T0T,400 $i,34z,i00 
+39,237,000 17,503,400 1,235,800 
+III •. INSTITUTIONAL SUPPORT: 
+FROM: 
+General 
+Fund $ 1,913,200 $ 9,04z,i00 $ 
+Federal Grant 
+Fund 669,500 
+Miscellaneous 
+9,542,100 
+783,000 
+66,000 
+Revenue 
+Fund 
+TOTAL $ 2,582,700 $ 9,89f,f99 $ 
+10,391,100 
+IV. FIELD AND COMMUNITY SERVICES:
+FROM:
+General
+Fund $11,132,800 $ 886,300 
+Parolee 
+Supervision 
+Fund 1,552,600 
+Inmate Labor 
+695,000 
+2,700 
+2,100 
+Fund 135,800 1,473,100 $ 518,700 
+Miscellaneous 
+Revenue 
+Fund 20,400 
+TOTAL $12,821,200 $ 3,074,800 $ 518,700 
+V. PRIVATELY-OPERATED STATE PRISON:
+FROM:
+General
+Fund $iz,403,i00 $ 813,500 
+14,623,500 
+VI. COMMISSION FOR PARDONS AND PAROLE:
+FROM:
+General
+Fund $ 847,200 $ 219,700 $ 5,700 
+FOR 
+TRUSTEE AND 
+BENEFIT 
+PAYMENTS 
+c. 118 2001
+TOTAL 
+5z,300 
+83,900 
+261,800 
+176,600 
+$ li,328,599 
+4,360,100 
+$ 5T,3z5,z00 
+57,976,200 
+$ !0,958,000 
+11,458,000 
+1,452,500 
+66,000 
+$ H,�6,500 
+12,976,500 
+$ 12,019,100 
+2,247,600 
+2,127,600 
+20,400 
+$ 16,414,700 
+$ B,zi6,600 
+15,437,000 
+$ 1,072,600 
+
+c. 119 2001
+FOR 
+PERSONNEL 
+COSTS 
+Miscellaneous 
+Revenue 
+Fund 
+IDAHO SESSION LAWS 
+FOR 
+OPERATING 
+EXPENDITURES 
+20,000 
+FOR 
+CAPITAL 
+OUTLAY 
+TOTAL $ 847,200 $ 239,700 $ 5,700 
+GRAND 
+TOTAL $58,-rH-;500 
+58,673,800 
+$44,-rza,900 $3,022,900 
+48,342,200 2,916,600 
+FOR 
+TRUSTEE AND 
+BENEFIT 
+PAYMENTS 
+$901,700 
+413 
+TOTAL 
+20,000 
+$ 1,092,600 
+$i9-r-;366-,999 
+110,834,300 
+SECTION 4. An emergency existing therefor, which emergency is 
+hereby declared to exist, this act shall be in full force and effect on 
+and after its passage and approval. 
+Approved March 22, 2001.
