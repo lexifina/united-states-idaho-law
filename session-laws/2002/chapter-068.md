@@ -1,0 +1,891 @@
+# 2002 Session Laws, Chapter 68 (S.B. No. 1471)
+
+CHAPTER 68 
+(S.B. No. 1471) 
+AN ACT 
+RELATING TO APPROPRIATIONS; PROVIDING LEGISLATIVE INTENT; TO PROVIDE A 
+REDUCTION IN THE APPROPRIATIONS TO THE VARIOUS STATE AGENCIES, 
+INSTITUTIONS AND ENTITIES, FOR FISCAL YEAR 2002; PROVIDING THAT THE 
+PRESIDENT PRO TEMPORE OF THE SENATE AND THE SPEAKER OF THE HOUSE OF 
+REPRESENTATIVES SHALL DIRECT THE STATE CONTROLLER TO REDUCE THE 
+FUNDS TRANSFER TO THE LEGISLATIVE FUND; AND DECLARING AN EMERGENCY. 
+Be It Enacted by the Legislature of the State of Idaho: 
+SECTION 1. LEGISLATIVE INTENT. The January 2002 revised General 
+Fund revenue estimates indicate that sufficient revenues will not be 
+available to meet the fiscal year 2002 appropriations authorized by the 
+Legislature. Section 11, Article VII, of the Constitution of the State 
+of Idaho provides that: "No appropriation shall be made, nor any expen­
+diture authorized, by the legislature, whereby the expenditure of the 
+state during any fiscal year shall exceed the total tax then provided 
+for by law, and applicable to such appropriation or expenditure ••• ". 
+Therefore, the Legislature finds it necessary to reduce agency appropri­
+ations to balance general fund expenditures with anticipated revenues 
+for the current fiscal year. 
+SECTION 2. Notwithstanding any other provision of law to the con­
+trary, the appropriation of moneys made in the following sections of the 
+following chapters, Laws of 2001, is hereby reduced by the following 
+amounts from the designated programs according to the designated expense 
+classes from the General Fund for the period July 1, 2001, through June 
+30, 2002: 
+(1) SECTION 1, CHAPTER 236
+BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO
+AGRICULTURAL RESEARCH AND COOPERATIVE EXTENSION SERVICE:
+FOR:
+Lump Sum
+(2) SECTION 1, CHAPTER 314
+$ 755,900 
+STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO
+BOISE STATE UNIVERSITY, IDAHO STATE UNIVERSITY, LEWIS-CLARK STATE
+COLLEGE, THE UNIVERSITY OF IDAHO, AND THE OFFICE OF THE STATE BOARD OF
+EDUCATION:
+FOR:
+Lump Sum $ 7,078,200
+
+140 IDAHO SESSION LAWS c. 68 2002
+(3) SECTION 1, CHAPTER 364
+STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY
+OF IDAHO
+ENDOWMENT LAND EXCHANGE:
+FOR:
+Lump Sum 
+(4) SECTION 1, CHAPTER 391
+STATE BOARD OF EDUCATION
+COMMUNITY COLLEGE SUPPORT:
+FOR:
+Trustee and Benefit Payments
+(5) SECTION 1, CHAPTER 266
+STATE BOARD OF EDUCATION
+IDAHO SCHOOL FOR THE DEAF AND BLIND:
+FOR:
+Lump Sum
+(6) SECTION 1, CHAPTER 310
+STATE BOARD OF EDUCATION
+OFFICE OF THE STATE BOARD OF EDUCATION:
+FOR:
+Personnel Costs
+Operating Expenditures
+Trustee and Benefit Payments
+TOTAL 
+(7) SECTION 1, CHAPTER 237
+$ 15,000 
+$ 617,400 
+$ 184,300 
+$ 
+$ 
+55,700 
+39,500 
+4,000 
+99,200 
+BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO AND THE STATE BOARD OF EDUCATION
+HEALTH EDUCATION PROGRAMS
+(a) WOI VETERINARY EDUCATION:
+FOR:
+Personnel Costs $ 40,200 
+Capital Outlay 20,200 
+SUBTOTAL $ 60,400 
+{b) WWAMI MEDICAL EDUCATION: 
+FOR: 
+Personnel Costs $ 102,000 
+Capital Outlay 10,500 
+SUBTOTAL $ 112,500 
+(c) IDEP DENTAL EDUCATION:
+FOR:
+Personnel Costs $ 5,600 
+Capital Outlay 2,600 
+Trustee and Benefit Payments 20,800 
+SUBTOTAL $ 29,000 
+(d) WICHE AND UNIVERSITY OF UTAH MEDICAL EDUCATION:
+FOR:
+Trustee and Benefit Payments $ 16,100 
+
+c. 68 2002 IDAHO SESSION LAWS 141 
+(e) FAMILY PRACTICE RESIDENCIES:
+FOR:
+Operating Expenditures $ 18,800 
+Capital Outlay 1,500 
+Trustee and Benefit Payments 202200 SUBTOTAL $ 40,500 
+TOTAL $ 258,500 
+(8) SECTION 1, CHAPTER 293
+STATE BOARD OF EDUCATION
+IDAHO STATE HISTORICAL SOCIETY
+(a) HISTORIC PRESERVATION AND EDUCATION:
+FOR:
+Personnel Costs $ 24,800 
+Operating Expenditures 8,000 
+Capital Outlay 29 2800 SUBTOTAL $ 62,600 
+(b) HISTORIC SITE MAINTENANCE AND INTERPRETATION:
+FOR:
+Operating Expenditures $ 34,500 
+TOTAL $ 97,100 
+(9) SECTION 1, CHAPTER 265
+STATE BOARD OF EDUCATION
+STATE LIBRARY BOARD:
+FOR:
+Personnel Costs $ 84,800 
+Operating Expenditures 332000 TOTAL $ 117,800 
+(10) SECTION 1, CHAPTER 360
+STATE BOARD FOR PROFESSIONAL-TECHNICAL EDUCATION
+DIVISION OF PROFESSIONAL-TECHNICAL EDUCATION
+(a) STATE LEADERSHIP AND TECHNICAL ASSISTANCE:
+FOR:
+Personnel Costs $ 45,700 Capital Outlay 37 2300 SUBTOTAL $ 83,000 
+(b) GENERAL PROGRAMS:
+FOR:
+Trustee and Benefit Payments $ 333,400 
+(c) POSTSECONDARY PROGRAMS:
+FOR:
+Lump Sum $ 1,007,400 
+TOTAL $ 1,423,800 
+
+142 IDAHO SESSION LAWS 
+(11) SECTION 1, CHAPTER 306
+STATE BOARD OF EDUCATION
+IDAHO EDUCATIONAL PUBLIC BROADCASTING SYSTEM:
+FOR:
+Person nel Costs
+Operating Expenditures
+Capital Outlay
+TOTAL 
+(12) SECTION 1 AND SECTION 2, CHAPTER 359
+PUBLIC SCHOOLS:
+FOR:
+Lump Sum
+(13) SECTION 1, CHAPTER 311
+c. 68 2002
+$ 16,800 
+49,000 
+251,700 
+$ 317,500 
+$23,324,200 
+BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO AND THE STATE BOARD OF EDUCATION
+SPECIAL PROGRAMS
+(a) FOREST UTILIZATION RESEARCH:
+FOR:
+Person nel Costs
+Operating Expenditures
+SUBTOTAL 
+(b) IDAHO GEOLOGICAL SURVEY:
+FOR:
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(c) SCHOLARSHIPS AND GRANTS:
+FOR:
+Trustee and Benefit Payments
+(d) IDAHO MUSEUM OF NATURAL HISTORY:
+FOR:
+Capital Outlay
+(e) IDAHO SMALL BUSINESS DEVELOPMENT CENTERS:
+FOR:
+Trustee and Benefit Payments
+(f) IDAHO COUNCIL FOR ECONOMIC EDUCATION:
+FOR:
+Trustee and Benefit Payments
+TOTAL 
+(14) SECTION 1, CHAPTER 17
+STATE BOARD OF EDUCATION
+SPECIAL PROGRAMS
+SCHOLARSHIPS AND GRANTS:
+FOR:
+Trustee and Benefit Payments
+$ 17,7 00 
+6,700 
+$ 24,400 
+$ 26,000 
+7,300 
+$ 33,300 
+$ 88,900 
+$ 22,400 
+$ 18,800 
+$ 2,200 
+$ 190,000 
+$ 158,000 
+
+c. 68 2002 IDAHO SESSION LAWS 
+(15) SECTION 1, CHAPTER 320
+SUPERINTENDENT OF PUBLIC INSTRUCTION/STATE DEPARTMENT OF
+EDUCATION:
+FOR:
+Personnel Costs
+Operating Expenditures 
+Trustee and Benefit Payments
+TOTAL 
+(16) SECTION 1, CHAPTER 341
+143 
+$ 69,500 
+96,500 
+62,800 
+$ 228,800 
+BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO AND THE STATE BOARD OF EDUCATION
+TEACHER TRAINING:
+FOR:
+Trustee and Benefit Payments 
+(17) SECTION 1, CHAPTER 312
+STATE BOARD OF EDUCATION
+DIVISION OF VOCATIONAL REHABILITATION
+(a) EPILEPSY SERVICES:
+FOR:
+Trustee and Benefit Payments
+(b) INDEPENDENT LIVING COUNCIL:
+FOR:
+Trustee and Benefit Payments
+(c) RENAL DISEASE:
+FOR:
+Trustee and Benefit Payments
+(d) VOCATIONAL REHABILITATION:
+FOR:
+Trustee and Benefit Payments
+TOTAL 
+(18) SECTION 1, CHAPTER 221
+CATAST ROPHIC HEALTH CARE COST FUND:
+FOR:
+Lump Sum
+(19) SECTION 1, CHAPTER 367
+DEPARTMENT OF HEALTH AND WELFARE
+DIVISION OF FAMILY AND COMMUNITY SERVICES
+(a) CHILDREN'S SERVICES:
+FOR:
+Personnel Costs
+Operating Expenditures
+SUBTOTAL 
+(b) DEVELOPMENTAL DISABILITIES SERVICES:
+FOR:
+Personnel Costs
+Operating Expenditures
+Trustee and Benefit Payments
+SUBTOTAL 
+$ 28,000
+$ 3,200 
+$ 3,300 
+$ 25,000 
+$ 132,600 
+$ 164,100 
+$ 400,000 
+$ 116,800 
+143,700 
+$ 260,500 
+$ 805,500 
+88,000 
+350,000 
+$ 1,243,500 
+
+144 IDAHO SESSION LAWS 
+(c) MENTAL HEALTH SERVICES:
+FOR:
+Personnel Costs
+Operating Expenditures
+Trustee and Benefit Payments
+SUBTOTAL 
+TOTAL 
+(20) SECTION 1, CHAPTER 365
+DEPARTMENT OF HEALTH AND WELFARE
+c. 68 2002
+$ 426,700 
+395,700 
+56,900 
+$ 879,300 
+$ 2,383,300 
+INDIRECT SUPPORT SERVICES AND THE INDEPENDENT COMMISSIONS AND COUNCILS
+(a) COUNCIL ON THE DEAF AND HARD OF HEARING:
+FOR:
+Operating Expenditures
+(b) DEVELOPMENTAL DISABILITIES COUNCIL:
+FOR:
+Operating Expenditures
+(c) DOMESTIC VIOLENCE COUNCIL:
+FOR:
+Personnel Costs
+(d) INDIRECT SUPPORT SERVICES:
+FOR:
+Pers onnel Costs
+Operating Expenditures
+SUBTOTAL 
+TOTAL 
+(21) SECTION 1, CHAPTER 368
+DEPARTMENT OF HEALTH AND WELFARE
+MEDICAL ASSISTANCE SERVICES:
+FOR:
+Trustee and Benefit Payments 
+(22) SECTION 1, CHAPTER 366 
+DEPARTMENT OF HEALTH AND WELFARE
+PUBLIC HEALTH SERVICES:
+FOR:
+Operating Expenditures
+(23) SECTION 1, CHAPTER 369
+DEPARTMENT OF HEALTH AND WELFARE
+SELF-RELIANCE PROGRAMS:
+FOR:
+Personnel Costs
+Operating Expenditures
+Trustee and Benefit Payments 
+TOTAL 
+(24) SECTION 1, CHAPTER 233
+PUBLIC HEALTH TRUST FUND:
+FOR:
+Lump Sum
+$ 4,200 
+$ 4,200 
+$ 400 
+$ 360,100 
+400,200 
+760,300 
+$ 769,100 
+$ 9,233,700 
+$ 659,000 
+$ 426,400 
+274,700 
+574,700 
+$ 1,275,800 
+$ 422,300 
+
+c. 68 2002 IDAHO SESSION LAWS 145 
+(25) SECTION 1, CHAPTER 210, AS AMENDED BY SECTION 2, HOUSE BILL NO. 510, AS
+ENACTED BY THE SECOND REGULAR SESSION OF THE FIFTY-SIXTH IDAHO LEGISLATURE
+DEPARTMENT OF CORRECTION
+(a) ADMINISTRATION DIVISION:
+FOR:
+Personnel Costs
+Operating Expenditures
+SUBTOTAL 
+(b) FIELD AND COMMUNITY SERVICES:
+FOR:
+Personnel Costs
+Operating Expenditures
+SUBTOTAL 
+(c) INSTITUTIONAL SUPPORT:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(d) PRISONS ADMINISTRATION:
+FOR:
+Personnel Costs
+Operating Expenditures
+SUBTOTAL 
+(e) IDAHO STATE CORRECTIONAL INSTITUTION - BOISE:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(f) IDAHO CORRECTIONAL INSTITUTION - OROFINO:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(g) NORTH IDAHO CORRECTIONAL INSTITUTION - COTTONWOOD:FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(h) SOUTH .IDAHO CORRECTIONAL INSTITUTION - BOISE:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(i) IDAHO MAXIMUM SECURITY INSTITUTION - BOISE:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+$ 11,000 
+1202400 
+$ 137,400 
+$ 296,100 
+1662600 
+$462,700 
+$ 184,900 
+279,600 
+6 2300 
+$ 470,800 
+$ 4,000 
+114 2300 
+$ 118,300 
+$ 287,500 
+408,700 
+632400 
+$ 759,600 
+$ 25,600 
+117 ,800 
+962800 
+$ 240,200 
+$ 59,200 
+81,700 
+58 2700 
+$ 199,600 
+$ 69,500 
+345,300 
+762900 
+$ 491,700 
+$ 105,200 
+193,200 
+282800 
+$ 327,200 
+
+146 IDAHO SESSION LAWS 
+(j) ST. ANTHONY WORK CAMP:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(k) POCATELLO WOMEN'S CORRECTIONAL CENTER:
+FOR:
+Personnel Costs
+Operating Expenditures
+Capital Outlay
+SUBTOTAL 
+(1) PRIVATELY-OPERATED STATE PRISON:
+FOR:
+Operating Expenditures
+(m) COMMISSION FOR PARDONS AND PAROLE:
+FOR:
+Operating Expenditures
+TOTAL 
+(26) SECTION 1, CHAPTER 229
+SUPREME COURT
+(a) SUPREME COURT:
+FOR:
+Lump Sum
+(b) LAW LIBRARY:
+FOR:
+Lump Sum
+(c) DISTRICT COURTS:
+FOR:
+Lump Sum
+(d) MAGISTRATES DIVISION:
+FOR:
+Lump Sum
+(e) JUDICIAL COUNCIL:
+FOR:
+Lump Sum
+(f) COURT OF APPEALS:
+FOR:
+Lump Sum
+(g) GUARDIAN AD LITEM ACCOUNT:
+FOR:
+Lump Sum
+(h) SNAKE RIVER BASIN ADJUDICATION:
+FOR:
+Lump Sum
+TOTAL 
+c. 68 2002
+$ 7 ,400 
+78,400 
+23,900 
+$ 109,700 
+$ 107,400 
+88,500 
+81,400 
+$ 277,300 
+$ 899,200 
+$ 24,600 
+$ 4,518,300 
+$ 43, 700 
+$ 35,000 
+$ 337,900 
+$ 322,600 
+$ 4,000 
+$ 26,000 
+$ 13,800 
+$ 4,000 
+$ 787,000 
+
+c. 68 2002 IDAHO SESSION LAWS 
+(27} SECTION 1, CHAPTER 379 
+DEPARTMENT OF JUVENILE CORRECTIONS 
+(a) ADMINISTRATION:
+FOR:
+Personnel Costs
+Operating Expenditures
+SUBTOTAL 
+(b) COMMUNITY SERVICES:
+FOR:
+Personnel Costs
+Operating Expenditures
+SUBTOTAL 
+(c) INSTITUTIONS:
+FOR:
+Personnel Costs
+Operating Expenditures
+Trustee and Benefit Payments
+SUBTOTAL 
+TOTAL 
+147 
+$ 20,000 352000 
+$ 55,000 
+$ 17,000 32000 
+$ 20,000 
+$ 50,000 
+28,000 
+122192600 
+$ 1,297,600 
+$ 1,372,600 
+(28) SECTION 1, CHAPTER 378, AS AMENDED BY SECTION 1, HOUSE BILL NO. 508, AS
+ENACTED BY THE SECOND REGULAR SESSION OF THE FIFTY-SIXTH IDAHO LEGISLATURE
+IDAHO STATE POLICE
+(a) DIRECTOR'S OFFICE:
+FOR:
+Personnel Costs $ 22,100 
+Operating Expenditures 14 2400 SUBTOTAL $ 36,500 
+(b) INVESTIGATIONS:
+FOR:
+Personnel Costs $ 115,600 
+Operating Expenditures 1282700 SUBTOTAL $ 244,300 
+(c) PATROL:
+FOR:
+Personnel Costs $ 373,500 
+Operating Expenditures 27 2800 SUBTOTAL $ 401,300 
+(d) LAW ENFORCEMENT PROGRAMS:
+FOR:
+Personnel Costs $ 13,200 
+Operating Expenditures 192000 SUBTOTAL $ 32,200 
+(e) SUPPORT SERVICl!;S:
+FOR:
+Personnel Costs $ 50,900 
+Operating Expenditures 182700 SUBTOTAL $ 69,600 
+
+148 IDAHO SES SION LAWS c. 68 2002
+(f) FORENSIC SERVICES:
+FOR:
+Personnel Costs $ 21,300 
+Operating Expenditures 212200 SUBTOTAL $ 42,500 
+TOTAL $ 826,400 
+(29) SECTION 1, CHAPTER 361
+DEPARTMENT OF ENVIRONMENTAL QUALITY
+(a) ADMINISTRATION AND SUPPORT SERVICES:
+FOR:
+Personnel Costs $ 20,600 
+Operating Expenditures 85 2000 SUBTOTAL $ 105,600 
+(b) AIR QUALITY:
+FOR:
+Personnel Costs $ 30,000 
+Operating Expenditures 212300 SUBTOTAL $ 51,300 
+(c) WATER QUALITY:
+FOR:
+Personnel Costs $ 38,800 
+Operating Expenditures 104,500 
+Trustee and Benefit Payments 2942200 SUBTOTAL $ 437,500 
+(d) WASTE MANAGEMENT AND REMEDIATION:
+FOR:
+Personnel Costs $ 29,500 
+Operating Expenditures 16,700 
+Trustee and Benefit Payments 402000 SUBTOTAL $ 86,200 
+(e) !NEEL OVERS IGHT:
+FOR:
+Operating Expenditures $ 6,000 
+TOTAL $ 686,600 
+(30) SECTION 1, CHAPTER 230
+DEPARTMENT OF LANDS
+(a) SUPPORT SERVICES :
+FOR:
+Personnel Costs $ 20,000 
+Operating Expenditures 112400 SUBTOTAL $ 31,400 
+(b) FORES T RESOURCES MANAGEMENT:
+FOR:
+Personnel Costs $ 10,000 
+Operating Expenditures 72400 SUBTOTAL $ 17 ,400 
+
+c. 68 2002 IDAHO SESSION LAWS 149 
+(c) LAND, RANGE, AND MINERAL RESOURCE MANAGEMENT:
+FOR:
+Personnel Costs $ 42,800 
+Operating Expenditures 632 600 SUBTOTAL $ 106,400 
+(d) FOREST AND RANGE FIRE PROTECTION:
+FOR:
+Lump Sum $ 61,000 
+TOTAL $ 216,200 
+(31) SECTION 1, CHAPTER 376
+DEPARTMENT OF PARKS AND RECREATION
+(a) ADMINISTRATION:
+FOR:
+Personnel Costs $ 39,000 
+(b) PARK OPERATIONS:
+FOR:
+Personnel Costs $ 98,200 
+(c) PARK DEVELOPMENT:
+FOR:
+Personnel Costs $ 6,800 
+Capital Outlay 2802800 SUBTOTAL $ 287,600 
+(d) RECREATION RESOURCES:
+FOR:
+Personnel Costs $ 9,600 
+TOTAL $ 434,400 
+(32) SECTION 1, CHAPTER 245
+DEPARTMENT OF WATER RESOURCES
+(a) MANAGEMENT AND SUPPORT SERVICES:
+FOR:
+Operating Expenditures $ 700 
+Capital Outlay 1252000 SUBTOTAL $ 125,700 
+(b) PLANNING AND TECHNICAL SERVICES:
+FOR:
+Operating Expenditures $ 106,800 
+(c) SNAKE RIVER BASIN ADJUDICATION:
+FOR:
+Personnel Costs $ 36,500 
+Operating Expenditures 12,400 
+Capital Outlay 302200 SUBTOTAL $ 79,100 
+(d) WATER MANAGEMENT:
+FOR:
+Personnel Costs $ 69,700 Operating Expenditures 6,200 
+Capital Outlay 802 900 SUBTOTAL $ 156,800 
+TOTAL $ 468,400 
+
+150 IDAHO SESSION LAWS c. 68 2002
+(33) SECTION 1, CHAPTER 246
+DEPARTMENT OF AGRICULTURE
+(a) ADMINISTRATION:
+FOR:
+Operating Expenditures $ 7,800 Trustee and Benefit Payments 72800 SUBTOTAL $ 15,600 
+(b) ANIMAL INDUSTRIES:
+FOR:
+Personnel Costs $ 7,000 Operating Expenditures 68,000 
+Trustee and Benefit Payments 352000 SUBTOTAL $ 110,000 
+(c) AGRICULTURAL RESOURCES:
+FOR:
+Personnel Costs $ 8,000 Operating Expenditures 982800 SUBTOTAL $ 106,800 
+(d) PLANT INDUSTRIES:
+FOR:
+Operating Expenditures $ 2,100 Capital Outlay 8,000 
+Trustee and Benefit Payments 32000 SUBTOTAL $ 13,100 (e) AGRICULTURAL INSPECTIONS:
+FOR:
+Personnel Costs $ 8,800 Operating Expenditures 52000 SUBTOTAL $ 13,800 (f) MARKETING AND DEVELOPMENT:
+FOR:
+Operating Expenditures $ 1,800 (g) ANIMAL DAMAGE CONTROL:
+FOR:
+Trustee and Benefit Payments $ 4,800 
+(h) SHEEP COMMISSION:
+FOR:
+Operating Expenditures $ 1,000 
+TOTAL $ 266,900 
+(34) SECTION 1, CHAPTER 231
+SOIL CONSERVATION COMMISSION:
+FOR:
+Personnel Costs $ 27,500 Operating Expenditures 4,900 
+Capital Outlay 600 
+Trustee and Benefit Payments 144 2000 TOTAL $ 177 ,000 
+
+c. 68 2002 IDAHO SESSION LAWS 151 
+(35) SECTION 1, CHAPTER 349
+DEPARTMENT OF COMMERCE:
+FOR:
+Operating Expenditures $ 301,000 
+(36) SECTION 1, CHAPTER 244
+DEPARTMENT OF LABOR
+WAGE AND HOUR:
+FOR:
+Personnel Costs $ 23,700 
+(37) SECTION 1, CHAPTER 225
+SELF-GOVERNING AGENCIES
+(a) BOARD OF EXAMINERS:
+FOR:
+Trustee and Benefit Payments $ 300 
+(b) COMMISSION ON HISPANIC AFFAIRS:
+FOR:
+Operating Expenditures $ 4,900 
+TOTAL $ 5,200 
+(38) SECTION 1, CHAPTER 227
+OFFICE OF STATE APPELLATE PUBLIC DEFENDER:
+FOR:
+Operating Expenditures $ 49,400 
+(39) SECTION 1, CHAPTER 243
+DIVISION OF VETERANS SERVICES:
+FOR:
+Lump Sum $ 83,700 
+(40) SECTION 1, CHAPTER 218
+IDAHO TRANSPORTATION DEPARTMENT
+AERONAUTICS:
+FOR:
+Trustee and Benefit Payments $ 14,000 
+(41) SECTION 1, CHAPTER 219
+DEPARTMENT OF ADMINISTRATION
+(a) DIRECTOR'S OFFICE:
+FOR:
+Personnel Costs $ 2,000 
+Operating Expenditures 42600 SUBTOTAL $ 6,600 
+(b) INFORMATION TECHNOLOGY & COMMUNICATIONS:
+FOR:
+Operating Expenditures $ 29,500 
+Cc) PUBLIC WORKS:
+FOR:
+Operating Expenditures $ 24,100 
+Capital Outlay 1102800 SUBTOTAL $ 134,900 
+
+152 IDAHO SESSION LAWS c. 68 2002
+(d) PURCHASING:
+FOR:
+Personnel Costs $ 10,700 
+Operating Expenditures 152200 SUBTOTAL $ 25,900 
+TOTAL $ 196,900 
+(42) SECTION 1, CHAPTER 228
+ATTORNEY GENERAL
+(a) STATE LEGAL SERVICES:
+FOR:
+Personnel Costs $ 317,300 
+(b) SPECIAL LITIGATION:
+FOR:
+Operating Expenditures $ 317,300 
+TOTAL $ 634,600 
+(43) SECTION 1, CHAPTER 319
+STATE CONTROLLER
+(a) ADMINISTRATION:
+FOR:
+Lump Sum $ 19,100 
+(b) STATEWIDE ACCOUNTING:
+FOR:
+Lump Sum $ 117, 700 
+(c) STATEWIDE PAYROLL:
+FOR:
+Lump Sum $ 107,800 
+TOTAL $ 244,600 
+(44) SECTION 1, CHAPTER 223
+OFFICE OF THE GOVERNOR
+COMMISSION ON AGING:
+FOR:
+Operating Expenditures $ 18,100 
+Trustee and Benefit Payments 1812100 TOTAL $ 199,200 
+(45) SECTION 1, CHAPTER 307
+OFFICE OF THE GOVERNOR
+COMMISSION FOR THE BLIND AND VISUALLY IMPAIRED:
+FOR:
+Personnel Costs $ 47,800 
+Operating Expenditures 192500 TOTAL 67,300 
+(46) SECTION 1, CHAPTER 275
+OFFICE OF THE GOVERNOR
+DIVISION OF FINANCIAL MANAGEMENT:
+FOR:
+Personnel Costs $ 91,800 
+
+c. 68 2002 IDAHO SESSION LAWS 153 
+(47) SECTION 1, CHAPTER 239
+EXECUTIVE OFFICE OF THE GOVERNOR
+GOVERNOR'S OFFICE ADMINISTRATION:
+FOR:
+Personnel Costs $ 66,200 
+(48) SECTION 1, CHAPTER 303
+OFFICE OF THE GOVERNOR
+HUMAN RIGHTS COMMISSION:
+FOR:
+Personnel Costs $ 9,700 Operating Expenditures 12,100 
+Capital Outlay 32500 TOTAL $ 25,300 
+(49) SECTION 1, CHAPTER 232
+OFFICE OF THE GOVERNOR
+MILITARY DIVISION
+(a) MILITARY MANAGEMENT:
+FOR:
+Personnel Costs $ 66,000 Operating Expenditures 37 2700 SUBTOTAL $ 103,700 
+(b) FEDERAL AND STATE CONTRACTS:
+FOR:
+Operating Expenditures $ 87,000 
+(c) DISASTER SERVICES:
+FOR:
+Operating Expenditures $ 17,600 
+(d) BUREAU OF HAZARDOUS MATERIALS:
+FOR:
+Operating Expenditures $ 5,800 
+TOTAL $ 214,100 
+(50) SECTION 1, CHAPTER 276
+OFFICE OF THE GOVERNOR
+OFFICE OF SPECIES CONSERVATION:
+FOR:
+Personnel Costs $ 21,200 
+(51) SECTION 1, CHAPTER 216
+IDAHO wo�·s .COMMISSION:
+FOR:
+Operating Expenditures $ 1,700 
+(52) SECTION 1, CHAPTER 235
+LEGISLATIVE COUNCIL
+(a) LEGISLATIVE SERVICES OFFICE:
+FOR:
+Lump Sum $ 156,500 
+(b) LEGISLATIVE TECHNOLOGY:
+FOR:
+Lump Sum $ 8,400 
+
+154 IDAHO SESSION LAWS c. 68 2002
+(c) OFFICE OF PERFORMANCE EVALUATIONS:
+FOR:
+Lump Sum $ 25,400 
+TOTAL $ 190,300 
+(53) SECTION 1, CHAPTER 117
+LIEUTENANT GOVERNOR:
+FOR:
+Personnel Costs $ 5,000 
+(54) SECTION 1, CHAPTER 267
+DEPARTMENT OF REVENUE AND TAXATION
+BOARD OF TAX APPEALS:
+FOR:
+Personnel Costs $ 8,700 
+Operating Expenditures 3,600 
+Capital Outlay 12200 TOTAL $ 13,500 
+(55) SECTION 1, CHAPTER 268
+DEPARTMENT OF REVENUE AND TAXATION
+STATE TAX COMMISSION
+(a) GENERAL SERVICES:
+FOR:
+Personnel Costs $ 51,700 
+Operating Expenditures 5252900 SUBTOTAL $ 577 ,600 
+(b) AUDIT AND COLLECTIONS:
+FOR:
+Personnel Costs $ 312,500 
+Operating Expenditures 187,800 
+Capital Outlay 392500 SUBTOTAL $ 539,800 
+(c) REVENUE OPERATIONS:
+FOR:
+Operating Expenditures $ 75,900 
+Capital Outlay 402200 SUBTOTAL $ 116,100 
+(d) COUNTY SUPPORT:
+FOR:
+Personnel Costs $ 17,900 
+Operating Expenditures 472300 SUBTOTAL $ 65,200 
+TOTAL $ 1,298,700 
+(56) SECTION 1, CHAPTER 240
+SECRETARY OF STATE
+COMMISSION ON THE ARTS:
+FOR:
+Operating Expenditures $ 29,800 
+Capital Outlay 102900 TOTAL $ 40,700 
+
+c. 69 2002 IDAHO SESSION LAWS 
+(57) SECTION 1, CHAPTER 238
+SECRETARY OF STATE
+(a) ADMINISTRATION:
+FOR:
+Operating Expenditures
+(b) CENTRALIZED UNIFORM COMMERCIAL CODE:
+FOR:
+Operating Expenditures
+(c) COMMISSION ON UNIFORM LAWS:
+FOR:
+Operating Expenditures
+TOTAL 
+(58) SECTION 1, CHAPTER 220
+STATE TREASURER:
+FOR:
+Operating Expenditures
+GRAND TOTAL 
+$ 
+$ 
+$ 
+$ 
+$ 
+155 
+27,700 
+60,200 
+1,100 
+89,000 
+51,600 
+$63,883,500 
+SECTION 3. On or before June 1, 2002, the President Pro Tempore of 
+the Senate and the Speaker of the House of Representatives shall direct 
+the State Controller to reduce by $224,000 the amount transferred from 
+the General Fund to the Legislative Fund pursuant to Section 67-451(2), 
+Idaho Code, for the period July 1, 2001, through June 30, 2002. 
+SECTION 4. An emergency existing therefor, which emergency is 
+hereby declared to exist, this act shall be in full force and effect on 
+and after its passage and approval. 
+Approved March 11, 2002.
