@@ -1,0 +1,9 @@
+# Rule 30.1. Corrections of transcript or record (a) By Stipulation. At any time after the filing of a transcript or record with the Supreme Court the parties may, by stipulation filed with the Court, correct any statement in the transcript or record. The stipulation shall clearly identify the volume, page and line of the statement to be corrected, and upon filing with the Court the clerk shall attach the stipulation to the transcript or record and no order of the Court shall be necessary. (b) By Motion. Any party to an appeal may file a motion for the correction of a statement in a transcript or record filed with the Supreme Court by filing a motion in accordance with Rule 32. The Supreme Court may rule upon the motion directly or may refer that portion of the transcript or record to the trial court or administrative agency for settlement, in which case the ruling of the trial court or agency shall be final. (Adopted March 20, 1985, effective July 1, 1985.) Printer-friendly version
+
+(a) By Stipulation. At any time after the filing of a transcript or record with the Supreme Court the parties may, by stipulation filed with the Court, correct any statement in the transcript or record. The stipulation shall clearly identify the volume, page and line of the statement to be corrected, and upon filing with the Court the clerk shall attach the stipulation to the transcript or record and no order of the Court shall be necessary.
+
+(b) By Motion. Any party to an appeal may file a motion for the correction of a statement in a transcript or record filed with the Supreme Court by filing a motion in accordance with Rule 32. The Supreme Court may rule upon the motion directly or may refer that portion of the transcript or record to the trial court or administrative agency for settlement, in which case the ruling of the trial court or agency shall be final.
+
+(Adopted March 20, 1985, effective July 1, 1985.)
+
+Printer-friendly version
