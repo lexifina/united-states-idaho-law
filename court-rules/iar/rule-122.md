@@ -1,0 +1,7 @@
+# Rule 122. Opinions and remittiturs Opinions and remittiturs shall issue from the Court of Appeals in accordance with Rule 38 of these rules except in those cases in which the Supreme Court grants a petition for review of the opinion of the Court of Appeals. In the event the Supreme Court grants a petition for review, the assignment of the case to the Court of Appeals shall terminate and no remittitur shall issue on the opinion of the Court of Appeals. Upon final determination of the appeal pursuant to the order granting review, the Supreme Court will enter an opinion and remittitur to the district court in accordance with Rule 38 of these rules, unless otherwise ordered by the Supreme Court. (Adopted March 24, 1982, effective July 1, 1982.) Printer-friendly version
+
+Opinions and remittiturs shall issue from the Court of Appeals in accordance with Rule 38 of these rules except in those cases in which the Supreme Court grants a petition for review of the opinion of the Court of Appeals. In the event the Supreme Court grants a petition for review, the assignment of the case to the Court of Appeals shall terminate and no remittitur shall issue on the opinion of the Court of Appeals. Upon final determination of the appeal pursuant to the order granting review, the Supreme Court will enter an opinion and remittitur to the district court in accordance with Rule 38 of these rules, unless otherwise ordered by the Supreme Court.
+
+(Adopted March 24, 1982, effective July 1, 1982.)
+
+Printer-friendly version
