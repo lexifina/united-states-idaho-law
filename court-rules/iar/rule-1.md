@@ -1,0 +1,7 @@
+# Rule 1. Title, construction and effective date These rules shall be known and cited as the "Idaho Appellate Rules" (I.A.R.). These rules shall take effect on July 1, 1977, and thereafter all laws and rules of appellate procedure in the Supreme Court in conflict therewith shall be of no further force or effect. These rules shall govern all proceedings pending in the Supreme Court on the effective date or thereafter commenced, but shall not control as to the time for filing a notice of appeal if the judgment or order appealed from was entered before July 1, 1977, in which case the time for appeal shall be as provided by law on June 30, 1977 . (Adopted March 25, 1977, effective July 1, 1977; amended June 15, 1987, effective November 1, 1987.) Printer-friendly version
+
+These rules shall be known and cited as the "Idaho Appellate Rules" (I.A.R.). These rules shall take effect on July 1, 1977, and thereafter all laws and rules of appellate procedure in the Supreme Court in conflict therewith shall be of no further force or effect. These rules shall govern all proceedings pending in the Supreme Court on the effective date or thereafter commenced, but shall not control as to the time for filing a notice of appeal if the judgment or order appealed from was entered before July 1, 1977, in which case the time for appeal shall be as provided by law on June 30, 1977 .
+
+(Adopted March 25, 1977, effective July 1, 1977; amended June 15, 1987, effective November 1, 1987.)
+
+Printer-friendly version
