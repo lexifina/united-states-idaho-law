@@ -1,0 +1,22 @@
+# 2002 Session Laws, Chapter 1 (H.B. No. 425)
+
+CHAPTER 1 
+(H.B. No. 425) 
+AN ACT 
+3 
+RELATING TO THE NUMBER OF YEARS AN ELECTED OFFICIAL MAY SERVE; REPEALING 
+SECTIONS 34-907, 50-478 AND 33-443, IDAHO CODE, RELATING TO THE NUM­
+BER OF YEARS A PERSON MAY SERVE IN THE FOLLOWING ELECTIVE OFFICE BY 
+RESTRICTING ELIGIBILITY TO APPEAR ON THE BALLOT AFTER SERVING A PRE­
+SCRIBED NUMBER OF YEARS: UNITED STATES HOUSE OF REPRESENTATIVES, 
+UNITED STATES SENATE, STATE EXECUTIVE OFFICES, STATE LEGISLATURE, 
+COUNTY ELECTED OFFICES, MUNICIPAL OFFICERS AND SCHOOL DISTRICT 
+TRUSTEES; AND DECLARING AN EMERGENCY. 
+Be It Enacted by the Legislature of the State of Idaho: 
+SECTION 1. That Sections 34-907, 50-478 and 33-443, Idaho Code, be, 
+and the same are hereby repealed. 
+SECTION 2. An emergency existing therefor, which emergency is 
+hereby declared to exist, this act shall be in full force and effect on 
+and after its passage and approval. 
+Governor vetoed January 31, 2002 
+Veto overridden February 1, 2002
