@@ -1,0 +1,7 @@
+# Rule 17. Appeal to the district court An appeal to the district court from a judgment of conviction or the suspension of a driver's license for a criminal offense may be taken within the time and processed in the manner prescribed for appeals from the magistrates division to the district court by the Idaho Criminal Rules; provided, an appeal from the suspension of a driver's license under I.C. Section 18-8002 may be taken within the time and processed in the manner prescribed for appeals from the magistrates division to the district court by the Idaho Rules of Civil Procedure. (Adopted December 27, 1979, effective July 1, 1980; amended April 3, 1981, effective July 1, 1981; amended April 18, 1983, effective July 1, 1983; amended March 30, 1988, effective July 1, 1988.) Printer-friendly version
+
+An appeal to the district court from a judgment of conviction or the suspension of a driver's license for a criminal offense may be taken within the time and processed in the manner prescribed for appeals from the magistrates division to the district court by the Idaho Criminal Rules; provided, an appeal from the suspension of a driver's license under I.C. Section 18-8002 may be taken within the time and processed in the manner prescribed for appeals from the magistrates division to the district court by the Idaho Rules of Civil Procedure.
+
+(Adopted December 27, 1979, effective July 1, 1980; amended April 3, 1981, effective July 1, 1981; amended April 18, 1983, effective July 1, 1983; amended March 30, 1988, effective July 1, 1988.)
+
+Printer-friendly version
