@@ -1,0 +1,12 @@
+# 2005 Session Laws, Chapter 130 (S,B, No. 1126)
+
+CHAPTER 130 
+(S,B, No. 1126) 
+AN ACT 
+RELATING TO HIGHWAY DISTRICT MEETINGS; REPEALING SECTIONS 40-1306A, AND 
+40-13068, IDAHO CODE, RELATING TO OPEN MEETINGS AND EXECUTIVE SES­
+SIONS OF HIGHWAY DISTRICT BOARDS OF COMMISSIONERS,
+Be It Enacted by the Legislature of the State of Idaho: 
+SECTION 1. That Sections 40-1306A and 40-1306B, Idaho Code, be, and 
+the same are hereby repealed. 
+Approved March 23, 2005.
