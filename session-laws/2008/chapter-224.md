@@ -1,0 +1,594 @@
+# 2008 Session Laws, Chapter 224 (S.B. No. 1458)
+
+CHAPTER 224 
+(S.B. No. 1458) 
+AN ACT 
+c. 224 2008
+APPROPRIATING ADDITIONAL MONEYS TO THE OFFICE OF THE GOVERNOR FOR THE 
+OFFICE OF DRUG POLICY FOR FISCAL YEAR 2008; APPROPRIAT ING ADDI­
+TIONAL MONEYS FOR SUBSTANCE ABUSE SERVICES FOR FISCAL YEAR 2008; AND 
+DECLARING AN EMERGENCY. 
+Be It Enacted by the Legislature of the State of Idaho: 
+SECTION 1. In addition to the appropriation provided by law, there 
+is hereby appropriated to the Office of the Governor for the Office of 
+Drug Policy the following amount to be expended according to the desig­
+nated expense class from the listed fund for the period July 1, 2007, 
+through June 30, 2008: 
+FOR: 
+Operating Expenditures 
+FROM: 
+General Fund 
+$4,200 
+$4,200 
+SECTION 2. In addition to any other appropriation provided by law, 
+there is hereby appropriated the following amounts to the designated 
+state agencies for substance abuse services to be expended according to 
+the designated expense classes from the listed funds for the period July 
+1, 2007, through June 30, 2008: 
+I. THE DEPARTMENT OF HEALTH AND WELFARE
+SUBSTANCE ABUSE TREATMENT AND SERVICES PROGRAM:
+FOR: 
+Operating Expenditures 
+Trustee and Benefit Payments 
+TOTAL 
+FROM: 
+General Fund 
+Substance Abuse Treatment Fund 
+TOTAL 
+II. THE OFFICE OF DRUG POLICY
+STATEWIDE SUBSTANCE ABUSE SERVICES:
+FOR: 
+Operating Expenditures 
+FROM: 
+General Fund 
+Substance Abuse Treatment Fund 
+TOTAL 
+GRAND 
+TOTAL 
+$ 102,800 
+3,383,800 
+$3,486,600 
+*$2,383,899* 
+1,102,800 
+$3,486,600 
+$ 92,400 
+$ 24,900 
+67,500 
+$ 92,400 
+$3,579,000 
+
+C.2252008IDAHOSESSIONLAWS689
+SECTION3.Anemergencyexistingtherefor,whichemergencyis
+herebydeclaredtoexist,thisactshallbeinfullforceandeffecton
+andafteritspassageandapproval.
+ApprovedwithlineitemvetoMarch20,2008.
+*TheiteminSection2waslineitemvetoedasindicated.
+CHAPTER225
+(H.B.No.608)
+ANACT
+APPROPRIATINGMONEYSTOTHEOFFICEOFTHEGOVERNORFORTHEOFFICEOF
+DRUGPOLICYFORFISCALYEAR2009;ANDAPPROPRIATINGADDITIONAL
+MONEYSTOSPECIFIEDAGENCIESFORSTATEWIDESUBSTANCEABUSESERVICES
+FORFISCALYEAR2009.
+BeItEnactedbytheLegislatureoftheStateofIdaho:
+SECTION1.ThereisherebyappropriatedtotheOfficeoftheGover
+norfortheOfficeofDrugPolicythefollowingamountstobeexpended
+fromthedesignatedexpenseclassesfromthelistedfundfortheperiod
+July1,2008,throughJune30,2009:
+FOR:
+PersonnelCosts$241,800
+OperatingExpenditures55,800
+CapitalOutlay3,000
+TOTAL$300,600
+FROM:
+GeneralFund$300,600
+SECTION2.Inadditiontoanyotherappropriationprovidedbylaw,
+thereisherebyappropriatedtothedesignatedstateagenciesforsub
+stanceabuseservicesthefollowingamountstobeexpendedaccordingto
+thedesignatedexpenseclassesfromthelistedfundsfortheperiodJuly
+1,2008,throughJune30,2009:
+I.DEPARTMENTOFHEALTHANDWELFARESUBSTANCEABUSETREATMENTANDSER
+VICESPROGRAM:
+FOR:
+‘~oporatingExponeiruron~391,000*
+Trustee&BenefitPayments*3.3,977,000*
+TOTAL*Q14,3UJ,000*
+FROM:
+CooperativeWelfareFund(General)*G11,251,700*
+CooperativeWelfareFund(Federal)*3,117,100*
+TOTAL*414,368,000*
+II.OFFICEOFDRUGPOLICYSTATEWIDESUBSTANCEABUSESERVICES:
+FOR:
+OperatingExpenditures$203,300
+FROM:
+GeneralFund$203,300
+
+690IDAHOSESSIONLAWSC.2262008
+III•DEPARTMENTOFCORRECTIONCOMMUNITYCORRECTIONDIVISION:
+FOR:
+OperatingExpenditures$156,900
+FROM:
+ParoleeSupervisionFund$156,900
+GRAND
+TOTAL$14,729,000
+ApprovedwithlineitemvetoMarch20,2008.
+*TheitemsinSection2werelineitemvetoedasindicated.
+CHAPTER226
+(H.B.No.401)
+ANACT
+RELATINGTOPUBLICINSTITUTIONSOFHIGHEREDUCATION;AMENDINGSECTION
+33—37l7B,IDAHOCODE,TOREVISEDEFINITIONS,TOPROVIDEAPRESUMP
+TIONFORBEINGINIDAHOPRIMARILYFOREDUCATIONALPURPOSESANDTO
+PROVIDETHATACERTAINPERIODOFENROLLMENTDOESNOTCOUNTTOWARD
+ThEESTABLISHMENTOFBONAFIDEDOMICILEINIDAHOUNLESSTHESTUDENT
+PROVESCERTAINSPECIFIEDFACTORS.
+BeItEnactedbytheLegislatureoftheStateofIdaho:
+SECTION1.ThatSection33—37l7B,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+33—3717B.RESIDENCYREQUIREMENTS.(1)Foranypublicinstitutionof
+highereducationinIdaho,a“residentstudent”is:
+(a)Anystudentwhohasone(1)ormoreparentorparentsorcourt—
+appointedguardianswhoaredomiciledinthestateofIdaho,andthe
+parent,parentsorguardiansprovideatleastfiftypercent(50%)of
+thestudent’ssupport.Domicile,4n—the—ease—of—a—psret—or—guard~~
+asusedinthissection,meansthatindividual’strue,fixedand
+permanenthomeandplaceofhabitation.Itistheplacewherethat
+individualintendstoremain,andtowhichthatindividualexpects
+toreturnwhenthatindividualleaveswithoutintendingtoestablish
+anewdomicileelsewhere.Toqualifyunderthissection,theparent,
+parentsorguardiansmusthavemaintainedabonafidedomicilein
+thestateofIdahoforatleastene—-*+~——y’eartwelve(12)months
+priortotheopeningdayofthetermforwhichthestudent
+matriculates.
+(b)Anystudent,whoreceiveslessthanfiftypercent(50%)ofthe
+~supportfromaparent,parentsorlegalguardiansandwho
+are—not—ree4dents—efth4s—state—for—vot4ng_purpo~e~_but_we~._s~_
+denthascontinuouslyresidedandmaintainedabonafidedomicilein
+thestateofIdahoprimarilyforpurposesotherthaneducationalfor
+twelve(12)monthsnextprecedingtheopeningdayofthetermduring
+whichthestudentproposestoattendthecollegeoruniversity,and
+mary—for—purposes—other—t~n—educat7
+
+C.2262008IDAHOSESSIONLAWS691
+(c)Subjecttosubsection(2)ofthissection,anystudentwhoisa
+graduateofanaccreditedsecondaryschoolinthestateofIdaho,
+andwhomatriculatesatacollegeoruniversityinthestateof
+Idahoduringthetermimmediatelyfollowingsuchgraduationregard
+lessoftheresidenceofthestudent’sparentorguardian.
+(d)Thespouseofapersonwhoisclassified,oriseligiblefor
+classification,asaresidentofthestateofIdahoforthepurposes
+ofattendingacollegeoruniversity.
+(e)AmemberofthearmedforcesoftheUnitedStates,stationedin
+thestateofIdahoonmilitaryorders.
+(f)Astudentwhoseparentorguardianisamemberofthearmed
+forcesandstationedinthestateofIdahoonmilitaryordersand
+whoreceivesfiftypercent(50%)ormoreofsupportfromparentsor
+legalguardians.Thestudent,whileincontinuousattendance,shall
+notlosethatresidencewhenthestudent’sparentorguardianis
+transferredonmilitaryorders.
+(g)Apersonseparated,underhonorableconditions,fromtheUnited
+Statesarmedforcesafteratleasttwo(2)yearsofservice,whoat
+thetimeofseparationdesignatesthestateofIdahoashisintended
+domicileorwhohasIdahoasthehomeofrecordinserviceand
+entersacollegeoruniversityinthestateofIdahowithinone(1)
+yearofthedateofseparation.
+(h)AnyindividualwhohasbeendomiciledinthestateofIdaho,
+hasqualifiedandwouldotherwisebequalifiedundertheprovisions
+ofthisstatuteandwhoisawayfromthestateforaperiodofless
+thanone—E~—ca~endar—yearthirty(30)monthsandhasnotestab
+lishedlegalresidenceelsewhereprovidedatwelve(12)monthperiod
+ofcontinuousresidencehasbeenestablishedimmediatelypriorto
+departure.
+(i)AstudentwhoisamemberofanyofthefollowingIdahoNative
+AmericanIndiantribes,regardlessofcurrentdomicile,shallbe
+consideredanIdahostateresidentforpurposesoffeesortuition
+atinstitutionsofhighereducation:membersofthefollowingIdaho
+NativeAmericanIndiantribes,whosetraditionalandcustomary
+tribalboundariesincludedportionsofthestateofIdaho,orwhose
+IndiantribewasgrantedreservedlandswithinthestateofIdaho:
+(i)Coeurd’Alenetribe;(ii)Shoshone—Paiutetribes;(iii)Nez
+Percetribe;(iv)Shoshone—Bannocktribes;(v)Kootenaitribe.
+(2)A~student”shallmeananystudentwhodoesnot
+qualifyasa“resident~undertheprovisionsofsubsection(1)
+ofthissection,andshallinclude:
+(a)Astudentattendinganinstitutioninthisstatewiththeaid
+offinancialassistanceprovidedbyanotherstateorgovernmental
+unitoragencythereof,suchnonresidencycontinuingforone(1)
+yearafterthecompletionofthesemesterforwhichsuchassistance
+islastprovided.
+(b)ApersonwhoisnotacitizenoftheUnitedStatesofAmerica,
+whodoesnothavepermanentortemporaryresidentstatusordoesnot
+hold~or“conditionalentrant”statuswiththe
+UnitedStatesimmigrationandnaturalizationserviceorisnot
+otherwisepermanentlyresidingintheUnitedStatesundercolorof
+thelawandwhodoesnotalsomeetandcomplywithallapplicable
+requirementsofthissection.
+(3)TheestablishmentofanewdomicileinIdahobyapersonfor—
+
+692IDAHOSESSIONLAWSC.2262008
+merlydomiciledinanotherstatehasoccurredifsuchpersonisphysi
+callypresentinIdahoprimarilyforpurposesotherthaneducationaland
+canshowsatisfactoryproofthatsuchpersoniswithoutapresentinten
+tiontoreturntosuchotherstateortoacquireadomicileatsome
+otherplaceoutsideofIdaho.Astudentwhoisenrolledformorethan
+eight(8)hoursinanysemesterorquarterduringatwelve(12)month
+periodshallbepresumedtobeinIdahoforprimarilyeducationalpur
+poses.Suchperiodofenrollmentshallnotbecountedtowardtheestab
+lishmentofabonafidedomicileinthisstateunlessthestudent
+proves,infact,establishmentofabonafidedomicileinthisstate
+primarilyforpurposesotherthaneducational.Institutionsdetermining
+whetherastudentisdomiciledinthestateofIdahoprimarilyforpur
+posesotherthaneducationalshallconsider,butshallnotbelimited
+to,thefollowingfactors:
+(a)Reg~strat4on——and-—paynt——ef—~dahO——taxe~Or—fee~Ofl8—motOr
+~
+property—for—wh4eh—atate—regtrat4on—and—the—payment—of—atate—tax
+or——fee——~s——requ4redtAnyofthefollowing,ifdoneforatleast
+twelve(12)monthsbeforetheterminwhichthestudentproposesto
+enrollasaresidentstudent,provestheestablishmentandmainte
+nanceofdomicileinIdahoforpurposesotherthaneducationaland
+supportsclassificationofastudentasanIdahoresident:
+(bi)FilingofIdahostateincometaxreturnscoveringa
+periodofatleasttwelve(12)monthsbeforetheterminwhich
+thestudentproposestoenrollasaresidentstudent;
+(cii)Permanentfull—timeemploymentorthehourlyequivalent
+thereofinthestateofIdaho;or
+(iii)Ownershipbythestudentofthestudent’slivingquar
+ters.
+(b)Thefollowing,ifdoneforatleasttwelve(12)monthsbefore
+theterminwhichthestudentproposestoenrollasaresidentstu
+dent,lendsupporttodomiciliaryintentandtheabsenceofwhich
+indicatesalackofdomiciliaryintent.Bythemselves,thefollowing
+donotconstitutesufficientevidenceoftheestablishmentandmain
+tenanceofadomicileinIdahoforpurposesotherthaneducational:
+(i)RegistrationandpaymentofIdahotaxesorfeesona
+motorvehicle,mobilehome,traveltrailerorotheritemof
+personalpropertyforwhichstateregistrationandthepayment
+ofastatetaxorfeeisrequired;
+(dii)Registrationtovoteforstateelectedofficialsin
+Idahoatageneralelections
+(iii)HoldinganIdahodriver’slicense;
+(iv)Evidenceofabandonmentofapreviousdomicile;
+(v)PresenceofhouseholdgoodsinIdaho;
+(vi)EstablishmentofaccountswithIdahofinancialinstitu
+tions;and
+(vii)Othersimilarfactorsindicatingintenttobedomiciled
+inIdahoandthemaintenanceofsuchdomicile.
+(4)Thestateboardofeducationandtheboardofregentsofthe
+universityofIdahoshalladoptuniformandstandardrulesapplicableto
+allstatecollegesanduniversitiesnoworhereafterestablishedto
+determineresidentstatusofanystudentandtoestablishproceduresfor
+reviewofthatstatus.
+(5)Appealfromafinaldeterminationdenyingresidentstatusmay
+
+C.2272008IDAHOSESSIONLAWS693
+beinitiatedbythefilingofanactioninthedistrictcourtofthe
+countyinwhichtheaffectedcollegeoruniversityislocated;anappeal
+fromthedistrictcourtshalllieasinallcivilactions.
+(6)Nothingcontainedhereinshallpreventthestateboardofedu
+cationandtheboardofregentsoftheuniversityofIdahofromestab
+lishingquotas,standardsforadmission,standardsforreadmission,or
+othertermsandrequirementsgoverningpersonswhoarenotresidentsfor
+purposesofhighereducation.
+(7)Forstudentswhoapplyforspecialgraduateandprofessional
+programsincluding,butnotlimitedto,theWAMI(Washington,Alaska,
+Montana,Idaho)regionalmedicalprogram,theWICHEstudentexchange
+programs,Creightonuniversityschoolofdentalscience,theuniversity
+ofUtahcollegeofmedicine,andtheWashington,Oregon,Idaho(WOl)
+regionalprograminveterinarymedicaleducation,noapplicantshallbe
+certifiedorotherwisedesignatedasabeneficiaryofsuchspecialpro
+gramwhohasnotbeenaresidentofthestateofIdahoforatleastone
+(1)calendaryearprevioustotheapplicationdate.
+ApprovedMarch20,2008.
+CHAPTER227
+(H.B.No.529,AsAmended)
+ANACT
+RELATINGTOTAXATIONOFENERGYSYSTEMSUSINGGEOTHERMALENERGY;AMENDING
+SECTION63—3501,IDAHOCODE,TOFURTHERDEFINETERMS;AMENDINGSEC
+TION63-3502B,IDAHOCODE,TOPROVIDEFORThELEVYOFTAXONGEO
+THERMALENERGYELECTRICALPRODUCTION;AMENDINGSECTION63—3503B,
+IDAHOCODE,TOPROVIDEFORFILINGOPERATORS’STATEMENTSANDFORTHE
+ALLOTMENTANDAPPORTIONMENTQFTAXDUEFROMPRODUCERSOFELECTRICITY
+BYMEANSOFGEOThERMALENERGYBYThESTATETAXCOMMISSION;AMENDING
+SECTION63-3504,IDAHOCODE,TOPROVIDEREFERENCETOAPRODUCEROF
+ELECTRICITYBYMEANSOFGEOTHERMALENERGY;AMENDINGSECTION63—3505,
+IDAHOCODE,TOPROVIDEREFERENCETOAPRODUCEROFELECTRICITYBY
+MEANSOFGEOThERMALENERGY;AMENDINGSECTION63—3506,IDAHOCODE,
+TOPROVIDEREFERENCETOAPRODUCEROFELECTRICITYBYMEANSOFGEO
+ThERMALENERGY;AMENDINGSECTION63—3622QQ,IDAHOCODE,TOPROVIDE
+THATMACHINERYANDEQUIPMENTINCLUDESCERTAINOPERATINGPROPERTY;
+AMENDINGSECTION63—602JJ,IDAHOCODE,TOPROVIDEAPROPERTYTAX
+EXEMPTIONFORCERTAINOPERATINGPROPERTYOFPRODUCERSOFELECTRICITY
+BYMEANSOFGEOThERMALENERGY;DECLARINGANEMERGENCYANDPROVIDING
+RETROACTIVEAPPLICATION.
+BeItEnactedbytheLegislatureoftheStateofIdaho:
+SECTION1.ThatSection63—3501,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+63—3501.DEFINITIONS.Forthepurposesofthischapter:
+(a)Theterm~electricalassociation”meansanynon
+profit,cooperativeassociationorganizedandmaintainedbyitsmembers,
+whetherincorporatedorunincorporated,forthepurposeoftransmitting,
+
+694IDAHOSESSIONLAWSC.2272008
+distributingordeliveringelectricpowertoitsmembers.
+(b)Theterm~naturalgasassociation”meansanynon
+profitcooperativeassociationorganizedandmaintainedbyitsmembers,
+whetherincorporatedorunincorporated,forthepurposeoftransmitting,
+distributingordeliveringnaturalgastoitsmembers.
+(c)Theterm“costofpower”meansthecostofpowerpurchasesand
+generationincludedinreportsto,andinaccordancewithapplicable
+requirementsof,theruralelectrificationadministration,UnitedStates
+departmentofagriculture,bycooperativeelectricalassociationswhich
+areborrowersfromtheruralelectrificationadministration,andfor
+cooperativeelectricalassociationswhicharenotborrowersfromthe
+ruralelectrificationadministration,suchcostswhichcouldhavebeen
+includedbysuchcooperativeelectricalassociationsusingequivalent
+reportingandaccountingrequirements.Thestatetaxcommissionshall
+prescribenecessaryrulesforthepurposeofprovidingauniformmethod
+ofreportingcostofpowerpurchasesandgenerationbycooperativeelec
+tricalassociations,consistentwiththereportingandaccounting
+requirementsoftheruralelectrificationadministration.
+(d)Theterm“costofgas”meansthecostofnaturalgaspurchased
+bycooperativenaturalgasassociationsfromwholesaleorothersup
+pliersofnaturalgasfordeliverytomembersofthecooperativenatural
+gasassociation.
+(e)Theterm“grosselectricalearnings”meansthegrossreceipts
+ofacooperativeelectricalassociationfromthedistribution,delivery
+andsaleofelectricpowerwithinthestateofIdaho,butshallnot
+includeanyearningsorreceiptsfromthedistribution,deliveryorsale
+ofelectricpowerconsumedinpumpingwaterforirrigationordrainage
+purposeswithinthestateofIdaho,uponthelandofsuchconsumerand
+fortheuseandbenefitofhisownland,andwheresuchconsumerhas
+receivedfromtheassociationarefund,rebate,orcreditofthreeand
+one—halfpercent(31/2%)ofthecosttohimoftheelectricpowerso
+usedandconsumed.
+(f)Theterm“grossnaturalgasearnings”meansthegrossreceipts
+ofacooperativenaturalgasassociationfromthedistribution,delivery
+andsaleofnaturalgaswithinthestateofIdaho.
+(g)Theterm“grosswindorgeothermalenergye~rni~g5i~meansthe
+grossreceiptsofawindenergygeneratororageothermalenergygener
+atorfromthedistribution,deliveryandsaletoacustomerforthe
+directuseorresaleofelectricalenergygenerated,manufacturedor
+producedbymeansofwindenergyorgeothermalenergywithinthestate
+ofIdaho.
+(h)Theterm“operatingproperty”meansandincludesallreal
+estate,fixturesorpersonalpropertyowned,controlled,operatedor
+managedbysuchelectricalornaturalgasassociation,orproducerof
+electricitybymeansofwindenergyorgeothermalenergy,excluding
+entitiesthatareregulatedbytheIdahopublicutilitiescommissionas
+toprice,inconnectionwithortofacilitatethegeneration,transmis
+sion,distribution,delivery,ormeasuringofelectricpower,natural
+gas,orelectricalenergygenerated,manufacturedorproducedbymeans
+ofwindenergyorgeothermalenergy,excludingentitiesthatareregu
+latedbytheIdahopublicutilitiescommissionastoprice,andallcon
+duits,ducts,orotherdevices,materials,apparatusorpropertyfor
+containing,holdingorcarryingconductorsusedforthetransmission,
+distributionanddeliveryofelectricpower,naturalgas,orelectrical
+
+C.2272008IDAHOSESSIONLAWS695
+energygenerated,manufacturedorproducedbymeansofwindenergyor
+geothermalenergy,excludingentitiesthatareregulatedbytheIdaho
+publicutilitiescommissionastoprice,includingconstructiontools,
+materialsandsupplies.
+Ci)Theterm~property~~meansallotherproperty,real
+orpersonal,owned,controlledormanagedbysuchelectricalornatural
+gasassociation.
+(j)Theterm“taxingunit”shallincludeanyofthefollowingthat
+hadpropertytaxesleviedintheprioryear:theseparatetaxingdis
+trictsofthecountyaswellasthecountyitselfandanysuchtaxing
+district’sfundhavingadifferentgeographicalboundarythansuchtax
+ingdistrictitself.
+(k)Theterm“taxlevy”meansthetotaltaxleviesfixedbyeach
+taxingdistrict,asdefinedherein,inthepriorcalendaryear.
+(1)Theterm“WPPSS4and5costs”means,foracooperativeelec
+tricalassociationwhichisaparticipantundertheWashingtonpublic
+powersupplysystemnuclearprojectsnumbers4and5participants’
+agreement,datedJuly14,1976,allofitscostsinconnectionwith
+Washingtonpublicpowersupplysystemnuclearprojectsnumbers4and5.
+(m)Theterm~wiremileage~meansafigurewhichis
+arrivedatbymultiplyingthetaxlevyofeachtaxingunitbythenumber
+ofwiremilesoftransmissionanddistributionlinesofsuchcooperative
+electricalassociationsituatedinsuchtaxingunit.
+(n)Theterm“gaslinemileagefactor”meansafigurewhichis
+arrivedatbymultiplyingthetaxlevyofeachtaxingunitbythenumber
+ofmilesofnaturalgastransmissionanddistributionlinesofsuch
+cooperativenaturalgasassociationsituatedinsuchtaxingunit.
+SECTION2.ThatSection63—3502B,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+63-3502B•LEVYOFTAXONWINDENERGYORGEOTHERMALENERGYELECTRI
+CAlPRODUCTION.Thereshallbeleviedagainsteveryproducerofelec
+tricitybymeansofwindenergyorgeothermalenergyawindenergytax
+orageothermalenergytaxequaltothreepercent(3%)ofsuch
+producer’sgrosswindenergyearningsorgeothermalenergyearnings.
+Thiswindenergytaxorgeothermalenergytaxshallbeinlieuofall
+othertaxesontheoperatingproperty,asdefinedinsection63—3501(h),
+IdahoCode,ofsuchwindenergyproducerorofsuchgeothermalenergy
+producer.
+SECTION3.ThatSection63—3503B,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+63-3503B.FILINGOPERATORS’STATEMENTS—-ALLOTMENTANDAPPORTION
+MENTOFTAXDUEFROMPRODUCERSOFELECTRICITYBYMEANSOFWINDENERGYOR
+GEOTHERMALENERGYBYSTATETAXCOMMISSION.Everyproducerofelectricity
+bymeansofwindenergyorbymeansofgeothermalenergyinthisstate
+shallfilewiththestatetaxcommissionofthestateofIdahoan
+operator’sstatementinthemannerasprovidedforinsection63—404,
+IdahoCode,andshallincludethereonastatementofthepriorcalendar
+year’sgrosswindenergyearningsorgrossgeothermalenergyearnings.
+Uponexaminingandverifyingsaidstatement,thestatetaxcommission
+shallcomputetheamountofthewindenergytaxorthegeothermalenergy
+
+696IDANOSESSIONLAWSC.2272008
+taxbasedonthegrosswindenergyearningsorthegrossgeothermal
+energyearningsandshallallottoeachcountyinwhichtheoperating
+propertyofsuchproducerissituateeither:thatproportionofthe
+totalwindenergytaxorthatproportionofthetotalgeothermalenergy
+taxofsuchproducershowntobedueasthesameproportionthatthe
+totaloriginalcostofoperatingpropertysituateinsuchcountybears
+tothetotaloriginalcostofoperatingpropertyofsuchproducerfor
+thewindenergyprojectorofsuchproducerforthegeothermalenergy
+project.Thestatetaxcommissionshallthen,foreachcounty,apportion
+thewindenergytaxorgeothermalenergytaxsoallottedtosuchcounty
+amongtheseveraltaxingunitsthereofwithinwhichanyoperatingprop
+ertyofsuchproducerissituate,byapportioningtoeachsuchtaxing
+unitthatproportionofthewindenergytaxorgeothermalenergytaxso
+allottedtosuchcounty.Forsuchapportionment,thestatetaxcoimnis—
+sionshallcalculatetheweightedoriginalcostwhichshallbetheprod
+uctoftheoriginalcostofsuchoperatingpropertywithinsuchtaxing
+unittimessuchtaxingunit’spropertytaxlevyfortheprioryearand
+theweightedapportionmentratewhichshallbetheratioofthewind
+energytaxorofthegeothermalenergytaxasthecasemaybe,allotted
+tosuchcounty,totheaggregateweightedoriginalcostforallsuch
+taxingunitswithinwhichtheoperatingpropertyislocatedandthen
+shallcalculatetheapportionmentofthewindenergytaxorgeothermal
+energytaxforeachsuchtaxingunittobeequaltotheproductofthe
+weightedoriginalcosttimestheweightedapportionmentrate.Thestate
+taxcommissionshall,onorbeforethesecondMondayinAugust,notify
+thestatesuperintendentofpublicinstruction,thecountyauditor,and
+thecountytreasurerofsuchallotmentandapportionmentandtheamounts
+thereof.OnorbeforethethirdMondayinAugust,thecountyauditor
+shallnotifytheappropriatetaxingunitsoftheamountofwindenergy
+taxortheamountofthegeothermalenergytaxbeingapportioned.
+SECTION4.ThatSection63—3504,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+63-3504.COLLECTIONBYCOUNTYTREASURER—-PENALTYANDINTEREST
+IMPOSEDWHENDELINQUENT.Uponreceiptofthenotificationoftheallot
+mentandapportionmentofsuchtaxesbythestatetaxcommissionbythe
+countytreasurer,saidcountytreasurershall,notlaterthanJune15of
+eachyear,notifyeachcooperativeelectricalassociation,naturalgas
+cooperative,andproducerofelectricitybymeansofwindenergyorby
+meansofgeothermalenergy,oftheamountoftaxesowed,andtheappor
+tionmentthereoftothecountyandtotheseveraltaxingdistrictsin
+thecountyandsuchtaxshallbedueandpayablenotlaterthanJuly1,
+followingand,uponthepaymentthereof,thecountytreasurershallpay
+overtoeachtaxingdistrictitsapportionmentashereindetermined.Any
+suchtaxesnotpaidbyJuly1,asaforesaid,shallbecomedelinquentand
+apenaltyoffivepercent(5%)thereofshallbeimposed,togetherwith
+interestattherateofonepercent(1%)permonthfromJuly1until
+paid.
+SECTION5.ThatSection63—3505,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+
+C.2272008IDAHOSESSIONLAWS697
+63-3505.TAXESALIENONPROPERTYOFASSOCIATIONORPRODUCERUNTIL
+PAID.Alltaxesdueandpayableunderthischaptershallbealienon
+allproperty,realandpersonal,oftheelectrical,ornaturalgasasso
+ciation,ortheproducerofelectricitybymeansofwindenergyorby
+meansofgeothermalenergy,owingthesame,asofJune15ofeachyear
+andshallbedischargedonlybythepaymentthereof.Inanyactionto
+enforcepaymentofanydelinquenttaxesdueunderthischapter,the
+countyprosecutingsuchactionshallbeentitledtoajudgmentforthe
+reasonablecostsofprosecutingsuchaction,aswellasforthedelin
+quenttaxes,penaltyandinterest.
+SECTION6.ThatSection63—3506,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+63—3506.ASSESSMENTOFNONOPERATINGPROPERTYBYASSESSOR.The
+nonoperatingpropertyofanycooperativeelectricalornaturalgasasso
+ciation,orproducerofelectricitybymeansofwindenergyorbymeans
+ofgeothermalenergy,shallbeassessedbythecountyassessorofthe
+countywhereinsuchpropertyissituate,andtaxesleviedagainstthe
+sameshallbealien,andshallbedueandpayable,inthesamemanner
+asareanyothertaxesonproperty.
+SECTION7.ThatSection63—3622QQ,IdahoCode,be,andthesameis
+herebyamendedtoreadasfollows:
+63—3622QQ.EQUIPMENTUSEDINALTERNATIVEMETHODOFGENERATIONOF
+ELECTRICITY.(1)Purchasersofmachineryandequipmentuseddirectlyin
+generatingelectricityusingfuelcells,lowimpacthydro,wind,geo
+thermalresources,biomass,cogeneration,sunorlandfillgasasthe
+principalsourceofpowermayqualifyforarebateofsalesorusetaxes
+paidonsuchpurchasesbutonlyifthepurchaserdevelopswithsuch
+machinery,equipment,andtangiblepersonalpropertyafacilitycapable
+ofgeneratingnotlessthantwenty—five(25)kilowattsofelectricity.
+(2)Forpurposesofthissection:
+(a)“Landfillgas”meansbiomassfuelofthetypequalifiedfor
+federaltaxcreditsunder26U.S.C.section29collectedfroma
+landfill.“Landfill”meansalandfillasdefinedinsection39—7403,
+IdahoCode;
+(b)“Machineryandequipment”meansindustrialfixtures,devices,
+andsupportfacilitiesthatareintegralandnecessarytothegener
+ationofelectricityusingfuelcells,lowimpacthydro,wind,geo
+thermalresources,biomass,cogeneration,sun,orlandfillgasas
+theprincipalsourceofpower.“Machineryand~includes
+alloperatingpropertyasdescribedinsection63—3501(h),Idaho
+(c)Notwithstandingsubsection(2)(b)ofthissection,“mMachinery
+andequipment”doesnotinclude:
+(1)Hand—poweredtools;
+(ii)Propertywithausefullifeoflessthanone(1)year;
+(iii)Repairpartsrequiredtorestoremachineryandequipment
+tonormalworkingorder;
+(iv)Replacementpartsthatdonotincreaseproductivity,
+improveefficiency,orextendtheusefullifeofmachineryand
+equipment;
+
+698 IDAHO SESSION LAWS c. 227 2008
+(v) Buildings; or
+(vi) Building fixtures that are not integral and necessary to
+the generation of electricity that are permanently affixed to
+and become a physical part of a building;
+(d) Machinery and equipment is "used directly" in generating elec­
+tricity with fuel cells or by low impact hydro, wind energy, geo­
+thermal resources, biomass, cogeneration, solar energy or landfill
+gas power if it provides any part of the process that captures the
+energy of the fuel cells, low impact hydro, wind, geothermal
+resources, biomass; cogeneration, sun, or landfill gas, converts
+that energy to electricity, and stores, transforms or transmits that
+electricity for entry into or operation in parallel with electric
+transmission and distribution systems;
+(e) "Fuel cell" means an electrochemical reaction that generates
+electricity by combining atoms of hydrogen and oxygen in the pres­
+ence of a catalyst;
+(f) "Low impact hydro" means an electric generating facility uti­
+lizing water for the generation of electricity, housed in existing
+canals or existing reservoirs and having a power production capac­
+ity twenty-five (25) kilowatts or greater.
+(3) To qualify for the rebate, the taxpayer and his contractors
+must pay sales and use tax on their purchases of property. Once a pub­
+lic utility, a cooperative, a municipality or the public utilities com­
+mission certifies the project will generate at least twenty-five (25) 
+kilowatts of electricity, the taxpayer may file a refund request with 
+the state tax comnission. The refund request shall state that the tax­
+payer will construct or has constructed a project that will generate 
+sufficient kilowatts of electricity at the project site to be eligible 
+for the rebate and that the taxpayer is entitled to receive a rebate of 
+all sales and use taxes paid that qualifies for the rebate created by 
+this section. 
+(4) Upon filing of a written refund claim by the taxpayer entitled
+to the rebate, and subject to such reasonable documentation and verifi­
+cation as the state tax commission may require, the rebate shall be paid 
+by the state tax commission as a refund allowable under section 63-3626, 
+Idaho Code. A claim for rebate under this section must be filed on or 
+before the last day of the third calendar year following the year in 
+which the taxes sought to be rebated were paid or the right to the 
+rebate is lost. 
+(5) Any rebate paid shall be subject to recapture by the state tax
+commission. In the event the property is not used, stored or otherwise 
+consumed in the process of generating electricity for a period of sixty 
+(60) months, the state tax comnission may recapture the tax paid in the
+same proportion as an amount of credit required to be recaptured under
+section 63-3029B, Idaho Code.
+(6) Any recapture amount due under this section shall be a defi­
+ciency in tax for the period in which the disqualification first occurs 
+for purposes of section 63-3629, Idaho Code, and may be enforced and 
+collected in the manner provided by the Idaho sales tax act, provided 
+however, that in lieu of the provisions of section 63-3633, Idaho Code, 
+the period of time within which the commission may issue a notice under 
+section 63-3629, Idaho Code, in regard to an amount subject to recapture 
+shall be the later of five (5) years after the end of the taxable year, 
+for income tax purposes, in which the project period ends. 
+
+c. 228 2008 IDAHO SESSION LAWS 699 
+SECTION 8. That Section 63-602JJ, Idaho Code, be, and the same is 
+hereby amended to read as follows: 
+63-602JJ. PROPERTY EXEMPT FROM TAXATION -- CERTAIN OPERATING PROP­
+ERTY OF PRODUCER OF ELECTRICITY BY MEANS OF WIND ENERGY OR BY MEANS OF 
+GEOTHERMAL ENERGY. The following property is exempt from taxation: (i) 
+operating property of producers of electricity by means of wind energy 
+exclusively used to produce electricity by means of wind energy on which 
+the tax on gross wind energy earnings will be paid; and (ii) operating 
+property of producers of electricity by means of geothermal energy 
+exclusively used to produce electricity by means of geothermal energy on 
+which the tax on gross geothermal energy earnings will be paid. 
+SECTION 9. An emergency existing therefor, which emergency is 
+hereby declared to exist, this act shall be in full force and effect on 
+and after its passage and approval, and retroactively ·to January 1, 
+2008. 
+Approved March 20, 2008.
