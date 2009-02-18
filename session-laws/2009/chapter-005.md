@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 5 (H.B. No. 15)
+
+CHAPTER 5 (H.B. No. 15) AN ACT RELATING TO THE DEPARTMENT OF ADMINISTRATION AND THE DIVISION OF PUBLIC WORKS; REPEALING SECTION 67 ­3206, IDAHO CODE, RELATING TO THE INVENTORY OF REAL PROPERTY OWNED OR LEASED BY THE STATE IN BOISE.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+C. 6 2009 IDAHO SESSION LAWS 7
+
+SECTION 1. That Section 67 ­3206, Idaho Code, be, and the same is hereby repealed.
+
+Approved February 18, 2009.
