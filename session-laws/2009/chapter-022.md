@@ -1,0 +1,15 @@
+# 2009 Session Laws, Chapter 22 (H.B. No. 18)
+
+CHAPTER 22 (H.B. No. 18) AN ACT RELATING TO THE STATE BOARD OF EDUCATION AND EMPLOYEE SICK LEAVE; AMENDING CHAPTER 21, TITLE 33, IDAHO CODE, BY THE ADDITION OF A NEW SECTION 33 ­2109B, IDAHO CODE, TO PROVIDE THAT ANY EMPLOYEE OF BOISE STATE UNIVERSITY WITH ACCRUED SICK LEAVE AND WHO IS TRANSFERRED OR OTHERWISE BECOMES AN ELIGIBLE EMPLOYEE OF THE COLLEGE OF WESTERN IDAHO SHALL BE CREDITED WITH SUCH SICK LEAVE; AMENDING CHAPTER 53, TITLE 67, IDAHO CODE, BY THE ADDITION OF A NEW SECTION 67 ­5333A, IDAHO CODE, TO PROVIDE THAT ANY EMPLOYEE OF BOISE STATE UNIVERSITY WITH ACCRUED SICK LEAVE AND WHO IS TRANSFERRED OR OTHERWISE BECOMES AN ELIGIBLE EMPLOYEE OF THE COLLEGE OF WESTERN IDAHO SHALL BE CREDITED WITH SUCH SICK LEAVE; DECLARING AN EMERGENCY AND PROVIDING A SUNSET DATE.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Chapter 21, Title 33, Idaho Code, be, and the same is hereby amended by the addition thereto of a N E W S E C T I O N , to be known and des­ ignated as Section 33 ­2109B, Idaho Code, and to read as follows: 33 ­2109B. SICK LEAVE TRANSFERRED ­ ­ BOISE STATE UNIVERSITY ­ ­ COL­ LEGE OF WESTERN IDAHO. Notwithstanding any other provision of law to the contrary, any employee of Boise State University who has accrued sick leave pursuant to section 67 ­5333, Idaho Code, and who, on or before September 1, 2009, is transferred to or otherwise becomes an eligible employee of the College of Western Idaho shall be credited by the College of Western Idaho with the amount of sick leave accrued and unused at the time of transfer. After such transfer, the use of such sick leave and the accrual of additional sick leave shall be governed by the laws, rules and policies applicable to the College of Western Idaho.
+
+C. 23 2009 IDAHO SESSION LAWS 53
+
+SECTION 2. That Chapter 53, Title 67, Idaho Code, be, and the same is hereby amended by the addition thereto of a N E W S E C T I O N , to be known and des­ ignated as Section 67 ­5333A, Idaho Code, and to read as follows: 67 ­5333A. SICK LEAVE TRANSFERRED ­ ­ BOISE STATE UNIVERSITY ­ ­ COL­ LEGE OF WESTERN IDAHO. Notwithstanding any other provision of law to the contrary, any employee of Boise State University who has accrued sick leave pursuant to section 67 ­5333, Idaho Code, and who, on or before September 1, 2009, is transferred to or otherwise becomes an eligible employee of the College of Western Idaho shall be credited by the College of Western Idaho with the amount of sick leave accrued and unused at the time of transfer. After such transfer, the use of such sick leave and the accrual of additional sick leave shall be governed by the laws, rules and policies applicable to the College of Western Idaho.
+
+SECTION 3. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval, and the provisions of this act shall be null, void and of no force and effect on and after September 2, 2009.
+
+Approved March 3, 2009.
