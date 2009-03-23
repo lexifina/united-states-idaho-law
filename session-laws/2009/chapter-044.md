@@ -1,0 +1,9 @@
+# 2009 Session Laws, Chapter 44 (H.B. No. 132, As Amended in the Senate)
+
+CHAPTER 44 (H.B. No. 132, As Amended in the Senate) AN ACT RELATING TO MILITARY DUTY; AMENDING SECTION 46 ­216, IDAHO CODE, TO PROVIDE FOR AN ADJUSTMENT TO MILITARY LEAVE ENTITLEMENT FOR STATE EMPLOYEES AS­ SIGNED TO UNCOMMON TOURS OF DUTY AND TO PROVIDE THAT ADMINISTRATION OF PAID LEAVE FOR UNCOMMON TOURS OF DUTY SHALL BE CONSISTENT WITH CERTAIN FEDERAL PROVISIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 46 ­216, Idaho Code, be, and the same is hereby amended to read as follows: 46 ­216. LEAVE OF ABSENCE FROM REGULAR DUTIES FOR MILITARY DUTY. All officers and employees of the state of Idaho who shall be members of the national guard or who shall be reservists in the armed forces of the United States, shall be entitled each calendar year to one hundred twenty (120) hours of military leave of absence from their respective duties without loss of pay, time, or efficiency rating during which they shall be engaged in military duty ordered or authorized under the provisions of law. S t a t e e m p l o y e e s a s s i g n e d t o " u n c o m m o n t o u r s o f d u t y " s h a l l h a v e t h e a b o v e ­ r e f e r ­ e n c e d o n e h u n d r e d t w e n t y ( 1 2 0 ) h o u r s o f l e a v e p r o r a t e d p r o p o r t i o n a l l y t o t h e n u m b e r o f h o u r s i n t h e i r r e g u l a r l y s c h e d u l e d b i w e e k l y p a y p e r i o d . A d ­ m i n i s t r a t i o n o f p a i d l e a v e f o r " u n c o m m o n t o u r s o f d u t y " s h a l l b e c o n s i s t e n t w i t h t h e f e d e r a l o f f i c e o f p e r s o n n e l m a n a g e m e n t ( O P M ) d e f i n i t i o n s a n d p a y a d m i n i s t r a t i o n g u i d a n c e f o r s i m i l a r l y s i t u a t e d f e d e r a l e m p l o y e e s .
+
+Approved March 23, 2009.
