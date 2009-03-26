@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 60 (H.B. No. 100)
+
+CHAPTER 60 (H.B. No. 100) AN ACT RELATING TO THE IDAHO GRAPE GROWERS AND WINE PRODUCERS COMMISSION; AMENDING SECTION 54 ­3610, IDAHO CODE, TO REVISE PROVISIONS RELATING TO THE IMPO­ SITION OF CERTAIN TAXES AND TO MAKE A TECHNICAL CORRECTION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 54 ­3610, Idaho Code, be, and the same is hereby amended to read as follows: 54 ­3610. IMPOSITION OF TAX AND PROVISION FOR LATE FEES. (1) From and after the first day of July, 1995, there is hereby levied and imposed a tax payable to the commission on t h e p r o d u c t i o n o f w i n e , a n d o n all grapes grown in Idaho , for the production of wine, and on grapes purchased outside the state for production of wine in Idaho. The commission shall set the tax by rule and the m i n i m u m tax o n e a c h a c r e o f t o e a c h g r o w e r f o r grapes grown in
+
+166 IDAHO SESSION LAWS C. 61 2009 Idaho shall n o t e x c e e d t w e n t y ­ f i v e d o l l a r s ( $ 2 5 . 0 0 ) p e r a c r e b e s e t a t o n e h u n d r e d d o l l a r s ( $ 1 0 0 ) annually. The tax on each winery f o r t h e p r o d u c t i o n o f w i n e shall n o t e x c e e d t h r e e b e s e t a t a m i n i m u m o f o n e hundred dollars ($ 3 1 00) annually. Grapes and grape juice purchased from producers outside Idaho shall be taxed i n a n a m o u n t n o t t o e x c e e d t w e n t y ­ f i v e d o l l a r s ( $ 2 5 . 0 0 ) a t a m i n i m u m o f f i v e d o l l a r s ( $ 5 . 0 0 ) per ton or per one hundred sixty ­seven (167) gallons or any portion thereof. The purchasers of such grapes grown or grape juice produced outside the state shall be responsible for submitting the tax to the commission. (2) Any person or firm who makes payment to the commission at a date later than that prescribed in this section or by rule may be subject to a late payment penalty as set forth by the commission by rule. Such penalty shall not exceed the rate of fifteen percent (15%) per annum on the amount due. In addition to the above penalty, the commission shall be entitled to recover all costs, fees, and reasonable attorney's fees incurred in the collection of the tax and penalty provided for in this section.
+
+Approved March 26, 2009.
