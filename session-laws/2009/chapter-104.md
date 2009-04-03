@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 104 (S.B. No. 1042)
+
+CHAPTER 104 (S.B. No. 1042) AN ACT RELATING TO PRISONERS; AMENDING SECTION 18 ­2507, IDAHO CODE, TO REVISE RE­ QUIREMENTS RELATING TO STATEMENTS REGARDING COSTS OF CERTAIN PROSECU­ TIONS, TO REVISE PROCEDURES FOR THE SUBMISSION AND PAYMENT OF CLAIMS AND TO PROVIDE CORRECT TERMINOLOGY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 18 ­2507, Idaho Code, be, and the same is hereby amended to read as follows:
+
+320 IDAHO SESSION LAWS C. 105 2009 18 ­2507. EXPENSE OF PROSECUTION ­ ­ HOW PAID. Whenever a person is prosecuted under any of the provisions of section 18 ­2505, Idaho Code, and whenever a prisoner in the custody of the board of correction housed in a state correctional facility, as defined in section 18 ­101A, Idaho Code, shall be prosecuted for any crime committed therein, the clerk of the dis­ trict court shall make out a statement of all the costs incurred by the county for the prosecution of such case, and for the guarding and keeping of such prisoner, and when certified by the judge who tried the case, such statement shall be a u d i t e d s u b m i t t e d t o a n d r e v i e w e d by the board of examiners. If approved, the board of examiners shall submit the claim , w i t h a r e q u e s t f o r a n a p p r o p r i a t i o n , t o t h e l e g i s l a t u r e a t i t s f i r s t s e s s i o n a f t e r t h e r e n d i ­ t i o n o f s u c h c l a i m . I f t h e l e g i s l a t u r e a p p r o p r i a t e s f u n d s f o r s u c h c l a i m , t h e a m o u n t s h a l l b e p a i d b y t h e b o a r d o f e x a m i n e r s t o t h e I d a h o d e p a r t m e n t o f c o r r e c t i o n w h o s h a l l p a y t h e c l a i m to the treasurer of the county where the trial was h a d c o n d u c t e d . The provisions of this section shall apply to prosecution of a prisoner in the custody of the board of correction and housed in a private correctional facility unless otherwise provided for in any contract between the state of Idaho and the private prison contractor entered into pursuant to chapter 2, title 20, Idaho Code. Costs of prosecution of all other prisoners housed in a private correc­ tional facility shall be recoverable from the private prison contractor, as provided in section 20 ­809, Idaho Code.
+
+Approved April 3, 2009.
