@@ -1,0 +1,11 @@
+# 2009 Session Laws, Chapter 150 (H.B. No. 151)
+
+CHAPTER 150 (H.B. No. 151) AN ACT RELATING TO FUELS TAX; AMENDING SECTION 63 ­2425, IDAHO CODE, TO PROVIDE FOR PENALTIES.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 63 ­2425, Idaho Code, be, and the same is hereby amended to read as follows: 63 ­2425. DYED FUEL AND OTHER UNTAXED FUEL PROHIBITED FOR USE ON A HIGH­ WAY ­ ­ P E N A L T I E S . (1) Except as provided in subsection (2) of this section, no person shall operate a motor vehicle on a highway in this state if the fuel supply tanks of the vehicle contain diesel fuel which has been dyed or marked
+
+440 IDAHO SESSION LAWS C. 151 2009 under the provisions of 26 U.S.C. 4082 and regulations adopted thereunder, or under the clean air act and regulations adopted thereunder, or contain other motor fuel on which the tax under section 63 ­2402, Idaho Code, has not been paid. (2) The following vehicles may use dyed fuel on the highway but are sub­ ject to the tax under section 63 ­2402, Idaho Code, unless exempt under other provisions of this chapter: (a) State and local government vehicles; (b) Any vehicles which may use dyed fuel on the highway under the provi­ sions of 26 U.S.C. 4082 or regulations adopted thereunder. ( 3 ) I n a d d i t i o n t o t h e p r o v i s i o n s o f s e c t i o n 6 3 ­ 2 4 4 3 , I d a h o C o d e , a n y p e r s o n v i o l a t i n g t h e p r o v i s i o n s o f t h i s s e c t i o n s h a l l : ( a ) U p o n t h e f i r s t v i o l a t i o n , b e s u b j e c t t o a c i v i l p e n a l t y i n t h e a m o u n t o f t w o h u n d r e d f i f t y d o l l a r s ( $ 2 5 0 ) ; ( b ) U p o n t h e s e c o n d v i o l a t i o n , b e s u b j e c t t o a c i v i l p e n a l t y i n t h e a m o u n t o f f i v e h u n d r e d d o l l a r s ( $ 5 0 0 ) ; a n d ( c ) U p o n t h e t h i r d o r s u b s e q u e n t v i o l a t i o n , b e s u b j e c t t o a c i v i l p e n a l t y i n t h e a m o u n t o f o n e t h o u s a n d d o l l a r s ( $ 1 , 0 0 0 ) f o r e a c h s u c h v i o l a t i o n . T h e c o m m i s s i o n m a y a s s e s s p e n a l t i e s u n d e r t h i s s u b s e c t i o n ( 3 ) a s a d e f i ­ c i e n c y i n t a x p u r s u a n t t o s e c t i o n s 6 3 ­ 2 4 3 4 a n d 6 3 ­ 3 0 4 5 , I d a h o C o d e .
+
+Approved April 9, 2009.
