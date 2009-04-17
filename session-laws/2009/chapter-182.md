@@ -1,0 +1,25 @@
+# 2009 Session Laws, Chapter 182 (S.B. No. 1171)
+
+CHAPTER 182 (S.B. No. 1171) AN ACT APPROPRIATING MONEYS TO THE ENDOWMENT FUND INVESTMENT BOARD FOR FISCAL YEAR 2010; LIMITING THE NUMBER OF FULL ­TIME EQUIVALENT POSITIONS; PROVIDING A CONTINUOUS APPROPRIATION FOR CERTAIN COSTS; EXPRESSING LEGISLATIVE INTENT REGARDING THE TRANSFER OF MONEYS FROM THE EARNINGS RESERVE FUNDS TO THE INCOME FUNDS; PROVIDING LEGISLATIVE INTENT ON PERSONNEL COSTS; DIRECTING SALARY REDUCTIONS; AND DECLARING AN EMERGENCY FOR SECTION 6 OF THIS ACT.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Endowment Fund Invest­ ment Board the following amounts to be expended according to the designated expense classes from the listed funds for the period July 1, 2009, through June 30, 2010: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL FROM: Miscellaneous Revenue Fund $97,500 $36,800 $1,000 $135,300 Endowment Administrative Fund 2 9 2 , 8 0 0 1 6 0 , 1 0 0 6 , 0 0 0 4 5 8 , 9 0 0 TOTAL $390,300 $196,900 $7,000 $594,200
+
+SECTION 2. In accordance with Section 67 ­3519, Idaho Code, the Endow­ ment Fund Investment Board is authorized no more than four (4) full ­time equivalent positions at any point during the period July 1, 2009, through June 30, 2010, for the program specified in Section 1 of this act, unless specifically authorized by the Governor. The Joint Finance ­Appropriations Committee will be notified promptly of any increased positions so autho­ rized.
+
+582 IDAHO SESSION LAWS C. 182 2009
+
+SECTION 3. The Endowment Fund Investment Board is hereby granted con­ tinuous appropriation authority for moneys in the Endowment Administrative Fund for consulting fees, bank custodial fees and portfolio ­related exter­ nal costs for the period July 1, 2009, through June 30, 2010.
+
+SECTION 4. It is legislative intent that for fiscal year 2009, the En­ dowment Fund Investment Board transfer $45,655,200 as follows: $31,292,400 from the Public School Earnings Reserve Fund to the Public School Income Fund; $850,800 from the Agricultural College Earnings Reserve Fund to the Agricultural College Income Fund; $2,964,000 from the Charitable Insti­ tutions Earnings Reserve Fund to the Charitable Institutions Income Fund; $2,661,600 from the Normal School Earnings Reserve Fund to the Normal School Income Fund; $1,040,400 from the Penitentiary Earnings Reserve Fund to the Penitentiary Income Fund; $2,984,400 from the Scientific School Earnings Reserve Fund to the Scientific School Income Fund; $1,532,400 from the Mental Hospital Earnings Reserve Fund to the Mental Hospital Income Fund; and $2,329,200 from the University Earnings Reserve Fund to the University Income Fund.
+
+SECTION 5. LEGISLATIVE INTENT. It is the intent of the Legislature to retain to the extent possible, our capable, quality employees who support the essential services and statutorily authorized programs that the citi­ zens of Idaho expect. The Legislature finds these critical essential ser­ vices to be those that maintain the health and safety of our citizens and the education of our children. While extending flexibility to the Governor and agency directors to manage the state workforce to the best of their ability during these difficult times, it remains the responsibility of the Legisla­ ture to identify priorities for the state workforce. The Legislature finds that reductions in personnel funding shall first be managed through salary reductions that impact all personnel fairly; secondly, be mitigated by the use of existing salary savings; thirdly, by using savings created by keep­ ing newly vacated positions unfilled; fourth, by the use of furloughs; and lastly, as a last resort, by reducing the workforce. It is the intent of the Legislature that these policies shall be adhered to by the executive, leg­ islative, and judicial branches to the extent allowed by law.
+
+SECTION 6. SALARY REDUCTION. Inasmuch as salary reductions will save jobs; and inasmuch as a five percent (5%) reduction in personnel funding may create a reduction in force; and inasmuch as the state as a single employer of multiple departments and agencies is required by law to direct across the board salary adjustments; agencies and institutions shall reduce all salaries of classified and nonclassified employees, regardless of fund source, by three percent (3%) for fiscal year 2010, beginning on June 14, 2009, through June 12, 2010. Agencies shall use personnel cost savings, furloughs, and a reduction in force to manage the remaining two percent (2%) in funding reductions. The Division of Human Resources shall adjust all pay schedules for the classified personnel system downward to the extent that all beginning minimum salaries are three percent (3%) less than those in effect upon the date of passage of this law.
+
+SECTION 7. An emergency existing therefor, which emergency is hereby declared to exist, Section 6 of this act shall be in full force and effect on and after passage and approval.
+
+Approved April 17, 2009.
+
+C. 183 2009 IDAHO SESSION LAWS 583
