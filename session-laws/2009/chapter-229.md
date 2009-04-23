@@ -1,0 +1,25 @@
+# 2009 Session Laws, Chapter 229 (H.B. No. 290)
+
+CHAPTER 229 (H.B. No. 290) AN ACT APPROPRIATING MONEYS TO THE STATE TREASURER FOR FISCAL YEAR 2010; PROVIDING FOR THE RECOVERY OF BANKING SERVICES COSTS TO THE GENERAL FUND; REAP­ PROPRIATING CERTAIN UNEXPENDED AND UNENCUMBERED BALANCES OF MONEYS; LIMITING THE NUMBER OF FULL ­TIME EQUIVALENT POSITIONS; REQUIRING THAT CERTAIN MONEYS BE EXPENDED FOR BANK SERVICE FEES; PROVIDING LEGISLATIVE INTENT FOR PERSONNEL COSTS; DIRECTING SALARY REDUCTIONS; AND DECLARING AN EMERGENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the State Treasurer the fol­ lowing amounts to be expended according to the designated expense classes from the listed funds for the period July 1, 2009, through June 30, 2010: FOR PERSONNEL COSTS FOR OPERATING EXPENDITURES FOR CAPITAL OUTLAY TOTAL FROM: General Fund $961,300 $540,200 $1,501,500 State Treasurer LGIP Fund 241,100 150,400 $11,800 403,300 Treasurer's Office ­ Professional Services Fund 2 3 0 , 0 0 0 1 6 9 , 9 0 0 1 3 , 4 0 0 4 1 3 , 3 0 0 TOTAL $1,432,400 $860,500 $25,200 $2,318,100
+
+SECTION 2. The moneys assessed by the Division of Financial Management in accordance with Section 67 ­3531, Idaho Code, for State Treasurer bank­ ing services shall be placed in the Indirect Cost Recovery Fund. On June 30, 2010, the State Controller shall transfer the amount assessed in the statewide cost allocation plan from the Indirect Cost Recovery Fund to the General Fund.
+
+SECTION 3. There is hereby reappropriated to the State Treasurer the unexpended and unencumbered balance of any appropriation made to the State Treasurer from the State Treasurer LGIP Fund for fiscal year 2009, to be used for nonrecurring expenditures only for the period July 1, 2009, through June 30, 2010. Provided however, that if said reappropriation exceeds the unen­ cumbered cash balance in the State Treasurer LGIP Fund as of June 30, 2009, the reappropriation is hereby reduced to an amount equal to the unencumbered cash balance.
+
+SECTION 4. In accordance with Section 67 ­3519, Idaho Code, the State Treasurer is authorized no more than eighteen (18) full ­time equivalent po­ sitions at any point during the period July 1, 2009, through June 30, 2010, for the program specified in Section 1 of this act, unless specifically au­ thorized by the Governor. The Joint Finance ­Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 5. Of the amount appropriated for Operating Expenditures in Section 1 of this act, $435,200, or so much thereof as is necessary, is to be used solely and only for the payment of bank service fees for the period July 1, 2009, through June 30, 2010.
+
+C. 230 2009 IDAHO SESSION LAWS 713
+
+SECTION 6. LEGISLATIVE INTENT. It is the intent of the Legislature to retain to the extent possible, our capable, quality employees who support the essential services and statutorily authorized programs that the citi­ zens of Idaho expect. The Legislature finds these critical essential ser­ vices to be those that maintain the health and safety of our citizens and the education of our children. While extending flexibility to the Governor and agency directors to manage the state workforce to the best of their ability during these difficult times, it remains the responsibility of the Legisla­ ture to identify priorities for the state workforce. The Legislature finds that reductions in personnel funding shall first be managed through salary reductions that impact all personnel fairly; secondly, be mitigated by the use of existing salary savings; thirdly, by using savings created by keep­ ing newly vacated positions unfilled; fourth, by the use of furloughs; and lastly, as a last resort, by reducing the workforce. It is the intent of the Legislature that these policies shall be adhered to by the executive, leg­ islative, and judicial branches to the extent allowed by law.
+
+SECTION 7. SALARY REDUCTION. Inasmuch as salary reductions will save jobs; and inasmuch as a five percent (5%) reduction in personnel funding may create a reduction in force; and inasmuch as the state as a single employer of multiple departments and agencies is required by law to direct across the board salary adjustments; agencies and institutions shall reduce all salaries of classified and nonclassified employees, regardless of fund source, by three percent (3%) for fiscal year 2010, beginning on June 14, 2009, through June 12, 2010. Agencies shall use personnel cost savings, furloughs, and a reduction in force to manage the remaining two percent (2%) in funding reductions. The Division of Human Resources shall adjust all pay schedules for the classified personnel system downward to the extent that all beginning minimum salaries are three percent (3%) less than those in effect upon the date of passage of this law.
+
+SECTION 8. An emergency existing therefor, which emergency is hereby declared to exist, Section 7 of this act shall be in full force and effect on and after passage and approval.
+
+Approved April 23, 2009.
