@@ -1,0 +1,9 @@
+# 2010 Session Laws, Chapter 65 (H.B. No. 468)
+
+CHAPTER 65 (H.B. No. 468) AN ACT RELATING TO THE STATE BOARD OF OPTOMETRY; AMENDING SECTION 54 ­1508, IDAHO CODE, TO REVISE BOARD MEMBER COMPENSATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 54 ­1508, Idaho Code, be, and the same is hereby amended to read as follows: 54 ­1508. STATE BOARD OF OPTOMETRY ­ ­ ORGANIZATION ­ ­ MEETINGS ­ ­ EX­ PENSES. The board of optometry shall meet on or before September 15 of each year and select from its members a chairman and a secretary who shall serve at the pleasure of the board. The secretary shall keep the minutes of the meet­ ings of the board, maintain the files and records of the board, maintain a roster of all persons licensed as optometrists under this act and on or be­ fore October 1 of each year, forward to the bureau of occupational licenses a certified list of those persons who have paid the fees required by this act. The board of optometry may meet at stated times and places and shall meet upon the call of its chairman or upon written request of a majority of its members. Three (3) members shall constitute a quorum and a majority of the members present at a meeting at which a quorum is present shall determine the action of the board. Each member of the board shall be notified of any meet­ ing called for any purpose. Out of the moneys appropriated to the bureau from fees paid under sec­ tion 54 ­1506(2), Idaho Code, or otherwise appropriated from fees paid under section 54 ­1506(2), Idaho Code, and deposited in the occupational license account established by section 67 ­2605, Idaho Code, the members of the board of optometry shall be compensated as provided by section 59 ­509( h n ), Idaho Code. T h e m e m b e r s o f t h e b o a r d o f o p t o m e t r y s h a l l b e c o m p e n s a t e d a s p r o v i d e d b y s e c t i o n 5 9 ­ 5 0 9 ( h ) , I d a h o C o d e .
+
+Approved March 18, 2010.
