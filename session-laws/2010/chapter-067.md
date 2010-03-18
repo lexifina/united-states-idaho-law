@@ -1,0 +1,11 @@
+# 2010 Session Laws, Chapter 67 (H.B. No. 409)
+
+CHAPTER 67 (H.B. No. 409) AN ACT RELATING TO THE IDAHO GEOLOGICAL SURVEY; AMENDING SECTION 47 ­201, IDAHO CODE, TO PROVIDE THAT DESIGNATED REPRESENTATIVES OF THE STATE BOARD OF LAND COMMISSIONERS MAY SERVE AS MEMBERS OF THE ADVISORY BOARD FOR THE IDAHO GEOLOGICAL SURVEY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+116 IDAHO SESSION LAWS C. 68 2010
+
+SECTION 1. That Section 47 ­201, Idaho Code, be, and the same is hereby amended to read as follows: 47 ­201. GEOLOGICAL SURVEY CREATED ­ ­ PURPOSE ­ ­ ADVISORY BOARD. There is hereby created the Idaho geological survey, to be administered as a spe­ cial program at the university of Idaho under the authority of the board of regents of the university of Idaho. The survey shall be the lead state agency for the collection, interpretation, and dissemination of geologic and mineral data for Idaho. Such information is to be acquired through field and laboratory investigations by the staff of the survey and through cooperative programs with other governmental and private agencies. There is hereby established an advisory board for the survey, consisting of the following members: The director of the survey and board chairperson (nonvoting); the chair of the department of geosciences at Boise state university; the chair of the department of geosciences at Idaho state university; the chair of the department of geological sciences at the university of Idaho; a representative from the mining and mineral processing industry selected by the director; the governor of the state of Idaho or his designated represen­ tative; a member of the board of land commissioners d e s i g n a t e d b y t h e s t a t e l a n d b o a r d o r t h e i r d e s i g n a t e d r e p r e s e n t a t i v e ; the president or his designee of the Idaho association of professional geologists; and two (2) members at large selected by the director from other state or federal organizations, or from the private sector with a direct interest in the survey's programs, both serving two (2) year staggered terms; all of whom shall serve as members of the said board and shall be compensated as provided by section 59 ­509(b), Idaho Code.
+
+Approved March 18, 2010.
