@@ -1,0 +1,13 @@
+# 2010 Session Laws, Chapter 121 (H.B. No. 538)
+
+CHAPTER 121 (H.B. No. 538) AN ACT RELATING TO THE FREEDOM OF CHOICE OF DENTURES ACT; AMENDING SECTION 54 ­3308, IDAHO CODE, TO REVISE LAY BOARD MEMBER COMPENSATION; AND AMENDING SEC­ TION 54 ­3312, IDAHO CODE, TO RAISE THE LICENSE RENEWAL FEE MAXIMUM.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 54 ­3308, Idaho Code, be, and the same is hereby amended to read as follows: 54 ­3308. OFFICERS ­ ­ MEETINGS ­ ­ VOTING ­ ­ RECORDS ­ ­ COMPENSATION ­ ­ FAIR PRACTICE COMMITTEE. (a) The board shall organize by the election of one (1) of its members as president, one (1) of its members as secretary, and one (1) of its members as treasurer; provided, that the offices of secretary and treasurer may be held by one (1) person. Officers of the board shall be elected for terms of one (1) year at the annual meeting of the board, but the same person may not hold the office of president for more than three (3) years in succession. (b) The board shall meet at least annually to conduct its business and perform its duties, and shall meet at such other times as designated by the president or by request of two (2) or more members of the board. (c) A majority of the board shall constitute a quorum for all purposes, and the majority vote of the members voting shall constitute the action of the board. (d) The secretary of the board shall keep a complete record of all of its proceedings. (e) Denturist members of the board shall be compensated as provided in section 59 ­509(b), Idaho Code, for attending meetings of the board or for performing duties prescribed by this chapter and approved by the board; provided, the lay members shall be compensated as provided in section 59 ­509( h n ), Idaho Code. (f) The board shall appoint a fair practice committee consisting of three (3) denturists selected from the membership of the association of Idaho denturists. This committee will meet as need arises and shall file a written report with the board on the decisions made.
+
+C. 122 2010 IDAHO SESSION LAWS 269
+
+SECTION 2. That Section 54 ­3312, Idaho Code, be, and the same is hereby amended to read as follows: 54 ­3312. FEES. The board shall be entitled to charge and collect the following fees subject to adjustment as prescribed by section 54 ­3309(c), Idaho Code: (a) An application fee (which shall include the cost of an examination when required) of not to exceed three hundred dollars ($300); (b) An initial license fee of not to exceed three hundred dollars ($300); (c) A renewal fee of not to exceed s i x h u n d r e d o n e t h o u s a n d dollars ($ 6 1 , 0 00).
+
+Approved March 25, 2010.
