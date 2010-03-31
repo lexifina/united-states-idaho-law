@@ -1,0 +1,15 @@
+# 2010 Session Laws, Chapter 167 (H.B. No. 575)
+
+CHAPTER 167 (H.B. No. 575) AN ACT RELATING TO THE JURISDICTION OF THE PUBLIC UTILITIES COMMISSION; AMENDING SECTION 61 ­113, IDAHO CODE, TO DELETE THE PUBLIC UTILITIES COMMISSION'S JURISDICTION OVER VESSELS ENGAGED IN THE TRANSPORTATION OF PERSONS AND PROPERTY IN IDAHO; REPEALING SECTIONS 61 ­126, 61 ­127 AND 61 ­128, IDAHO CODE, RELATING TO VESSELS, WHARFINGERS AND WAREHOUSEMEN; AND AMENDING SECTION 61 ­129, IDAHO CODE, TO DELETE REFERENCE TO WHARFINGER AND TO MAKE A TECHNICAL CORRECTION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 61 ­113, Idaho Code, be, and the same is hereby amended to read as follows: 61 ­113. COMMON CARRIER. The term "common carrier" when used in this act includes : 1 . E e very railroad corporation, street railroad corporation, express corporation, dispatch, sleeping car, dining car, drawing room car, freight line, refrigerator, oil, stock, fruit, car loaning, car renting, car load­ ing and every other car corporation or person, their lessees, trustees, re­ ceivers or trustees appointed by any court whatsoever, operating for compen­ sation within this state. 2 . E v e r y c o r p o r a t i o n o r p e r s o n , t h e i r l e s s e e s , t r u s t e e s , r e c e i v e r s o r t r u s t e e s a p p o i n t e d b y a n y c o u r t w h a t s o e v e r o w n i n g , c o n t r o l l i n g , o p e r a t i n g o r m a n a g i n g a n y v e s s e l r e g u l a r l y e n g a g e d i n t h e t r a n s p o r t a t i o n o f p e r s o n s o r p r o p e r t y f o r c o m p e n s a t i o n u p o n t h e w a t e r s o f t h i s s t a t e .
+
+344 IDAHO SESSION LAWS C. 168 2010 T h e t e r m " c o m m o n c a r r i e r " w h e n h e r e a f t e r u s e d i n t h i s a c t , s h a l l b e c o n s t r u e d t o m e a n b o t h c l a s s e s i n t h i s s e c t i o n s p e c i f i e d , u n l e s s o t h e r w i s e s t a t e d .
+
+SECTION 2. That Sections 61 ­126, 61 ­127 and 61 ­128, Idaho Code, be, and the same are hereby repealed.
+
+SECTION 3. That Section 61 ­129, Idaho Code, be, and the same is hereby amended to read as follows: 61 ­129. PUBLIC UTILITY. The term "public utility" when used in this act includes every common carrier, p i p e l i n e p i p e l i n e corporation, gas cor­ poration, electrical corporation, telephone corporation , a n d water corpo­ ration , a n d w h a r f i n g e r , as those terms are defined in this chapter and each thereof is hereby declared to be a public utility and to be subject to the ju­ risdiction, control and regulation of the commission and to the provisions of this act: provided, that the term "public utility" as used in this act shall cover cases both where the service is performed and the commodity de­ livered directly to the public or some portion thereof, and where the service is performed or the commodity delivered to any corporation or corporations, or any person or persons, who in turn, either directly or indirectly or medi­ ately or immediately, performs the services or delivers such commodity to or for the public or some portion thereof.
+
+Approved March 31, 2010.
