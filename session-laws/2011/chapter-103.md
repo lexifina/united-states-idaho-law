@@ -1,0 +1,11 @@
+# 2011 Session Laws, Chapter 103 (S.B. No. 1101)
+
+CHAPTER 103 (S.B. No. 1101) AN ACT RELATING TO DAYCARE FACILITIES; AMENDING SECTION 39 - 1118, IDAHO CODE, TO REVISE A DOCUMENT NAME, TO PROVIDE FOR THE SIGNING OF AN IMMUNIZATION RECORD, TO PROVIDE THAT THE SIGNATURE ON AN IMMUNIZATION RECORD SHALL VERIFY CERTAIN INFORMATION AND TO MAKE A TECHNICAL CORRECTION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 39 - 1118, Idaho Code, be, and the same is hereby amended to read as follows: 39 - 1118. IMMUNIZATION REQUIRED. (1) Within fourteen (14) days of a child's initial attendance at any licensed daycare facility, the parent or guardian shall provide a statement an immunization record to the operator of the daycare facility regarding the child's immunity to certain childhood diseases. This statement shall provide a certificate record, signed by a physician or a his representative of a district health department or another licensed health care professional , shall verify that the child has received ,
+
+C. 104 2011 IDAHO SESSION LAWS 267 or is in the process of receiving immunizations as specified by the board; or can effectively demonstrate, through verification in a form approved by the department, immunity gained through prior contraction of the disease. Immunizations required and the manner and frequency of their adminis- tration shall be as prescribed by the board and shall conform to recognized standard medical practices in the state. The board shall promulgate appro- priate rules for the enforcement of the required immunization program and specify reporting requirements of daycare facilities, pursuant to the pro- visions of chapter 52, title 67, Idaho Code. (2) Any minor child whose parent or guardian has submitted to officials of a licensed daycare facility a certificate signed by a physician licensed by the state board of medicine stating that the physical condition of the child is such that all or any of the required immunizations would endanger the life or health of the child shall be exempt from the provisions of this section. Any minor child whose parent or guardian has submitted a signed statement to officials of the daycare facility stating their objections on religious or other grounds shall be exempt from the provisions of this sec- tion.
+
+Approved March 22, 2011.
