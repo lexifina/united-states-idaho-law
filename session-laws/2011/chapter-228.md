@@ -1,0 +1,11 @@
+# 2011 Session Laws, Chapter 228 (H.B. No. 207, As Amended)
+
+CHAPTER 228 (H.B. No. 207, As Amended) AN ACT RELATING TO THE IDAHO BUILDING CODE ACT; AMENDING SECTION 39 - 4111, IDAHO CODE, TO REVISE PROVISIONS RELATING TO CERTAIN PERMITS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 39 - 4111, Idaho Code, be, and the same is hereby amended to read as follows: 39 - 4111. PERMITS REQUIRED. (1) It shall be unlawful for any person to do, or cause or permit to be done, whether acting as principal, agent or
+
+C. 229 2011 IDAHO SESSION LAWS 623 employee, any construction, improvement, extension or alteration of any building, residence or structure, coming under the purview of the division, in the state of Idaho without first procuring a permit from the division authorizing such work to be done. (2) It shall be unlawful for any person to do, or cause or permit to be done, whether acting as principal, agent or employee, any construction, im- provement, extension or alteration of any building, residence or structure in a local government jurisdiction enforcing building codes, without first procuring a permit in accordance with the applicable ordinance or ordinances of the local government. (3) Subject to building code requirements governing accessibility, no permit shall require that any improvement, extension or alteration of any building, residence or structure include an upgrade to comply with building code requirements in unaffected existing parts of the building, residence or structure where the existing parts complied with the applicable build - ing code in effect when such parts were constructed. This limitation shall not apply where the division or enforcing jurisdiction identifies a specific substantial safety hazard that would be created in the existing building, residence or structure by reason of the new improvement, extension or alter - ation, provided that any additional permitting requirement shall be limited to correcting the specific substantial safety hazard. The burden shall be upon the division or enforcing jurisdiction to prove the existence of such specific substantial safety hazard. The permit shall identify the specific hazard and the basis for determining that it is a substantial hazard.
+
+Approved April 6, 2011.
