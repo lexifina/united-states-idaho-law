@@ -1,0 +1,19 @@
+# 2012 Session Laws, Chapter 11 (S.B. No. 1257)
+
+CHAPTER 11 (S.B. No. 1257) AN ACT RELATING TO THE APPROPRIATION TO THE DEPARTMENT OF ADMINISTRATION; AMEND- ING SECTION 2, CHAPTER 292, LAWS OF 2011, TO REVISE THE APPROPRIATION TO THE DEPARTMENT OF ADMINISTRATION FOR FISCAL YEAR 2012; AND DECLARING AN EMERGENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 2, Chapter 292, Laws of 2011, be, and the same is hereby amended to read as follows:
+
+SECTION 2. There is hereby appropriated to the Department of Adminis- tration, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2011, through June 30, 2012:
+
+20 IDAHO SESSION LAWS C. 11 2012 FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL I. DIRECTOR'S OFFICE (MANAGEMENT SERVICES) : FROM: General Fund $140,300 $47,500 $187,800 Indirect Cost Recovery Fund 488,200 240,100 728,300 619,200 250,700 869,900 Administration and Accounting Services Fund 25,200 25,200 50,000 10,000 60,000 Industrial Special Indemnity Fund 147,500 107,200 254,700 TOTAL $801,200 $394,800 $1,196,000 $957,000 $415,400 $1,372,400 II. ADMINISTRATIVE RULES: FROM: Administrative Code Fund $201,000 $310,900 $511,900 III. INFORMATION TECHNOLOGY RESOURCE MGMT COUNCIL: FROM: General Fund $66,800 $9,500 $76,300 Administration and Accounting Services Fund 408,700 137,500 546,200 TOTAL $475,500 $147,000 $622,500 IV. INFORMATION TECHNOLOGY: FROM: General Fund $549,700 $430,800 $980,500 Idaho Education Network Fund 354,400 2,055,400 $590,200 3,000,000 2,545,400 $100,200 Indirect Cost Recovery Fund 422,400 42,700 7,500 472,600 67,600 497,500 Administration and Accounting Services Fund 388,500 375,000 0 763,500 484,100 872,600 TOTAL $1,715,000 $2,903,900 $597,700 $5,216,600 $3,527,900 $107,700 $5,350,600
+
+C. 11 2012 IDAHO SESSION LAWS 21 FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL V. PUBLIC WORKS: FROM: General Fund $293,100 $293,100 Permanent Building Fund $1,688,600 669,500 $104,000 2,462,100 Administration and Accounting Services Fund 1,493,700 4,364,500 0 5,858,200 5,705,000 7,198,700 TOTAL $3,182,300 $5,327,100 $104,000 $8,613,400 $6,667,600 $9,953,900 VI. PURCHASING: FROM: General Fund $660,400 $660,400 Administration and Accounting Services Fund 860,000 $1,161,500 $280,000 2,301,500 Federal Surplus Property Revolving Fund 109,900 156,900 0 266,800 TOTAL $1,630,300 $1,318,400 $280,000 $3,228,700 VII. INSURANCE MANAGEMENT: FROM: Employee Group Insurance Fund $262,400 $431,100 $693,500 $471,100 $733,500 Retained Risk Fund 396,900 177,500 574,400 TOTAL $659,300 $608,600 $1,267,900 $648,600 $1,307,900 VIII. BOND PAYMENTS: FROM: General Fund $2,687,400 $1,680,200 $4,367,600 Permanent Building Fund 9,073,200 18,288,200 27,361,400 9,473,200 27,761,400 Administration and Accounting Services Fund 422,200 229,000 651,200 424,200 653,200 TOTAL $12,182,800 $20,197,400 $32,380,200 $12,584,800 $32,782,200
+
+22 IDAHO SESSION LAWS C. 12 2012 FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL GRAND TOTAL $8,664,600 $23,193,500 $21,179,100 $53,037,200 $8,820,400 $25,620,600 $20,689,100 $55,130,100
+
+SECTION 2. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval.
+
+Approved February 14, 2012.
