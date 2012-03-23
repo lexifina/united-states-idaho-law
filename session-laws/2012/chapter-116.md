@@ -1,0 +1,17 @@
+# 2012 Session Laws, Chapter 116 (H.B. No. 621)
+
+CHAPTER 116 (H.B. No. 621) AN ACT APPROPRIATING MONEYS TO THE STATE TREASURER FOR FISCAL YEAR 2013; LIMITING THE NUMBER OF FULL - TIME EQUIVALENT POSITIONS; PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION AND BENEFITS; AND PROVIDING LEGISLATIVE INTENT REQUIRING THAT CERTAIN MONEYS BE EXPENDED FOR BANK SERVICE FEES.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the State Treasurer, the following amounts to be expended for the designated expense classes, from the listed funds for the period July 1, 2012, through June 30, 2013: FOR FOR PERSONNEL OPERATING COSTS EXPENDITURES TOTAL FROM: General Fund $833,700 $507,900 $1,341,600 State Treasurer LGIP Fund 374,900 70,600 445,500 Treasurer's Office - Professional Services Fund 375,000 88,700 463,700 Idaho Millennium Income Fund 80,000 80,000 Abandoned Property Trust - Unclaimed Property Fund 447,900 436,600 884,500 TOTAL $2,031,500 $1,183,800 $3,215,300
+
+320 IDAHO SESSION LAWS C. 117 2012
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the State Treasurer is authorized no more than twenty - six (26) full - time equivalent positions at any point during the period July 1, 2012, through June 30, 2013, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. EMPLOYEE COMPENSATION AND BENEFITS. The Legislature rec- ognizes and thanks all state workers for their dedication, professionalism and for the personal sacrifices they make every day in the performance of their duties to serve our citizens. In accordance with the provisions of Section 67 - 5309C, Idaho Code, the Legislature supports the Governor's rec- ommendation in not making changes in annual salaries and benefits for state employees based upon labor markets or specific occupational inequities; directs agencies and institutions that have excess personnel cost appro- priations or salary savings due to turnover to use such funding for a merit increase component, notwithstanding the provisions of Section 67 - 5309B(4), Idaho Code, to recognize and reward permanent and temporary state employees; and does provide funding to agencies and institutions to provide a two percent (2%) pay increase for all classified and nonclassified permanent performing employees. Performing employees shall be all permanent employ- ees, including adjunct faculty at colleges and universities, who have been rated as "achieves" or better on a performance plan if required by Division of Human Resources rule, including probationary permanent employees making satisfactory progress. The Legislature supports the Governor's recommenda- tion to fund increases in the cost of health insurance benefits and directs the director of the Department of Administration, as the administrator of the state insurance plan, to maintain the current benefit package to the extent possible, which may require a cost sharing on the part of employees for the increased cost of the health insurance plan.
+
+SECTION 4. LEGISLATIVE INTENT. Of the amount appropriated in Section 1 of this act, $435,900 or so much thereof as is necessary, is to be used solely and only for the payment of bank service fees for the period July 1, 2012, through June 30, 2013.
+
+Approved March 23, 2012.
