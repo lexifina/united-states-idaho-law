@@ -1,0 +1,15 @@
+# 2012 Session Laws, Chapter 130 (S.B. No. 1353)
+
+CHAPTER 130 (S.B. No. 1353) AN ACT APPROPRIATING MONEYS TO THE DIVISION OF BUILDING SAFETY FOR FISCAL YEAR 2013; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSI- TIONS; AND PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION AND BENEFITS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Division of Building Safety, the following amounts to be expended for the designated expense classes, from the listed funds for the period July 1, 2012, through June 30, 2013: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL FROM: State Regulatory Fund $8,038,200 $1,809,200 $201,400 $10,048,800 Miscellaneous Revenue/Industrial Safety Fund 609,400 92,500 19,700 721,600 Miscellaneous Revenue/Logging Fund 325,100 71,600 20,900 417,600 Federal Grant Fund 36,500 6,000 0 42,500 TOTAL $9,009,200 $1,979,300 $242,000 $11,230,500
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Division of Building Safety is authorized no more than one hundred thirty - one (131) full - time equivalent positions at any point during the period July 1, 2012, through June 30, 2013, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. EMPLOYEE COMPENSATION AND BENEFITS. The Legislature rec- ognizes and thanks all state workers for their dedication, professionalism and for the personal sacrifices they make every day in the performance of their duties to serve our citizens. In accordance with the provisions of Section 67 - 5309C, Idaho Code, the Legislature supports the Governor's rec- ommendation in not making changes in annual salaries and benefits for state employees based upon labor markets or specific occupational inequities; directs agencies and institutions that have excess personnel cost appro- priations or salary savings due to turnover to use such funding for a merit increase component, notwithstanding the provisions of Section 67 - 5309B(4), Idaho Code, to recognize and reward permanent and temporary state employees; and does provide funding to agencies and institutions to provide a two percent (2%) pay increase for all classified and nonclassified permanent performing employees. Performing employees shall be all permanent employ- ees, including adjunct faculty at colleges and universities, who have been rated as "achieves" or better on a performance plan if required by Division of Human Resources rule, including probationary permanent employees making satisfactory progress. The Legislature supports the Governor's recommenda- tion to fund increases in the cost of health insurance benefits and directs
+
+C. 131 2012 IDAHO SESSION LAWS 355 the director of the Department of Administration, as the administrator of the state insurance plan, to maintain the current benefit package to the extent possible, which may require a cost sharing on the part of employees for the increased cost of the health insurance plan.
+
+Approved March 26, 2012.
