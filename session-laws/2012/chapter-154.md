@@ -1,0 +1,15 @@
+# 2012 Session Laws, Chapter 154 (S.B. No. 1381)
+
+CHAPTER 154 (S.B. No. 1381) AN ACT APPROPRIATING MONEYS TO THE IDAHO EDUCATIONAL PUBLIC BROADCASTING SYSTEM FOR FISCAL YEAR 2013; PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION AND BENEFITS; AND LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Idaho Educational Public Broadcasting System, the following amounts to be expended for the designated expense classes, from the listed funds for the period July 1, 2012, through June 30, 2013: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL FROM: General Fund $738,700 $658,700 $189,600 $1,587,000 Miscellaneous Revenue Fund 955,700 10,000 0 965,700 TOTAL $1,694,400 $668,700 $189,600 $2,552,700
+
+SECTION 2. EMPLOYEE COMPENSATION AND BENEFITS. The Legislature rec- ognizes and thanks all state workers for their dedication, professionalism and for the personal sacrifices they make every day in the performance of their duties to serve our citizens. In accordance with the provisions of Section 67 - 5309C, Idaho Code, the Legislature supports the Governor's rec- ommendation in not making changes in annual salaries and benefits for state employees based upon labor markets or specific occupational inequities; directs agencies and institutions that have excess personnel cost appro- priations or salary savings due to turnover to use such funding for a merit increase component, notwithstanding the provisions of Section 67 - 5309B(4), Idaho Code, to recognize and reward permanent and temporary state employees; and does provide funding to agencies and institutions to provide a two percent (2%) pay increase for all classified and nonclassified permanent performing employees. Performing employees shall be all permanent employ- ees, including adjunct faculty at colleges and universities, who have been
+
+C. 155 2012 IDAHO SESSION LAWS 429 rated as "achieves" or better on a performance plan if required by Division of Human Resources rule, including probationary permanent employees making satisfactory progress. The Legislature supports the Governor's recommenda- tion to fund increases in the cost of health insurance benefits and directs the director of the Department of Administration, as the administrator of the state insurance plan, to maintain the current benefit package to the extent possible, which may require a cost sharing on the part of employees for the increased cost of the health insurance plan.
+
+SECTION 3. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Idaho Educational Public Broadcasting System is authorized no more than thirty - one (31) full - time equivalent positions at any point during the period July 1, 2012, through June 30, 2013, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+Approved March 27, 2012.
