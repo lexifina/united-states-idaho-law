@@ -1,0 +1,11 @@
+# 2012 Session Laws, Chapter 167 (H.B. No. 541)
+
+CHAPTER 167 (H.B. No. 541) AN ACT RELATING TO HEALTH CARE ORGANIZATIONS; AMENDING CHAPTER 13, TITLE 39, IDAHO CODE, BY THE ADDITION OF A NEW SECTION 39 - 1392g, IDAHO CODE, TO PROHIBIT ECONOMIC CREDENTIALING OF MEDICAL STAFF MEMBERSHIP IN HEALTH CARE ORGA- NIZATIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Chapter 13, Title 39, Idaho Code, be, and the same is hereby amended by the addition thereto of a NEW SECTION , to be known and des- ignated as Section 39 - 1392g, Idaho Code, and to read as follows: 39 - 1392g. MEDICAL STAFF MEMBERSHIP AND PRIVILEGES. (1) Except as specifically provided in subsection (2) of this section, nothing in this section shall in any way change the authority of the governing body of any
+
+448 IDAHO SESSION LAWS C. 168 2012 health care organization to make such rules, regulations, standards or qualifications for medical staff membership as it, in its discretion, may deem necessary or advisable, or to grant or refuse membership on a medical staff. (2) An applicant for medical staff membership or privileges in a health care organization that has an organized medical staff, an applicant for reappointment to the medical staff of such health care organization, or a current member of the medical staff of such health care organization shall not be denied medical staff membership or privileges, nor shall membership or privileges be withdrawn, revoked, suspended or limited by such health care organization for the reason that: (a) The applicant or current member of the medical staff holds an owner- ship interest in one (1) or more competing health care organizations; (b) The applicant or current member of the medical staff is affiliated with one (1) or more competing health care organizations; or (c) The applicant or current member of the medical staff is a competitor of one (1) or more members of the medical staff. (3) Nothing in this section shall require a health care organization to grant privileges to an applicant for services that are subject to an exclu- sive contract or not offered in that facility. (4) Nothing in this section shall be interpreted as changing the priv- ilege, confidentiality, discoverability and admissibility of the informa- tion and records granted in section 39 - 1392b, Idaho Code.
+
+Approved March 27, 2012.
