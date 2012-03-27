@@ -1,0 +1,19 @@
+# 2012 Session Laws, Chapter 172 (H.B. No. 637)
+
+CHAPTER 172 (H.B. No. 637) AN ACT APPROPRIATING MONEYS TO THE ATTORNEY GENERAL FOR FISCAL YEAR 2013; LIMITING THE NUMBER OF FULL - TIME EQUIVALENT POSITIONS; EXEMPTING APPROPRIATION FROM OBJECT AND PROGRAM TRANSFER LIMITATIONS; AND PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION AND BENEFITS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Attorney General, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2012, through June 30, 2013: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL I. STATE LEGAL SERVICES: FROM: General Fund $15,155,600 $689,900 $15,845,500
+
+454 IDAHO SESSION LAWS C. 172 2012 FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL American Reinvestment Fund 189,200 189,200 Consumer Protection Fund 320,600 166,800 $38,000 525,400 Professional Services Fund 431,100 20,000 451,100 Federal Grant Fund 698,200 346,600 0 1,044,800 TOTAL $16,605,500 $1,412,500 $38,000 $18,056,000 II. SPECIAL LITIGATION: FROM: General Fund $669,400 $669,400 GRAND TOTAL $16,605,500 $2,081,900 $38,000 $18,725,400
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Attorney General is authorized no more than one hundred ninety - three and six - tenths (193.6) full - time equivalent positions at any point during the period July 1, 2012, through June 30, 2013, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so autho- rized.
+
+SECTION 3. EXEMPTIONS FROM OBJECT AND PROGRAM TRANSFER LIMITATIONS. For fiscal year 2013, the Attorney General is hereby exempted from the pro- visions of Section 67 - 3511(1),(2) and (3), Idaho Code, allowing unlimited transfers between object codes and between programs, for all moneys appro- priated to it for the period July 1, 2012, through June 30, 2013. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+SECTION 4. EMPLOYEE COMPENSATION AND BENEFITS. The Legislature rec- ognizes and thanks all state workers for their dedication, professionalism and for the personal sacrifices they make every day in the performance of their duties to serve our citizens. In accordance with the provisions of Section 67 - 5309C, Idaho Code, the Legislature supports the Governor's rec- ommendation in not making changes in annual salaries and benefits for state employees based upon labor markets or specific occupational inequities; directs agencies and institutions that have excess personnel cost appro- priations or salary savings due to turnover to use such funding for a merit increase component, notwithstanding the provisions of Section 67 - 5309B(4), Idaho Code, to recognize and reward permanent and temporary state employees; and does provide funding to agencies and institutions to provide a two percent (2%) pay increase for all classified and nonclassified permanent performing employees. Performing employees shall be all permanent employ- ees, including adjunct faculty at colleges and universities, who have been rated as "achieves" or better on a performance plan if required by Division of Human Resources rule, including probationary permanent employees making satisfactory progress. The Legislature supports the Governor's recommenda-
+
+C. 173 2012 IDAHO SESSION LAWS 455 tion to fund increases in the cost of health insurance benefits and directs the director of the Department of Administration, as the administrator of the state insurance plan, to maintain the current benefit package to the extent possible, which may require a cost sharing on the part of employees for the increased cost of the health insurance plan.
+
+Approved March 27, 2012.
