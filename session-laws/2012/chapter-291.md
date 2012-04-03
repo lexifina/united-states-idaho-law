@@ -1,0 +1,13 @@
+# 2012 Session Laws, Chapter 291 (S.B. No. 1407)
+
+CHAPTER 291 (S.B. No. 1407) AN ACT RELATING TO THE DEPARTMENT OF COMMERCE; AMENDING SECTION 67 - 4702, IDAHO CODE, TO PROVIDE THAT FOR THE PURPOSES OF INTERNATIONAL TRADE, THE DIRECTOR OF THE DEPARTMENT OF COMMERCE MAY USE THE TITLE OF SECRETARY OF THE DEPARTMENT; AND DECLARING AN EMERGENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 67 - 4702, Idaho Code, be, and the same is hereby amended to read as follows: 67 - 4702. AUTHORITY AND DUTIES OF THE DIRECTOR. (1) The director of the department of commerce, hereafter the director, shall administer the provi- sions of this chapter and perform such other duties relating to commerce as may be imposed upon him by law. The director shall have the authority to em- ploy individuals, make expenditures, require reports, make investigations, perform travel and take other actions deemed necessary. The director shall organize the department which shall, for the purposes of section 20, article IV, of the constitution of the state of Idaho, be an executive department of the state government. The director shall have an official seal which shall be judicially noticed. (2) The director shall have the authority pursuant to chapter 52, title 67, Idaho Code, to adopt, amend, or rescind rules as he deems necessary for the proper performance of all duties imposed upon him by law. (3) Subject to the provisions of chapter 53, title 67, Idaho Code, the director is authorized and directed to provide for a merit system for the de- partment covering all persons, except the director, the division adminis- trators, and two (2) exempt positions to serve at the pleasure of the direc- tor. (4) The director shall make recommendations for amendments to laws he is charged to implement as he deems proper. (5) The director shall have all the powers and duties as may have been or could have been exercised by his predecessors in law, except those powers and duties granted and reserved to the director of the department of labor in titles 44, 45, 63 and 72, Idaho Code, and he shall be the successor in law to all contractual obligations entered into by his predecessors in law, except for those contracts of the department of labor, or contracts pertaining to
+
+806 IDAHO SESSION LAWS C. 292 2012 any power or duty granted and reserved to the director of the department of labor in titles 44, 45, 63 and 72, Idaho Code. (6) For the purposes of international trade, the director may use the title of secretary of the department.
+
+SECTION 2. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval.
+
+Approved April 3, 2012.
