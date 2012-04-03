@@ -1,0 +1,13 @@
+# 2012 Session Laws, Chapter 219 (H.B. No. 613)
+
+CHAPTER 219 (H.B. No. 613) AN ACT RELATING TO THE IDAHO TRAVEL AND CONVENTION INDUSTRY COUNCIL; AMENDING SECTION 67 - 4712, IDAHO CODE, TO REVISE PROVISIONS RELATING TO THE IDAHO TRAVEL AND CONVENTION INDUSTRY COUNCIL MEMBERS AND TO MAKE A TECHNI- CAL CORRECTION; AND AMENDING SECTION 67 - 4713, IDAHO CODE, TO REVISE PROVISIONS RELATING TO THE TERM OF OFFICE AND REMOVAL OF MEMBERS OF THE IDAHO TRAVEL AND CONVENTION INDUSTRY COUNCIL AND TO MAKE TECHNICAL CORRECTIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 67 - 4712, Idaho Code, be, and the same is hereby amended to read as follows: 67 - 4712. IDAHO TRAVEL AND CONVENTION INDUSTRY COUNCIL - - CREATED - - APPOINTMENT OF MEMBERS. There is hereby created an advisory council to advise, as provided by this act, the department on matters related to the travel and convention industry. The council shall consist of eight (8) persons , who shall be appointed by and serve at the pleasure of the governor. The term of office of members of the council shall be three (3) years commenc- ing on July January 1. An incumbent member whose term is scheduled to expire on July 1, 2012, shall serve until January 1, 2013.
+
+SECTION 2. That Section 67 - 4713, Idaho Code, be, and the same is hereby amended to read as follows: 67 - 4713. MEMBERS' QUALIFICATIONS - - TERM OF OFFICE - - CONFLICT OF IN- TEREST. (1) Members of the council shall be individuals actively involved in the state's travel and convention industry , as a career or as an investment. Their selection shall be made with regard to their ability and disposition to serve the state's interest , and their knowledge of the state's travel in- dustry. There shall be one (1) member appointed from each of the seven (7) planning regions of the state and one (1) member shall serve in a statewide capacity. (2) Members of the council may not serve more than two (2) consecutive terms, nor may they hold or file for any partisan elective political office while a member of the council. (3) A member of the council may be removed for inefficiency, neglect of duty, misconduct in office or if he is no longer a resident of the district from which he was appointed. Should a vacancy occur on the council, the gov- ernor shall appoint a person from the proper region , to fulfill the remaining term of the vacant position. (4) Any member of the council who has a direct interest in any grant ap- plication or proposal being considered by the council , must shall disclose such interest , and must shall refrain from voting on the application or pro- posal.
+
+Approved April 3, 2012.
+
+C. 220 2012 IDAHO SESSION LAWS 601
