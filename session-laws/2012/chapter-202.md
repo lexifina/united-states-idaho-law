@@ -1,0 +1,13 @@
+# 2012 Session Laws, Chapter 202 (H.B. No. 485, As Amended)
+
+CHAPTER 202 (H.B. No. 485, As Amended) AN ACT RELATING TO INCOME TAX DEDUCTIONS; AMENDING SECTION 63 - 3022B, IDAHO CODE, TO REVISE THE ELIGIBILITY CRITERIA FOR TAKING A STATE INCOME TAX DEDUCTION FOR INSTALLING ENERGY EFFICIENCY UPGRADE MEASURES WITHIN EXISTING RES- IDENCES; DECLARING AN EMERGENCY AND PROVIDING RETROACTIVE APPLICATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 63 - 3022B, Idaho Code, be, and the same is hereby amended to read as follows: 63 - 3022B. DEDUCTION FOR INSULATION OF RESIDENCES ENERGY EFFICIENCY UPGRADES . For taxable years commencing on and after January 1, 1976, an (1) An individual taxpayer may deduct from taxable income an amount actually paid or accrued by the individual taxpayer during the taxable year for the actual installation , but not replacement, of insulation within any existing building in the state of Idaho which serves as a place of residence of the individual taxpayer. As used in this section, "insulation" means any material commonly used in the building industry and actually installed for the purpose of retarding the passage of heat energy into or out of a building, including but not limited to, such items as fiberglass insulation, weather stripping, double pane windows, and storm doors and windows of energy efficiency upgrade measures within any existing residence . As used in this section, "existing building residence " means any building residence that serves as the place of residence of the individual taxpayer in being, under construction, or subject to an outstanding legal building permit on the effective date of this act or before January 1, 2002 . (2) As used in this section: (a) "Energy efficiency upgrade measure" means an energy efficiency im- provement to the building envelope or duct system that meets or exceeds the minimum value for the improved component established by the version of the international energy conservation code (IECC) in effect in Idaho during the taxable year in which the improvement is made or accrued. (b) "Energy efficiency upgrade measure" includes: (i) Insulation that shall be added to existing insulation not in replacement of existing insulation; (ii) Windows that may replace less efficient existing windows; (iii) Storm windows; (iv) Weather stripping and caulking; and (v) Duct sealing and insulation. Duct sealing requires mechani- cal fastening of joints and mastic sealant.
+
+SECTION 2. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval, and retroactively to January 1, 2012.
+
+Approved April 3, 2012.
+
+C. 203 2012 IDAHO SESSION LAWS 543
