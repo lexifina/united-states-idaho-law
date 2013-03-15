@@ -1,0 +1,17 @@
+# 2013 Session Laws, Chapter 87 (H.B. No. 210)
+
+CHAPTER 87 (H.B. No. 210) AN ACT RELATING TO THE APPROPRIATION TO THE DEPARTMENT OF HEALTH AND WELFARE FOR THE DIVISIONS OF MEDICAL ASSISTANCE SERVICES AND LICENSING AND CERTIFICA- TION; AMENDING SECTION 1, CHAPTER 247, LAWS OF 2012, TO REVISE THE AP- PROPRIATION FOR FISCAL YEAR 2013; AND DECLARING AN EMERGENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 1, Chapter 247, Laws of 2012, be, and the same is hereby amended to read as follows:
+
+SECTION 1. There is hereby appropriated to the Department of Health and Welfare, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2012, through June 30, 2013: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. MEDICAL ASSISTANCE SERVICES: A. MEDICAID ADMINISTRATION & MEDICAL MGMT: FROM: Cooperative Welfare (General) Fund $5,498,500 $7,829,500 $6,000 $1,219,200 $14,553,200 Idaho Health Insurance Access Card Fund 152,000 152,000 Cooperative Welfare (Dedicated) Fund 10,600 9,083,800 9,094,400 Cooperative Welfare (Federal) Fund 9,332,000 36,794,500 35,000 1,638,600 47,800,100 TOTAL $14,841,100 $53,859,800 $41,000 $2,857,800 $71,599,700 B. COORDINATED MEDICAID PLAN: FROM: Cooperative Welfare (General) Fund $124,151,400 $124,151,400 $121,673,400 $121,673,400 Hospital Assessment Fund 25,319,000 25,319,000 Cooperative Welfare (Dedicated) Fund 800,300 800,300 Cooperative Welfare (Federal) Fund 269,720,100 269,720,100 269,787,900 269,787,900 TOTAL $419,990,800 $419,990,800 $417,580,600 $417,580,600
+
+C. 87 2013 IDAHO SESSION LAWS 211 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL C. ENHANCED MEDICAID PLAN: FROM: Cooperative Welfare (General) Fund $219,924,900 $219,924,900 $219,881,400 $219,881,400 Idaho Health Insurance Access Card Fund 1,551,400 1,551,400 Medical Assistance Fund 2,500 2,500 Hospital Assessment Fund 11,347,600 11,347,600 Cooperative Welfare (Dedicated) Fund 121,985,600 121,985,600 Cooperative Welfare (Federal) Fund 528,950,900 528,950,900 538,531,900 538,531,900 TOTAL $883,762,900 $883,762,900 $893,300,400 $893,300,400 D. BASIC MEDICAID PLAN: FROM: Cooperative Welfare (General) Fund $115,547,700 $115,547,700 $113,559,300 $113,559,300 Idaho Health Insurance Access Card Fund 4,077,100 4,077,100 Hospital Assessment Fund 22,322,700 22,322,700 Cooperative Welfare (Dedicated) Fund 2,971,100 2,971,100 Cooperative Welfare (Federal) Fund 391,087,500 391,087,500 TOTAL $536,006,100 $536,006,100 $534,017,700 $534,017,700 DIVISION TOTAL $14,841,100 $53,859,800 $41,000 $1,842,617,600 $1,911,359,500 $1,847,756,500 $1,916,498,400 II. LICENSING AND CERTIFICATION: FROM: Cooperative Welfare (General) Fund $1,034,900 $271,700 $1,306,600 Cooperative Welfare (Dedicated) Fund 602,300 12,200 614,500
+
+212 IDAHO SESSION LAWS C. 88 2013 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL Cooperative Welfare (Federal) Fund 2,505,100 615,100 3,120,200 TOTAL $4,142,300 $899,000 $5,041,300 GRAND TOTAL $18,983,400 $54,758,800 $41,000 $1,842,617,600 $1,916,400,800 $1,847,756,500 $1,921,539,700
+
+SECTION 2. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval.
+
+Approved March 15, 2013.
