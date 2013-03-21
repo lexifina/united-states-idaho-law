@@ -1,0 +1,9 @@
+# 2013 Session Laws, Chapter 102 (H.B. No. 43)
+
+CHAPTER 102 (H.B. No. 43) AN ACT RELATING TO THE ECONOMIC ADVISORY COUNCIL FOR THE DEPARTMENT OF COMMERCE; AMENDING SECTION 67 - 4704, IDAHO CODE, TO CLARIFY THAT MEMBERS OF THE ECONOMIC ADVISORY COUNCIL SERVE AT THE PLEASURE OF THE GOVERNOR AND TO PROVIDE THAT NO MORE THAN FOUR MEMBERS OF THE ECONOMIC ADVISORY COUNCIL SHALL BE FROM ANY ONE POLITICAL PARTY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 67 - 4704, Idaho Code, be, and the same is hereby amended to read as follows: 67 - 4704. ECONOMIC ADVISORY COUNCIL - - APPOINTMENT OF MEMBERS - - QUAL- IFICATIONS. There shall be an economic advisory council to advise the de- partment in the preparation and execution of plans, projects and programs in the furtherance of the power and duties conferred by section 67 - 4703, Idaho Code. The director shall consult, confer and advise with the advisory coun- cil in connection with all decisions concerning the administration and de- velopment of such plans, projects and programs. The approval of the advisory council shall be a condition precedent to the undertaking of action in the implementation of such plans, projects and programs by the department. The advisory council shall consist of seven (7) persons, who shall be appointed by and serve at the pleasure of the governor, and who shall serve for three (3) year terms. They shall serve and shall be compensated as provided by sec- tion 59 - 509(b), Idaho Code. One (1) person shall be appointed to represent each of the six (6) planning regions of the state and one (1) member shall serve in a statewide capacity. Membership shall be divided between polit- ical parties No more than four (4) members of the economic advisory council shall be from any one (1) political party .
+
+Approved March 21, 2013.
