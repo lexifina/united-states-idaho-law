@@ -1,0 +1,15 @@
+# 2013 Session Laws, Chapter 163 (S.B. No. 1140)
+
+CHAPTER 163 (S.B. No. 1140) AN ACT APPROPRIATING MONEYS TO THE DEPARTMENT OF SELF - GOVERNING AGENCIES FOR THE MEDICAL BOARDS FOR FISCAL YEAR 2014; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; AND PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Medical Boards, the fol- lowing amounts to be expended according to the designated programs and ex- pense classes, from the listed funds for the period July 1, 2013, through June 30, 2014: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL I. BOARD OF DENTISTRY: FROM: State Regulatory Fund $235,600 $247,600 $6,400 $489,600 II. BOARD OF MEDICINE: FROM: State Regulatory Fund $851,100 $762,800 $3,600 $1,617,500 III. BOARD OF NURSING: FROM: State Regulatory Fund $624,400 $605,900 $10,200 $1,240,500 IV. BOARD OF PHARMACY: FROM: State Regulatory Fund $892,800 $537,900 $1,430,700 Federal Grant Fund 0 58,900 58,900 TOTAL $892,800 $596,800 $1,489,600 V. BOARD OF VETERINARY MEDICINE: FROM: State Regulatory Fund $130,700 $107,900 $238,600 GRAND TOTAL $2,734,600 $2,321,000 $20,200 $5,075,800
+
+C. 164 2013 IDAHO SESSION LAWS 379
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, each of the programs in the Medical Boards is authorized no more than the number of full - time equivalent positions listed below at any point during the period July 1, 2013, through June 30, 2014, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized. Board of Dentistry . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Three (3) Board of Medicine . . . . . . . . . . . . . . . . . . . Thirteen and eight - tenths (13.8) Board of Nursing . . . . . . . . . . . . . . . . . . . . . . . . . . Ten and five - tenths (10.5) Board of Pharmacy . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Fourteen (14) Board of Veterinary Medicine . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . Two (2)
+
+SECTION 3. EMPLOYEE COMPENSATION. The Legislature finds that investing in state employee compensation should remain a high priority even in tough economic times, and therefore strongly encourages agency directors, insti- tution executives and the Division of Financial Management to approve the use of salary savings to provide either one - time or ongoing merit increases for deserving employees, and also target employees who are below policy com- pensation. Such salary savings could result from turnover and attrition, or be the result of innovation and reorganization efforts that create savings. Such savings should be reinvested in employees. Agencies are cautioned to use one - time funding for one - time payments and ongoing funding for permanent pay increases.
+
+Approved March 22, 2013.
