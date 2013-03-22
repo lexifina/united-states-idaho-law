@@ -1,0 +1,15 @@
+# 2013 Session Laws, Chapter 155 (S.B. No. 1098)
+
+CHAPTER 155 (S.B. No. 1098) AN ACT RELATING TO EDUCATION; AMENDING SECTION 33 - 1272, IDAHO CODE, TO REVISE A DEFINITION AND TO MAKE TECHNICAL CORRECTIONS; AMENDING CHAPTER 12, TITLE 33, IDAHO CODE, BY THE ADDITION OF A NEW SECTION 33 - 1273A, IDAHO CODE, TO ESTABLISH PROVISIONS RELATING TO NEGOTIATIONS IN OPEN SESSION, TO ESTABLISH THAT CERTAIN DOCUMENTATION SHALL BE SUBJECT TO CERTAIN DISCLOSURE LAWS AND TO PROVIDE FOR NOTICE; AND DECLARING AN EMERGENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 33 - 1272, Idaho Code, be, and the same is hereby amended to read as follows: 33 - 1272. DEFINITIONS. Definition of terms as used in this act: ( 1 . ) "Professional employee" means any certificated employee of a school district, including charter districts; provided , however, that superintendents, supervisors or principals may be excluded from the profes- sional employee group if a negotiation agreement between the board and local education organization so specifies. ( 2 . ) "Local education organization" means any local district organiza- tion duly chosen and selected by a majority of the professional employees as their representative organization for negotiations under this act. ( 3 . ) "Negotiations" mean s publicly meeting and conferring in good faith by a local board of trustees and the authorized local education organ- ization, or the respective designated representatives of both parties for the purpose of reaching an agreement, upon matters and conditions subject to negotiations as specified in a negotiation agreement between said parties.
+
+SECTION 2. That Chapter 12, Title 33, Idaho Code, be, and the same is hereby amended by the addition thereto of a NEW SECTION , to be known and des- ignated as Section 33 - 1273A, Idaho Code, and to read as follows: 33 - 1273A. NEGOTIATIONS IN OPEN SESSION. (1) Any other provision of law notwithstanding, including any provisions to the contrary in section 67 - 2345, Idaho Code, all negotiations pursuant to this act shall be in open session and shall be open and available for the public to attend. (2) All documentation exchanged between the parties during negoti- ations, including all offers, counteroffers and meeting minutes shall be subject to public writings disclosure laws. (3) Any other provision of law notwithstanding, including any other provisions to the contrary in sections 33 - 402 and 67 - 2343, Idaho Code, the district shall post notice of all negotiation sessions at the earliest possible time practicable. This shall be done by the district immediately posting notice of the negotiation session on the front page of its district website. If time permits, the district shall also post notice within twenty - four (24) hours at its regular meeting physical posting locations.
+
+SECTION 3. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval.
+
+Approved March 22, 2013.
+
+C. 156 2013 IDAHO SESSION LAWS 369
