@@ -1,0 +1,15 @@
+# 2013 Session Laws, Chapter 233 (H.B. No. 299)
+
+CHAPTER 233 (H.B. No. 299) AN ACT APPROPRIATING MONEYS TO THE DIVISION OF FINANCIAL MANAGEMENT FOR FISCAL YEAR 2014; LIMITING THE NUMBER OF FULL - TIME EQUIVALENT POSITIONS; AND PRO- VIDING GUIDANCE FOR EMPLOYEE COMPENSATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Division of Financial Management, the following amounts to be expended for the designated expense classes, from the listed funds for the period July 1, 2013, through June 30, 2014: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL FROM: General Fund $1,414,700 $164,000 $14,300 $1,593,000 Miscellaneous Revenue Fund 33,800 7,100 0 40,900 TOTAL $1,448,500 $171,100 $14,300 $1,633,900
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Division of Financial Management is authorized no more than sixteen (16) full - time equivalent positions at any point during the period July 1, 2013, through June 30, 2014, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. EMPLOYEE COMPENSATION. The Legislature finds that investing in state employee compensation should remain a high priority even in tough economic times, and therefore strongly encourages agency directors, insti- tution executives and the Division of Financial Management to approve the use of salary savings to provide either one - time or ongoing merit increases for deserving employees, and also target employees who are below policy com- pensation. Such salary savings could result from turnover and attrition, or
+
+548 IDAHO SESSION LAWS C. 234 2013 be the result of innovation and reorganization efforts that create savings. Such savings should be reinvested in employees. Agencies are cautioned to use one - time funding for one - time payments and ongoing funding for permanent pay increases.
+
+Approved April 2, 2013.
