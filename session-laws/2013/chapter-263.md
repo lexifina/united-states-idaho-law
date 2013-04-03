@@ -1,0 +1,11 @@
+# 2013 Session Laws, Chapter 263 (H.B. No. 138)
+
+CHAPTER 263 (H.B. No. 138) AN ACT RELATING TO PLATS AND VACATIONS; AMENDING SECTION 50 - 1310, IDAHO CODE, TO ESTABLISH ADDITIONAL PROVISIONS RELATING TO ACCEPTABLE METHODS OF COPYING A PLAT AND TO MAKE TECHNICAL CORRECTIONS; AND DECLARING AN EMERGENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 50 - 1310, Idaho Code, be, and the same is hereby amended to read as follows: 50 - 1310. FILING AND RECORDING - - RECORD OF PLATS - - FILING OF COPY. (1) All approved plats of subdivisions shall, upon the payment of the required fees, be filed by the county clerk or county recorder, and such filing with the date thereof shall be indorsed endorsed thereon. The plat or opaque copy thereof shall then be bound or filed with other plats of like character in a proper book or file designated as "Records of Plats." (2) At the time of filing such plat, the owner or his representative shall also file with the county clerk or county recorder one (1) copy thereof. The copy shall be upon stable base drafting film with a minimum base thickness of 0.003 inches. The image thereon shall be by a photographic process using a silver image emulsion , or a process by which a copy is produced using a copy machine or by digital scanning and reproduction using black opaque drafting film ink. If a copy machine or ink is used, the surface shall be coated with a suitable substance to assure permanent legibility . The copy and image thereon shall be waterproof, tear - resistant, flexi- ble, and capable of withstanding repeated handling, as well as providing archival permanence. The original plat shall be stored for safe keeping safekeeping in a reproducible condition by the county. It shall be proper for the recorder to maintain for public reference a set of counter maps that are prints of the original maps. The original maps shall be produced for comparison upon demand. Full scale copies thereof shall be made available to the public, at the cost allowed in section 31 - 3205, Idaho Code, by the county recorder.
+
+SECTION 2. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval.
+
+Approved April 3, 2013.
