@@ -1,0 +1,25 @@
+# 2013 Session Laws, Chapter 303 (H.B. No. 328)
+
+CHAPTER 303 (H.B. No. 328) AN ACT APPROPRIATING MONEYS TO THE DEPARTMENT OF HEALTH AND WELFARE FOR THE PUBLIC HEALTH SERVICES DIVISION FOR FISCAL YEAR 2014; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; PROVIDING FOR GENERAL FUND TRANSFERS TO THE COOPERATIVE WELFARE FUND; DIRECTING EXPENDITURES FOR TRUSTEE AND BENEFIT PAYMENTS; PROVIDING LEGISLATIVE INTENT FOR PROGRAM INTEGRITY; DIRECTING MANAGEMENT REVIEW; AND PROVIDING GUIDANCE FOR EM- PLOYEE COMPENSATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Health and Welfare, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2013, through June 30, 2014: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. PHYSICAL HEALTH SERVICES: FROM: Cooperative Welfare (General) Fund $1,299,200 $1,546,200 $1,084,600 $3,930,000 Idaho Immunization Dedicated Vaccine Fund 7,200,000 7,200,000 Cancer Control Fund 50,100 228,200 123,400 401,700 Central Tumor Registry Fund 182,700 182,700 Cooperative Welfare (Dedicated) Fund 1,584,200 1,861,700 10,186,700 13,632,600
+
+810 IDAHO SESSION LAWS C. 303 2013 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL Cooperative Welfare (Federal) Fund 5,047,200 6,919,400 38,655,800 50,622,400 TOTAL $7,980,700 $17,755,500 $50,233,200 $75,969,400 II. EMERGENCY MEDICAL SERVICES: FROM: Emergency Medical Services Fund $1,518,800 $909,100 $220,000 $2,647,900 Emergency Medical Services III Fund 1,400,000 1,400,000 Cooperative Welfare (Dedicated) Fund 240,600 341,300 581,900 Cooperative Welfare (Federal) Fund 846,400 1,286,300 4,517,100 6,649,800 TOTAL $2,605,800 $2,536,700 $6,137,100 $11,279,600 III. LABORATORY SERVICES: FROM: Cooperative Welfare (General) Fund $1,426,000 $488,200 $120,000 $2,034,200 Cooperative Welfare (Dedicated) Fund 432,200 199,300 631,500 Cooperative Welfare (Federal) Fund 901,700 949,000 0 1,850,700 TOTAL $2,759,900 $1,636,500 $120,000 $4,516,400 GRAND TOTAL $13,346,400 $21,928,700 $120,000 $56,370,300 $91,765,400
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Public Health Services Division in the Department of Health and Welfare is authorized no more than two hundred fourteen and forty - five hundredths (214.45) full - time equivalent positions at any point during the period July 1, 2013, through June 30, 2014, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be noti- fied promptly of any increased positions so authorized.
+
+SECTION 3. GENERAL FUND TRANSFERS. As appropriated, the State Con- troller shall make transfers from the General Fund to the Cooperative Welfare Fund, periodically, as requested by the director of the Department of Health and Welfare and approved by the Board of Examiners.
+
+SECTION 4. TRUSTEE AND BENEFIT PAYMENTS. Notwithstanding the provi- sions of Section 67 - 3511, Idaho Code, funds budgeted in the trustee and benefit payments expenditure class shall not be transferred to any other expense classes during fiscal year 2014.
+
+C. 304 2013 IDAHO SESSION LAWS 811
+
+SECTION 5. PROGRAM INTEGRITY. Notwithstanding any other provisions of law, it is hereby declared to be the intent of the Legislature that the De- partment of Health and Welfare shall be required to provide those services authorized or mandated by law in each program, only to the extent of funding and available resources appropriated for each budgeted program.
+
+SECTION 6. MANAGEMENT REVIEW. As provided for in Idaho Code Section 67 - 702(c) the Audit Division of the Legislative Services Office will perform a management review of the Department of Health and Welfare, Division of Public Health Services, for the fiscal years ended June 30, 2011, and June 30, 2012. The review will evaluate compliance with appropriation legisla- tion for the Division. Additionally, the review will identify potential accounting structure and staffing changes that would be necessary to convert from a single fund accounting process to a multi - fund structure that would differentiate between general, dedicated, and federal.
+
+SECTION 7. EMPLOYEE COMPENSATION. The Legislature finds that investing in state employee compensation should remain a high priority even in tough economic times, and therefore strongly encourages agency directors, insti- tution executives and the Division of Financial Management to approve the use of salary savings to provide either one - time or ongoing merit increases for deserving employees, and also target employees who are below policy com- pensation. Such salary savings could result from turnover and attrition, or be the result of innovation and reorganization efforts that create savings. Such savings should be reinvested in employees. Agencies are cautioned to use one - time funding for one - time payments and ongoing funding for permanent pay increases.
+
+Approved April 9, 2013.
