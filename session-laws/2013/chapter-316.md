@@ -1,0 +1,17 @@
+# 2013 Session Laws, Chapter 316 (S.B. No. 1180)
+
+CHAPTER 316 (S.B. No. 1180) AN ACT APPROPRIATING MONEYS TO THE STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO FOR SPECIAL PROGRAMS FOR FISCAL YEAR 2014; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; AND PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the State Board of Education and the Board of Regents of the University of Idaho, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2013, through June 30, 2014:
+
+824 IDAHO SESSION LAWS C. 316 2013 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. FOREST UTILIZATION RESEARCH: FROM: General Fund $569,200 $93,300 $4,900 $667,400 II. GEOLOGICAL SURVEY: FROM: General Fund $683,700 $16,000 $7,200 $706,900 III. SCHOLARSHIPS AND GRANTS: FROM: General Fund $58,100 $6,663,300 $6,721,400 Federal Grant Fund 17,200 $1,000 1,704,600 1,722,800 TOTAL $75,300 $1,000 $8,367,900 $8,444,200 IV. MUSEUM OF NATURAL HISTORY: FROM: General Fund $442,700 $13,800 $20,100 $476,600 V. SMALL BUSINESS DEVELOPMENT CENTERS: FROM: General Fund $248,800 $248,800 VI. TECHHELP: FROM: General Fund $144,400 $144,400 GRAND TOTAL $2,164,100 $124,100 $32,200 $8,367,900 $10,688,300
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, each of the programs in the State Board of Education and the Board of Regents of the University of Idaho specified in this section is authorized no more than the number of full - time equivalent positions shown at any point during the period July 1, 2013, through June 30, 2014, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized. Forest Utilization Research . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5.88 Geological Survey . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9.78 Scholarships and Grants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.35
+
+C. 317 2013 IDAHO SESSION LAWS 825 Museum of Natural History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.20 Small Business Development Centers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.87 TechHelp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.75
+
+SECTION 3. EMPLOYEE COMPENSATION. The Legislature finds that investing in state employee compensation should remain a high priority even in tough economic times, and therefore strongly encourages agency directors, insti- tution executives and the Division of Financial Management to approve the use of salary savings to provide either one - time or ongoing merit increases for deserving employees, and also target employees who are below policy com- pensation. Such salary savings could result from turnover and attrition, or be the result of innovation and reorganization efforts that create savings. Such savings should be reinvested in employees. Institutions are cautioned to use one - time funding for one - time payments and ongoing funding for perma- nent pay increases.
+
+Approved April 9, 2013.
