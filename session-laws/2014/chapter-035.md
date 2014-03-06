@@ -1,0 +1,11 @@
+# 2014 Session Laws, Chapter 35 (H.B. No. 361)
+
+CHAPTER 35 (H.B. No. 361) AN ACT RELATING TO PROPRIETARY SCHOOLS; AMENDING SECTION 33 - 2406, IDAHO CODE, TO REVISE PROVISIONS RELATING TO A CONDITION OF REGISTRATION AND TO PRO- VIDE FOR AN EXEMPTION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 33 - 2406, Idaho Code, be, and the same is hereby amended to read as follows: 33 - 2406. SURETY BOND. Unless exempted as provided in this section, a A s a condition of registration, a proprietary school shall obtain a surety bond or other financial instrument in a format approved by the director, issued by an insurer duly authorized to do business in this state or other finan- cial instrument in a format approved by the director, in favor of the state of Idaho for the indemnification of any student for any loss suffered as a result of a failure by such proprietary school to satisfy its obligations pursuant to the terms and conditions of any contract for tuition or other in- structional fees entered into between the proprietary school and a student, or as a result of any violation of the provisions of this chapter or the rules promulgated pursuant to this chapter. The term of the bond shall extend over the period of registration, and shall be in such amount as is established in rule by the board. The director may submit a demand upon the surety on the bond on behalf of a student or students when it is reasonably believed that a loss has oc- curred due to a failure by such proprietary school to satisfy its obligations pursuant to the terms and conditions of any contract for tuition or other in- structional fees entered into between the proprietary school and a student, or as a result of any violation of the provisions of this chapter or the rules promulgated pursuant to this chapter. Neither the principal nor surety on the bond or other financial instru- ment may terminate the coverage of the bond, except upon giving one hundred twenty (120) days' prior written notice to the director. Proprietary schools that are accredited by an accreditation organiza- tion recognized by the board shall not be required to obtain a surety bond or other financial instrument.
+
+Approved March 6, 2014
+
+C. 36 2014 IDAHO SESSION LAWS 61
