@@ -1,0 +1,11 @@
+# 2014 Session Laws, Chapter 50 (S.B. No. 1295)
+
+CHAPTER 50 (S.B. No. 1295) AN ACT RELATING TO IMMUNIZATION; REPEALING SECTION 2, CHAPTER 134, LAWS OF 2010, RELATING TO THE SUNSET PROVISION OF THE IDAHO CHILDHOOD IMMUNIZATION POLICY COMMISSION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 2, Chapter 134, Laws of 2010, be, and the same is hereby repealed.
+
+Approved March 11, 2014
+
+C. 51 2014 IDAHO SESSION LAWS 127
