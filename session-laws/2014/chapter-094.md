@@ -1,0 +1,9 @@
+# 2014 Session Laws, Chapter 94 (S.B. No. 1242)
+
+CHAPTER 94 (S.B. No. 1242) AN ACT RELATING TO HEALTH REIMBURSEMENT ARRANGEMENTS; AMENDING CHAPTER 57, TITLE 67, IDAHO CODE, BY THE ADDITION OF A NEW SECTION 67 - 5761C, IDAHO CODE, TO PROVIDE HEALTH REIMBURSEMENT ARRANGEMENTS FOR STATE EMPLOYEES, TO DE- FINE TERMS AND TO PROVIDE FOR RULEMAKING AUTHORITY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Chapter 57, Title 67, Idaho Code, be, and the same is hereby amended by the addition thereto of a NEW SECTION , to be known and des- ignated as Section 67 - 5761C, Idaho Code, and to read as follows: 67 - 5761C. HEALTH REIMBURSEMENT ARRANGEMENTS FOR STATE EMPLOYEES. (1) The department of administration may offer a health reimbursement arrange- ment as an approved benefit for all state employees or officers whose em- ployer chooses to offer such a benefit to its employees or officers. All state employees or officers shall, for themselves and their eligible depen- dents, participate in a health reimbursement arrangement if the employer of such employees and officers chooses to offer the health reimbursement ar- rangement. (2) For purposes of this section: (a) "Health reimbursement arrangement" means an arrangement whereby employees may reimburse themselves for health care costs approved by the internal revenue service from a tax - exempt employee benefit trust known as a voluntary employees' beneficiary association. (b) "Voluntary employees' beneficiary association" (VEBA) means a tax - exempt employee benefit trust governed under section 501(c)(9) of the Internal Revenue Code. A VEBA trust is managed by trustees elected by the employee members of the trust. (3) The department of administration may promulgate rules to implement the provisions of this section.
+
+Approved March 17, 2014
