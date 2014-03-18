@@ -1,0 +1,15 @@
+# 2014 Session Laws, Chapter 108 (H.B. No. 471)
+
+CHAPTER 108 (H.B. No. 471) AN ACT RELATING TO THE REGULATION OF PIPELINE CORPORATIONS; AMENDING SECTION 61 - 114, IDAHO CODE, TO CLARIFY THE DEFINITION OF OIL AND GAS GATHERING LINES; AMENDING SECTION 61 - 129, IDAHO CODE, TO CLARIFY THAT PIPELINE CORPORATIONS MUST MAKE APPLICATION TO THE PUBLIC UTILITIES COMMISSION TO BE REGULATED GENERALLY AS A PUBLIC UTILITY; AND DECLARING AN EMER- GENCY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 61 - 114, Idaho Code, be, and the same is hereby amended to read as follows: 61 - 114. PIPELINE. (1) The term "pipeline" when used in this act includes all real estate, gathering lines, fixtures and personal property owned, controlled, operated or managed in connection with or to facilitate the transmission, storage, distribution or delivery of natural gas or manufactured gas, crude oil or other fluid substances except water through pipelines. (2) "Gathering lines" means fixtures, valves, pipes and other property used to transport, deliver or distribute natural gas, manufactured gas or , natural gas condensate, crude oil or other petroleum products from a well- head to a treatment facility or a point of interconnection with another gath- ering line, a transmission line or main line .
+
+SECTION 2. That Section 61 - 129, Idaho Code, be, and the same is hereby amended to read as follows: 61 - 129. PUBLIC UTILITY. The term "public utility" when used in this act includes every common carrier, pipeline corporation, gas corporation, electrical corporation, telephone corporation and water corporation, as those terms are defined in this chapter and each thereof is hereby declared to be a public utility and to be subject to the jurisdiction, control and
+
+316 IDAHO SESSION LAWS C. 109 2014 regulation of the commission and to the provisions of this act. The term "public utility" as used in this act shall cover cases: (1) Where the service is performed and the commodity delivered directly to the public or some portion thereof, and where the service is performed or the commodity delivered to any corporation or corporations, or any person or persons, who in turn, either directly or indirectly or mediately or immedi- ately, performs the services or delivers such commodity to or for the public or some portion thereof; and (2) Where a pipeline corporation delivers the commodity to any corpo- ration, person, their lessees, receivers or trustees regardless of whether it offers the pipeline service or commodity to the public or some portion thereof. Such pipeline shall be subject to the safety supervision and reg- ulation of the commission only, unless and until such pipeline corporation makes application to the commission to be regulated generally as a public utility .
+
+SECTION 3. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval.
+
+Approved March 18, 2014
