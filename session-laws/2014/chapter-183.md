@@ -1,0 +1,19 @@
+# 2014 Session Laws, Chapter 183 (S.B. No. 1391)
+
+CHAPTER 183 (S.B. No. 1391) AN ACT APPROPRIATING MONEYS TO THE ATTORNEY GENERAL FOR FISCAL YEAR 2015; LIMITING THE NUMBER OF FULL - TIME EQUIVALENT POSITIONS; EXEMPTING APPROPRIATION FROM OBJECT AND PROGRAM TRANSFER LIMITATIONS; AND PROVIDING GUIDANCE FOR EMPLOYEE COMPENSATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+494 IDAHO SESSION LAWS C. 183 2014
+
+SECTION 1. There is hereby appropriated to the Attorney General, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2014, through June 30, 2015: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. STATE LEGAL SERVICES: FROM: General Fund $16,864,200 $769,000 $116,300 $17,749,500 Consumer Protection Fund 224,900 153,000 377,900 Federal Grant Fund 728,800 346,600 0 1,075,400 TOTAL $17,817,900 $1,268,600 $116,300 $19,202,800 II. INTERNET CRIMES AGAINST CHILDREN: FROM: General Fund $314,900 $235,500 $1,067,000 $1,617,400 III. SPECIAL LITIGATION: FROM: General Fund $669,400 $669,400 GRAND TOTAL $18,132,800 $2,173,500 $116,300 $1,067,000 $21,489,600
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Attorney General is authorized no more than one hundred ninety - four and six - tenths (194.6) full - time equivalent positions at any point during the period July 1, 2014, through June 30, 2015, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so autho- rized.
+
+SECTION 3. EXEMPTIONS FROM OBJECT AND PROGRAM TRANSFER LIMITATIONS. For fiscal year 2015, the Attorney General is hereby exempted from the pro- visions of Section 67 - 3511(1), (2) and (3), Idaho Code, allowing unlimited transfers between object codes and between programs, for all moneys appro- priated to it for the period July 1, 2014, through June 30, 2015. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+SECTION 4. EMPLOYEE COMPENSATION. It is the intent of the Legislature, working cooperatively with the Governor's Office, the Division of Human Re- sources, and the Division of Financial Management, to progress toward the goal of funding a competitive salary and benefit package that will attract qualified applicants, retain employees committed to public service excel-
+
+C. 184 2014 IDAHO SESSION LAWS 495 lence, motivate employees to maintain high standards of productivity, and reward employees for outstanding performance by: 1) Adjusting the compensation schedule upwards by 1% to move the salary structure toward market; and 2) Continuing the job classifications that are currently on payline exception to address specific recruitment or retention issues; and 3) Funding an ongoing 1% salary increase for state employees, and funding the equivalent of a one - time 1% bonus for state employees, based upon employee merit, with flexibility in distribution as determined by the agency directors. The Legislature also finds that investing in state employee compensa- tion should remain a high priority even in tough economic times, and there- fore strongly encourages agency directors, institution executives and the Division of Financial Management to approve the use of salary savings to pro- vide either one - time or ongoing merit increases for deserving employees and also to target employees who are below policy compensation. Such salary sav- ings could result from turnover and attrition, or be the result of innova- tion and reorganization efforts that create savings. Such savings should be reinvested in employees. Agencies are cautioned to use one - time funding for one - time payments and ongoing funding for permanent pay increases.
+
+Approved March 26, 2014
