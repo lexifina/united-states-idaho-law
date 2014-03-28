@@ -1,0 +1,17 @@
+# 2014 Session Laws, Chapter 304 (S.B. No. 1414)
+
+CHAPTER 304 (S.B. No. 1414) AN ACT APPROPRIATING MONEYS TO THE AGRICULTURAL RESEARCH AND COOPERATIVE EXTENSION SERVICE FOR FISCAL YEAR 2015; PROVIDING GUIDANCE FOR EMPLOYEE COMPENSA- TION; EXEMPTING APPROPRIATION OBJECT TRANSFER LIMITATIONS; AND PROVID- ING NON - GENERAL FUND REAPPROPRIATION FOR FISCAL YEAR 2014.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Board of Regents of the University of Idaho for the Agricultural Research and Cooperative Extension Service, the following amounts to be expended from the listed funds for the period July 1, 2014, through June 30, 2015: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL FROM: General Fund $22,734,400 $3,569,300 $150,000 $26,453,700 Equine Education Fund 0 25,700 0 25,700 TOTAL $22,734,400 $3,595,000 $150,000 $26,479,400
+
+758 IDAHO SESSION LAWS C. 305 2014
+
+SECTION 2. EMPLOYEE COMPENSATION. It is the intent of the Legislature, working cooperatively with the Governor's Office, the Division of Human Re- sources, and the Division of Financial Management, to progress toward the goal of funding a competitive salary and benefit package that will attract qualified applicants, retain employees committed to public service excel- lence, motivate employees to maintain high standards of productivity, and reward employees for outstanding performance by: 1) Adjusting the compensation schedule upwards by 1% to move the salary structure toward market; and 2) Continuing the job classifications that are currently on payline exception to address specific recruitment or retention issues; and 3) Funding an ongoing 1% salary increase for state employees, and funding the equivalent of a one - time 1% bonus for state employees, based upon employee merit, with flexibility in distribution as determined by the agency directors. The Legislature also finds that investing in state employee compensa- tion should remain a high priority even in tough economic times, and there- fore strongly encourages agency directors, institution executives and the Division of Financial Management to approve the use of salary savings to pro- vide either one - time or ongoing merit increases for deserving employees and also to target employees who are below policy compensation. Such salary sav- ings could result from turnover and attrition, or be the result of innova- tion and reorganization efforts that create savings. Such savings should be reinvested in employees. Agencies are cautioned to use one - time funding for one - time payments and ongoing funding for permanent pay increases.
+
+SECTION 3. EXEMPTIONS FROM OBJECT TRANSFER LIMITATIONS. For fiscal year 2015, the Agricultural Research and Cooperative Extension Service is hereby exempted from the provisions of Section 67 - 3511(1) and (3), Idaho Code, allowing unlimited transfers between object codes, for all moneys appropriated to it for the period July 1, 2014, through June 30, 2015. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+SECTION 4. NON - GENERAL FUND REAPPROPRIATION AUTHORITY. There is hereby reappropriated to the Agricultural Research and Cooperative Extension Service any unexpended and unencumbered balances of moneys categorized as dedicated funds and federal funds as appropriated for fiscal year 2014, to be used for nonrecurring expenditures, for the period July 1, 2014, through June 30, 2015.
+
+Approved March 28, 2014
