@@ -1,0 +1,9 @@
+# 2014 Session Laws, Chapter 344 (S.B. No. 1302, As Amended)
+
+CHAPTER 344 (S.B. No. 1302, As Amended) AN ACT RELATING TO CONVEYANCES OR TRANSFERS OF PROPERTY; AMENDING SECTION 67 - 2323, IDAHO CODE, TO PROVIDE THAT NOTICE NEED NOT BE GIVEN FOR CERTAIN CON- VEYANCES OR TRANSFERS OF REAL OR PERSONAL PROPERTY AND TO PROVIDE THAT FOR CONVEYANCES OR TRANSFERS OF REAL OR PERSONAL PROPERTY WITH A CERTAIN VALUE, NOTICE SHALL BE GIVEN BY PUBLICATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 67 - 2323, Idaho Code, be, and the same is hereby amended to read as follows: 67 - 2323. WRITTEN AGREEMENT BEFORE TRANSFER - - PUBLICATION OF NO- TICE. Prior to any such conveyance or transfer, a written agreement shall be made between units of government or districts for a conveyance or transfer of real or personal property from one to the other with or without consider- ation. For conveyances or transfers of real or personal property with a value of ten thousand dollars ($10,000) or less, the property may be conveyed or transferred without notice and a hearing as otherwise provided herein. For conveyances or transfers of real or personal property with a value in excess of ten thousand dollars ($10,000), n N otice of the general terms of the agree- ment shall be given by publication in at least two (2) issues in a newspaper printed or of general circulation in the county or counties in which such re- spective units are located and having general circulation within such county or counties. Said notice shall give time and place of the next regular or special meeting of each respective unit at which time the governing board of such units propose to ratify such an agreement. The first publication shall be made not less than twelve (12) days prior to each meeting, and the last publication of notice shall be made not less than five (5) days prior to each meeting.
+
+Approved April 4, 2014
