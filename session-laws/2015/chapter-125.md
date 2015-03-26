@@ -1,0 +1,11 @@
+# 2015 Session Laws, Chapter 125 (S.B. No. 1075)
+
+CHAPTER 125 (S.B. No. 1075) AN ACT RELATING TO CORRECTIONAL INDUSTRIES; AMENDING SECTION 20 - 412, IDAHO CODE, TO REVISE A PROVISION RELATING TO PRISONERS ENGAGED IN PRODUCTIVE WORK, TO PROVIDE THAT CERTAIN INMATES WHO ARE COMPENSATED SHALL NOT BE CONSID- ERED TO BE AN EMPLOYEE OF OR EMPLOYED BY CERTAIN EMPLOYERS AND TO PRO- VIDE THAT AN INMATE ENGAGED IN PRODUCTIVE WORK SHALL NOT BE ENTITLED TO WORKER'S COMPENSATION OR UNEMPLOYMENT BENEFITS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 20 - 412, Idaho Code, be, and the same is hereby amended to read as follows: 20 - 412. COMPENSATION - - AMOUNT - - CREDITING ACCOUNT OF PRISONER - - CIVIL RIGHTS - - PRISONERS NOT EMPLOYEES. Each prisoner, who is engaged in productive work in the institution under the jurisdiction of the board of correction as a part of the correctional industries work program as authorized by this chapter , may receive for his work such compensation as the board shall determine, to be paid out of any funds available in the cor- rectional industries betterment account. Such compensation, if any, shall be in accordance with a graduated schedule based on quantity and quality of work performed and skill required for its performance. Compensation shall be credited to the account of the prisoner, and paid from the correctional industries betterment account. Nothing in this section or in this act is intended to restore, in whole or in part, the civil rights of any inmate. No inmate who is compensated under this act shall be considered to be an employee of or employed by the state or , the board of correction , nor shall any or any private agricultural employer that is a party to a contract for inmate labor pursuant to section 20 - 413A, Idaho Code. No inmate come within any of the provisions of the workmen's engaged in productive work as authorized by this chapter shall be entitled to worker's compensation laws, or be entitled to any benefits thereunder or unemployment compensation under chapter 4 or chapter 13, title 72, Idaho Code, whether on behalf of himself or any other person.
+
+Approved March 26, 2015
+
+C. 126 2015 IDAHO SESSION LAWS 319
