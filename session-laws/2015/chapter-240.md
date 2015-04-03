@@ -1,0 +1,17 @@
+# 2015 Session Laws, Chapter 240 (H.B. No. 290)
+
+CHAPTER 240 (H.B. No. 290) AN ACT APPROPRIATING MONEYS TO THE STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO FOR SPECIAL PROGRAMS FOR FISCAL YEAR 2016; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; AND PROVIDING FOR THE TRANSFER OF UNEXPENDED AND UNENCUMBERED MONEYS TO THE OPPORTUNITY SCHOLARSHIP PROGRAM ACCOUNT AT THE END OF FISCAL YEAR 2015.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the State Board of Education and the Board of Regents of the University of Idaho for Special Programs, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2015, through June 30, 2016: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. FOREST UTILIZATION RESEARCH: FROM: General Fund $902,900 $129,300 $46,600 $1,078,800 II. GEOLOGICAL SURVEY: FROM: General Fund $799,300 $22,000 $2,900 $824,200 III. SCHOLARSHIPS AND GRANTS: FROM: General Fund $61,600 $6,663,300 $6,724,900 Federal Grant Fund 17,800 $1,000 2,064,600 2,083,400 TOTAL $79,400 $1,000 $8,727,900 $8,808,300 IV. MUSEUM OF NATURAL HISTORY: FROM: General Fund $472,200 $13,800 $486,000
+
+748 IDAHO SESSION LAWS C. 240 2015 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL V. SMALL BUSINESS DEVELOPMENT CENTERS: FROM: General Fund $559,700 $8,000 $567,700 VI. TECHHELP: FROM: General Fund $155,100 $155,100 GRAND TOTAL $2,968,600 $174,100 $49,500 $8,727,900 $11,920,100
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, each of the programs in the State Board of Education and the Board of Regents of the University of Idaho specified in this section is authorized no more than the number of full - time equivalent positions shown at any point during the period July 1, 2015, through June 30, 2016, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized. Forest Utilization Research . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9.68 Geological Survey . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10.28 Scholarships and Grants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.35 Museum of Natural History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.20 Small Business Development Centers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.87 TechHelp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.75
+
+SECTION 3. TRANSFER UNEXPENDED AND UNENCUMBERED MONEYS TO OPPORTUNITY SCHOLARSHIP PROGRAM FUND. Moneys appropriated from the General Fund to the Scholarships and Grants Program for the period July 1, 2014, through June 30, 2015, that are unexpended and unencumbered as of June 30, 2015, are hereby appropriated and the State Controller shall transfer the available balance at the end of fiscal year 2015 to the Opportunity Scholarship Program Fund created in Section 33 - 4303, Idaho Code.
+
+Approved April 3, 2015
+
+C. 241 2015 IDAHO SESSION LAWS 749
