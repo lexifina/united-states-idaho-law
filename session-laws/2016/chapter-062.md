@@ -1,0 +1,9 @@
+# 2016 Session Laws, Chapter 62 (S.B. No. 1294)
+
+CHAPTER 62 (S.B. No. 1294) AN ACT RELATING TO THE PRACTICE OF PHARMACY; AMENDING SECTION 54 - 1704, IDAHO CODE, TO PROVIDE THAT PHARMACISTS MAY PRESCRIBE IMMUNIZATIONS FOR PERSONS WHO ARE SIX YEARS OF AGE OR OLDER.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 54 - 1704, Idaho Code, be, and the same is hereby amended to read as follows: 54 - 1704. PRACTICE OF PHARMACY. "Practice of pharmacy" means: (1) The interpretation, evaluation and dispensing of prescription drug orders; (2) Participation in drug and device selection, drug administration, prospective and retrospective drug reviews and drug or drug - related re- search; (3) The provision of patient counseling and the provision of those acts or services necessary to provide pharmaceutical care; (4) The responsibility for: (a) Compounding and labeling of drugs and devices, except labeling by a manufacturer, repackager or distributor of nonprescription drugs and commercially packaged legend drugs and devices; (b) Proper and safe storage of drugs and devices, and maintenance of proper records for them; and (c) The offering or performing of those acts, services, operations or transactions necessary to the conduct, operation, management and con- trol of pharmacy; (5) The prescribing of: (a) Dietary fluoride supplements when prescribed according to the Amer- ican dental association's recommendations for persons whose drinking water is proven to have a fluoride content below the United States de- partment of health and human services' recommended concentration; (b) Agents for active immunization when prescribed for susceptible per- sons twelve six ( 12 6 ) years of age or older for the protection from com- municable disease; and (c) Opioid antagonists pursuant to section 54 - 1733B, Idaho Code.
+
+Approved March 16, 2016
