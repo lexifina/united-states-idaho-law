@@ -1,0 +1,11 @@
+# 2016 Session Laws, Chapter 91 (H.B. No. 428)
+
+CHAPTER 91 (H.B. No. 428) AN ACT RELATING TO THE COLLEGE SAVINGS PROGRAM; AMENDING SECTION 33 - 5410, IDAHO CODE, TO REVISE THE TREATMENT OF UNCLAIMED COLLEGE SAVINGS PROGRAM ACCOUNTS AND TO AUTHORIZE THE MANAGEMENT OF UNCLAIMED COLLEGE SAVINGS PROGRAM ACCOUNTS BY THE COLLEGE SAVINGS PROGRAM BOARD UNDER CERTAIN CONDITIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 33 - 5410, Idaho Code, be, and the same is hereby amended to read as follows: 33 - 5410. UNCLAIMED ACCOUNTS. (1) Except as set forth in this sec- tion, u U nclaimed accounts shall be subject to the provisions of section 14 - 5 06 12(1) , Idaho Code. (2) The date upon which the account owner is deemed to have last com- municated that the owner is currently aware of his interest in the account shall not occur prior to the eighteenth birthday of the designated benefi- ciary. (3) Upon receipt of a certificate of exemption from the state treasurer or his authorized agent or employee, the board may assume the responsibili- ties of the state treasurer under chapter 5, title 14, Idaho Code. Under a certificate of exemption, the board: (a) Shall locate unclaimed accounts and refund the same to its rightful owner according to the provisions of chapter 5, title 14, Idaho Code, and the terms of the certificate of exemption. (b) Shall retain the unclaimed account under the terms and provisions of the program. (c) May maintain the investments selected by the account owner or establish an investment policy for all unclaimed accounts. The owner and designated beneficiary of an unclaimed account shall have no claim against the state or any agency or instrumentality of this state for retention of the account owner's investment selection or for compliance with an investment policy for unclaimed accounts. (4) In the event the board fails to comply with the requirements of this section, the state treasurer may revoke the certificate of exemption, and the board shall transfer all unclaimed accounts and records to the state treasurer as required by chapter 5, title 14, Idaho Code.
+
+Approved March 17, 2016
+
+282 IDAHO SESSION LAWS C. 92 2016
