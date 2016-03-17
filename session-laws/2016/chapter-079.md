@@ -1,0 +1,9 @@
+# 2016 Session Laws, Chapter 79 (H.B. No. 367)
+
+CHAPTER 79 (H.B. No. 367) AN ACT RELATING TO MORTICIANS; AMENDING SECTION 54 - 1112, IDAHO CODE, TO REVISE LICENSE ELIGIBILITY PROVISIONS FOR RESIDENT TRAINEES AND TO PROVIDE THAT A SPECIFIED TIME LIMITATION INCLUDES ALL TIME PRACTICING AS A RES- IDENT TRAINEE OR APPRENTICE FOR A MORTICIAN LICENSE, FUNERAL DIRECTOR LICENSE, OR BOTH.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 54 - 1112, Idaho Code, be, and the same is hereby amended to read as follows: 54 - 1112. REQUIREMENTS FOR RESIDENT TRAINEE LICENSE. The board shall issue to any person a resident trainee license to practice as a resident trainee and perform services at a particular establishment under the per- sonal supervision of a specified licensed mortician within the state of Idaho who has complied with and fulfilled all of the following requirements: (1) Has attained the age of eighteen (18) years, and is a resident of the state of Idaho. (2) Is of good moral character. (3) Has graduated from an accredited high school or has received an equivalent education as determined by the standards set and established by the state board of education. (4) Has filed an application with the board as required by this chap- ter and paid the required filing fee. Provided further, that the board shall make the determination of qualifications of all applicants within a reason- able time after the filing of an application with the board. Provided fur- ther, no person shall be eligible to be licensed as a resident trainee who has practiced as a resident trainee or apprentice for a total cumulative period of more than two three ( 2 3 ) years in the state of Idaho unless approved by the board for good cause. The three (3) year limitation includes all time prac- ticing as a resident trainee or apprentice for a mortician license, funeral director license, or both.
+
+Approved March 17, 2016
