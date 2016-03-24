@@ -1,0 +1,11 @@
+# 2016 Session Laws, Chapter 184 (S.B. No. 1330)
+
+CHAPTER 184 (S.B. No. 1330) AN ACT RELATING TO EDUCATION; AMENDING SECTION 33 - 520, IDAHO CODE, TO PROVIDE THAT THE BOARD OF TRUSTEES OF EACH SCHOOL DISTRICT SHALL ADOPT A CERTAIN POL- ICY, TO FURTHER DEFINE TERMS, AND TO ALLOW CERTAIN STUDENTS TO POSSESS AND USE CERTAIN MEDICATIONS AND SUPPLIES.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 33 - 520, Idaho Code, be, and the same is hereby amended to read as follows: 33 - 520. POLICY GOVERNING MEDICAL INHALERS OR , EPINEPHRINE AUTO - IN- JECTORS , INSULIN AND BLOOD GLUCOSE MONITORING SUPPLIES . (1) The board of trustees of each school district, including charter districts, shall adopt a policy by September 1, 2008, permitting the self - administration of medication administered by way of a metered - dose inhaler by a pupil for asthma or other potentially life - threatening respiratory illness or by way of an epinephrine auto - injector for severe allergic reaction (anaphylaxis). On or before September 1, 2016, such boards of trustees shall also adopt a policy permitting the self - administration of diabetes medication and blood glucose monitoring by a pupil with diabetes. (2) As used in this section: (a) "Medication" means an epinephrine auto - injector, a metered - dose inhaler or a dry powder inhaler or insulin prescribed by a physician and having an individual label; and (b) "Self - administration" means a student's use of medication or of blood glucose monitoring supplies pursuant to prescription or written direction from a physician. (3) A student who is permitted to self - administer medication or blood glucose monitoring pursuant to this section shall be permitted to possess and use a prescribed inhaler or , an epinephrine auto - injector , insulin or blood glucose monitoring supplies at all times. (4) Nothing in this section shall be construed to prevent a school dis- trict from requiring pupils to maintain current duplicate prescription med- ications or blood glucose monitoring supplies with the school nurse or, in the absence of such nurse, with the school administrator.
+
+Approved March 24, 2016
+
+C. 185 2016 IDAHO SESSION LAWS 497
