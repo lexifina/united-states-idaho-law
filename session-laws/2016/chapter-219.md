@@ -1,0 +1,21 @@
+# 2016 Session Laws, Chapter 219 (S.B. No. 1398)
+
+CHAPTER 219 (S.B. No. 1398) AN ACT APPROPRIATING MONEYS TO THE STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO FOR SPECIAL PROGRAMS FOR FISCAL YEAR 2017; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; PRO- VIDING FOR THE TRANSFER OF UNEXPENDED AND UNENCUMBERED MONEYS TO THE OP- PORTUNITY SCHOLARSHIP PROGRAM ACCOUNT AT THE END OF FISCAL YEAR 2016; PROVIDING LEGISLATIVE INTENT REGARDING THE LEVEL OF SERVICES THAT THE GEOLOGICAL SURVEY PROGRAM WILL PROVIDE IN EASTERN IDAHO; AND DECLARING AN EMERGENCY.
+
+608 IDAHO SESSION LAWS C. 219 2016
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the State Board of Education and the Board of Regents of the University of Idaho for Special Programs, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2016, through June 30, 2017: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. FOREST UTILIZATION RESEARCH: FROM: General Fund $1,106,100 $159,300 $3,000 $1,268,400 II. GEOLOGICAL SURVEY: FROM: General Fund $1,035,400 $33,000 $54,900 $1,123,300 III. SCHOLARSHIPS AND GRANTS: FROM: General Fund $65,900 $11,663,300 $11,729,200 Federal Grant Fund 18,800 $1,000 1,704,600 1,724,400 TOTAL $84,700 $1,000 $13,367,900 $13,453,600 IV. MUSEUM OF NATURAL HISTORY: FROM: General Fund $506,500 $13,800 $12,400 $532,700 V. SMALL BUSINESS DEVELOPMENT CENTERS: FROM: General Fund $602,100 $8,000 $610,100 VI. TECHHELP: FROM: General Fund $166,400 $166,400 GRAND TOTAL $3,501,200 $215,100 $70,300 $13,367,900 $17,154,500
+
+C. 220 2016 IDAHO SESSION LAWS 609
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, each of the programs in the State Board of Education and the Board of Regents of the University of Idaho specified in this section is authorized no more than the number of full - time equivalent positions shown at any point during the period July 1, 2016, through June 30, 2017, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized. Forest Utilization Research . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11.68 Geological Survey . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12.28 Scholarships and Grants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.35 Museum of Natural History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.20 Small Business Development Centers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7.87 TechHelp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.75
+
+SECTION 3. TRANSFER UNEXPENDED AND UNENCUMBERED MONEYS TO OPPORTUNITY SCHOLARSHIP PROGRAM FUND. Moneys appropriated from the General Fund to the Scholarships and Grants Program for the period July 1, 2015, through June 30, 2016, that are unexpended and unencumbered as of June 30, 2016, are hereby appropriated and the State Controller shall transfer the available balance at the end of fiscal year 2016 to the Opportunity Scholarship Program Account created in Section 33 - 4303, Idaho Code.
+
+SECTION 4. LEGISLATIVE INTENT. Due to staffing changes within the Uni- versity of Idaho's Geological Survey Program, it is the intent of the Legis- lature that during the time period July 1, 2016, through June 30, 2017, the Geological Survey Program is to provide services in eastern Idaho that are equivalent to or better than the services currently being provided in that region. The State Board of Education shall report to the Joint Finance - Ap- propriations Committee, prior to the committee's 2016 fall interim meeting, on the services provided by that program.
+
+SECTION 5. An emergency existing therefor, which emergency is hereby declared to exist, Section 3 of this act shall be in full force and effect on and after passage and approval.
+
+Approved March 28, 2016
