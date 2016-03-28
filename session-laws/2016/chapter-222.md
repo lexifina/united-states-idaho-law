@@ -1,0 +1,19 @@
+# 2016 Session Laws, Chapter 222 (S.B. No. 1401)
+
+CHAPTER 222 (S.B. No. 1401) AN ACT APPROPRIATING MONEYS TO THE DEPARTMENT OF PARKS AND RECREATION FOR FISCAL YEAR 2017; LIMITING THE NUMBER OF FULL - TIME EQUIVALENT POSITIONS; EX- EMPTING THE DEPARTMENT FROM CERTAIN TRANSFER LIMITATIONS; AND PROVID- ING REAPPROPRIATION AUTHORITY FOR CERTAIN BALANCES.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Parks and Recreation, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2016, through June 30, 2017: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. MANAGEMENT SERVICES: FROM: General Fund $380,200 $260,900 $641,100 Indirect Cost Recovery Fund 243,100 197,200 440,300 Parks and Recreation Fund 1,396,800 1,027,500 $290,000 2,714,300 Recreational Fuels Fund 632,300 87,500 $105,400 2,221,800 3,047,000 Parks and Recreation Registration Fund 324,100 145,100 7,401,200 7,870,400 Miscellaneous Revenue Fund 15,600 15,600 Federal Grant Fund 0 2,600 0 1,997,100 1,999,700 TOTAL $2,976,500 $1,736,400 $105,400 $11,910,100 $16,728,400 II. PARK OPERATIONS: FROM: General Fund $2,094,900 $600,700 $2,695,600 Indirect Cost Recovery Fund 2,400 2,400 Parks and Recreation Fund 4,324,200 1,395,800 $130,000 5,850,000 Recreational Fuels Fund 141,800 244,600 810,500 1,196,900
+
+C. 222 2016 IDAHO SESSION LAWS 615 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL Parks and Recreation Registration Fund 841,500 801,300 100,000 $200,000 1,942,800 Miscellaneous Revenue Fund 49,400 76,500 125,900 Public Recreation Enterprise Fund 795,000 1,239,000 86,000 2,120,000 Parks and Recreation Expendable Trust Fund 500,200 405,600 905,800 Federal Grant Fund 1,042,000 628,600 0 1,227,500 2,898,100 TOTAL $9,789,000 $5,394,500 $1,126,500 $1,427,500 $17,737,500 III. CAPITAL DEVELOPMENT: FROM: Parks and Recreation Fund $1,460,000 $1,460,000 Recreational Fuels Fund 1,442,000 1,442,000 Parks and Recreation Registration Fund 2,100,000 2,100,000 Public Recreation Enterprise Fund 163,000 163,000 TOTAL $5,165,000 $5,165,000 GRAND TOTAL $12,765,500 $7,130,900 $6,396,900 $13,337,600 $39,630,900
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Department of Parks and Recreation is authorized no more than one hundred fifty and eighty - nine hundredths (150.89) full - time equivalent positions at any point during the period July 1, 2016, through June 30, 2017, unless specifically authorized by the Governor. The Joint Finance - Appro- priations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. EXEMPTIONS FROM PROGRAM TRANSFER LIMITATIONS. Notwith- standing Section 67 - 3511(1) and (2), Idaho Code, trustee and benefit payments for grants in the Management Services Program may be transferred to capital outlay in the Capital Development Program or to capital outlay in the Park Operations Program to reflect grants awarded to the Department of Parks and Recreation for the period July 1, 2016, through June 30, 2017. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+616 IDAHO SESSION LAWS C. 223 2016
+
+SECTION 4. REAPPROPRIATION AUTHORITY. There is hereby reappropriated to the Department of Parks and Recreation any unexpended and unencumbered balances appropriated or reappropriated to the Department of Parks and Recreation for the Capital Development Program for fiscal year 2016, to be used for nonrecurring expenditures in that program for the period July 1, 2016, through June 30, 2017.
+
+Approved March 28, 2016
