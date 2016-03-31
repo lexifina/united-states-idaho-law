@@ -1,0 +1,17 @@
+# 2016 Session Laws, Chapter 339 (H.B. No. 640)
+
+CHAPTER 339 (H.B. No. 640) AN ACT APPROPRIATING MONEYS TO THE DEPARTMENT OF LANDS FOR FISCAL YEAR 2017; LIM- ITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; AND EX- EMPTING CERTAIN APPROPRIATION OBJECT TRANSFER LIMITATIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Lands, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2016, through June 30, 2017: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. SUPPORT SERVICES: FROM: General Fund $390,200 $293,100 $97,000 $780,300 Department of Lands Fund 578,800 328,900 97,300 1,005,000 Indirect Cost Recovery Fund 69,100 128,200 197,300 Endowment Earnings Administrative Fund 2,654,700 1,345,100 355,800 4,355,600 TOTAL $3,692,800 $2,095,300 $550,100 $6,338,200 II. FOREST RESOURCES MANAGEMENT: FROM: General Fund $860,200 $88,300 $1,400 $949,900 Department of Lands Fund 885,300 862,000 59,000 1,806,300 Indirect Cost Recovery Fund 112,000 320,000 432,000 Endowment Earnings Administrative Fund 10,581,700 7,101,900 516,600 18,200,200 Community Forestry Fund 20,000 $20,000 40,000 Federal Grant Fund 973,800 1,234,500 0 3,115,400 5,323,700 TOTAL $13,413,000 $9,626,700 $577,000 $3,135,400 $26,752,100
+
+C. 339 2016 IDAHO SESSION LAWS 929 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL III. LANDS AND WATERWAYS: FROM: General Fund $490,600 $149,100 $1,000 $640,700 Department of Lands Fund 317,000 1,244,300 1,000 1,562,300 Oil and Gas Conservation Fund 15,400 100,000 115,400 Navigable Waterways Fund 515,800 74,500 590,300 Endowment Earnings Administrative Fund 2,482,000 4,872,800 192,500 7,547,300 TOTAL $3,820,800 $6,440,700 $194,500 $10,456,000 IV. FOREST AND RANGE FIRE PROTECTION: FROM: General Fund $1,890,000 $285,900 $5,000 $793,100 $2,974,000 Department of Lands Fund 3,926,800 550,100 806,000 873,000 6,155,900 Fire Suppression Deficiency Fund 129,500 22,100 151,600 Economic Recovery Reserve Fund 55,000 85,000 140,000 Federal Grant Fund 738,900 305,000 0 250,000 1,293,900 TOTAL $6,740,200 $1,248,100 $811,000 $1,916,100 $10,715,400 V. SCALING PRACTICES: FROM: Department of Lands Fund $207,000 $56,700 $263,700 GRAND TOTAL $27,873,800 $19,467,500 $2,132,600 $5,051,500 $54,525,400
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Department of Lands is authorized no more than two hun- dred ninety - one and one - tenth (291.1) full - time equivalent positions at any point during the period July 1, 2016, through June 30, 2017, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so autho- rized.
+
+SECTION 3. EXEMPTIONS FROM OBJECT TRANSFER LIMITATIONS. For fiscal year 2017, the Department of Lands is hereby exempted from the provisions
+
+930 IDAHO SESSION LAWS C. 340 2016 of Section 67 - 3511(1) and (3), Idaho Code, allowing unlimited transfers between object codes, for all moneys appropriated for the Forest and Range Fire Protection Program for the period July 1, 2016, through June 30, 2017. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+Approved March 31, 2016
