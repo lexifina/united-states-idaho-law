@@ -1,0 +1,11 @@
+# 2016 Session Laws, Chapter 371 (S.B. No. 1420)
+
+CHAPTER 371 (S.B. No. 1420) AN ACT RELATING TO SALARIES OF JUDGES; AMENDING SECTION 59 - 502, IDAHO CODE, TO RE- VISE THE SALARIES OF DISTRICT JUDGES.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 59 - 502, Idaho Code, be, and the same is hereby amended to read as follows: 59 - 502. SALARIES OF JUDGES. (1) Commencing on July 1, 2014, the salary of the justices of the supreme court shall be one hundred thirty - five thou- sand dollars ($135,000) per annum. Commencing on July 1, 2016, the salary of the justices of the supreme court shall be one hundred forty thousand dollars ($140,000) per annum. (2) Commencing on July 1, 2014, judges of the court of appeals shall re- ceive an annual salary in an amount of five thousand dollars ($5,000) less than the annual salary of a supreme court justice. Commencing on July 1, 2016, judges of the court of appeals shall receive an annual salary in an amount of ten thousand dollars ($10,000) less than the annual salary of a supreme court justice. (3) Commencing on July 1, 2014, district judges shall receive an an- nual salary in an amount of six thousand dollars ($6,000) less than the an- nual salary of a judge of the court of appeals. Commencing on July 1, 2016, district judges shall receive an annual salary in an amount of one thousand five hundred dollars ($1,500) less than the annual salary of a judge of the court of appeals. (4) Commencing on July 1, 2014, magistrate judges shall receive an an- nual salary in an amount of twelve thousand dollars ($12,000) less than the annual salary of a district judge. (5) Salaries shall be paid on regular pay periods not less frequently than monthly as determined by order of the supreme court as due out of the state treasury, but no justice of the supreme court or judge of the district court or magistrate shall be paid his salary, or any part thereof, unless he shall first take and subscribe an oath that there is not in his hands any mat- ter in controversy not decided by him, which has been finally submitted for his consideration and determination thirty (30) days prior to his taking and subscribing said oath.
+
+Approved April 5, 2016
+
+1088 IDAHO SESSION LAWS C. 372 2016
