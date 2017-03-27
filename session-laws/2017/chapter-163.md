@@ -1,0 +1,11 @@
+# 2017 Session Laws, Chapter 163 (S.B. No. 1013)
+
+CHAPTER 163 (S.B. No. 1013) AN ACT RELATING TO MINORS; REPEALING SECTION 18 - 1502C, IDAHO CODE, RELATING TO POS- SESSION OF MARIJUANA OR DRUG PARAPHERNALIA BY A MINOR, USE OF CONTROLLED SUBSTANCES, FINES.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 18 - 1502C, Idaho Code, be, and the same is hereby repealed.
+
+Approved March 27, 2017
+
+C. 164 2017 IDAHO SESSION LAWS 387
