@@ -1,0 +1,11 @@
+# 2017 Session Laws, Chapter 194 (H.B. No. 228)
+
+CHAPTER 194 (H.B. No. 228) AN ACT RELATING TO EDUCATION; AMENDING SECTION 33 - 1024, IDAHO CODE, TO AUTHORIZE THE DEVELOPMENT AND MAINTENANCE OF AN ADULT EDUCATION ONLINE PORTAL AND A PARENT RESOURCE ONLINE PORTAL.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 33 - 1024, Idaho Code, be, and the same is hereby amended to read as follows: 33 - 1024. ONLINE COURSE PORTAL S . (1) Of the moneys appropriated to the educational support program, up to one hundred fifty thousand dollars ($150,000) may be expended for the development and maintenance of an in- ternet - based portal of available online, nonsectarian K - 12 or dual credit courses available from ; an adult education portal; and a parent resource portal. (2) The nonsectarian K - 12 or dual credit courses portal shall include any of the following: (a) Idaho digital learning academy; (b) Idaho public school districts; (c) Idaho public charter schools; (d) Idaho public colleges and universities; (e) Idaho private colleges and universities accredited by the same organization that accredits Idaho's public colleges and universities; and (f) Any provider of online courses; provided however, that the courses available on the portal have been verified and approved by the state de- partment of education to meet state content standards. ( 2 3 ) At a minimum, the nonsectarian K - 12 or dual credit courses portal shall: (a) Include and display customer ratings from students and parents, based upon previous student enrollment with the online course, provider and instructor. Such ratings shall, at a minimum, evaluate the quality of content, instruction, communications and ease of use; (b) Include the capacity for parents to notify their student's home school of their desire to enroll their student in an online course listed on the portal; and (c) Facilitate communications between listed online course providers, students and parents and the home school in which the student is en- rolled. (4) At a minimum, the adult education or parent resource portal shall provide access to tools and resources focused on K - 12 education.
+
+Approved March 27, 2017
+
+C. 195 2017 IDAHO SESSION LAWS 461
