@@ -1,0 +1,9 @@
+# 2017 Session Laws, Chapter 176 (S.B. No. 1089)
+
+CHAPTER 176 (S.B. No. 1089) AN ACT RELATING TO WITNESSES IN CRIMINAL PROCEEDINGS; AMENDING SECTION 19 - 3023, IDAHO CODE, TO PROVIDE THAT FACILITY DOGS SHALL BE ALLOWED TO REMAIN AT THE WITNESS STAND WITH A CHILD DURING TESTIMONY IN CERTAIN INSTANCES AND TO DEFINE A TERM.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 19 - 3023, Idaho Code, be, and the same is hereby amended to read as follows: 19 - 3023. CHILD SUMMONED AS WITNESS. (1) When a child is summoned as a witness in any hearing in any criminal matter, including any prelimi- nary hearing, notwithstanding any other statutory provision, parents, a counselor, friend or other person having a supportive relationship with the child , or a facility dog, shall be allowed to remain in the courtroom at the witness stand with the child during the child's testimony unless in written findings made and entered, the court finds that the defendant's constitutional right to a fair trial will be unduly prejudiced. (2) When a child is summoned as a witness in any hearing in a noncrim- inal matter that involves the abuse, neglect or abandonment of the child, including any preliminary hearing, notwithstanding any other statutory pro- vision, a facility dog shall be allowed to remain in the courtroom at the wit- ness stand with the child during the child's testimony. (3) For purposes of this section, "facility dog" means a dog that is a graduate of an assistance dog organization that is a member of assistance dogs international or a similar internationally recognized organization whose main purpose is to grant accreditation to assistance dog organizations based on standards of excellence in all areas of assistance dog acquisition, training and placement.
+
+Approved March 27, 2017
