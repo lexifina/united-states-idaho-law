@@ -1,0 +1,25 @@
+# 2017 Session Laws, Chapter 314 (H.B. No. 300)
+
+CHAPTER 314 (H.B. No. 300) AN ACT APPROPRIATING MONEYS TO THE OFFICE OF THE STATE BOARD OF EDUCATION FOR FISCAL YEAR 2018; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT PO- SITIONS; REAPPROPRIATING THE UNEXPENDED AND UNENCUMBERED FEDERAL GRANT FUND BALANCE INTO FISCAL YEAR 2018; REAPPROPRIATING THE UNEXPENDED AND UNENCUMBERED BALANCE IN THE PUBLIC CHARTER SCHOOL AUTHORIZERS FUND INTO FISCAL YEAR 2018; REAPPROPRIATING FUNDS TO THE HIGHER EDUCATION STABI- LIZATION FUND FOR FISCAL YEAR 2018; PROVIDING LEGISLATIVE INTENT RE- GARDING ADMINISTRATOR TRAINING ON TEACHER EVALUATIONS; AND PROVIDING LEGISLATIVE INTENT REGARDING SCHOOL IMPROVEMENT EVALUATIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Office of the State Board of Education, the following amounts to be expended according to the desig- nated programs and expense classes, from the listed funds for the period July 1, 2017, through June 30, 2018: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. OSBE ADMINISTRATION: FROM: General Fund $2,386,100 $1,625,300 $3,000 $1,350,000 $5,364,400 Indirect Cost Recovery Fund 33,000 83,300 116,300 Miscellaneous Revenue Fund 141,100 60,000 50,000 251,100 Federal Grant Fund 151,900 1,446,100 0 1,138,400 2,736,400 TOTAL $2,712,100 $3,214,700 $3,000 $2,538,400 $8,468,200 II. CHARTER SCHOOL COMMISSION: FROM: General Fund $117,200 $103,300 $220,500 Public Charter School Authorizers Fund 251,600 96,200 347,800 TOTAL $368,800 $199,500 $568,300 GRAND TOTAL $3,080,900 $3,414,200 $3,000 $2,538,400 $9,036,500
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Office of the State Board of Education is authorized no more than thirty - one and twenty - five hundredths (31.25) full - time equivalent positions at any point during the period July 1, 2017, through June 30, 2018, unless specifically authorized by the Governor. The Joint Finance - Appro-
+
+828 IDAHO SESSION LAWS C. 314 2017 priations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. REAPPROPRIATION AUTHORITY FOR FEDERAL GRANT FUND. There is hereby reappropriated to the Office of the State Board of Education any unex- pended and unencumbered balance of moneys in the Federal Grant Fund as appro- priated or reappropriated for fiscal year 2017, to be used for nonrecurring expenditures, for the period July 1, 2017, through June 30, 2018.
+
+SECTION 4. REAPPROPRIATION AUTHORITY FOR THE PUBLIC CHARTER SCHOOL AUTHORIZERS FUND. There is hereby reappropriated to the Office of the State Board of Education any unexpended and unencumbered balance of moneys in the Public Charter School Authorizers Fund as appropriated or reappropriated for fiscal year 2017, to be used for nonrecurring expenditures, for the period July 1, 2017, through June 30, 2018.
+
+SECTION 5. REAPPROPRIATION AUTHORITY FOR THE HIGHER EDUCATION STABI- LIZATION FUND. There is hereby reappropriated to the Office of the State Board of Education any unexpended and unencumbered balance of moneys, not to exceed $5,000,000, in the Community College Start - up Account in the Higher Education Stabilization Fund as appropriated or reappropriated for fiscal year 2017, for the period July 1, 2017 through June 30, 2018. Such moneys shall be used for start - up costs associated with the creation of a community college in eastern Idaho.
+
+SECTION 6. ADMINISTRATOR TRAINING ON TEACHER EVALUATIONS. It is the intent of the Legislature that an amount not to exceed $1,000,000 of the moneys appropriated from the General Fund in Section 1 of this act be used to assist districts in achieving compliance with the state evaluation requirements. The appropriation may be expended to provide tools that will help guide districts beyond compliance to continuous improvement of instructional practices, including clarification of evaluation and docu- mentation requirements, a template for evaluations, and training to support compliance. The State Board of Education shall report to the Legislature no later than February 1, 2018.
+
+SECTION 7. SCHOOL IMPROVEMENT EVALUATIONS. It is the intent of the Leg- islature that an amount not to exceed $750,000 of the moneys appropriated from the General Fund in Section 1 of this act be used to assist low - perform- ing school districts and charter schools for the development and implemen- tation of school improvement plans and strategies tied to measurable student outcomes. Funded school improvement plans include the assessment of needs at the school district administration level, and school and classroom lev- els. Improvement planning and assistance shall be facilitated by one (1) or more Idaho educator preparation programs. Evaluation of the effectiveness of the school improvement plans will be used to inform practices within Idaho educator preparation programs. The State Board of Education shall report to the Legislature no later than February 1, 2018.
+
+Approved April 4, 2017
+
+C. 315 2017 IDAHO SESSION LAWS 829
