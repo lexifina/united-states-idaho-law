@@ -1,0 +1,35 @@
+# 2017 Session Laws, Chapter 306 (H.B. No. 289)
+
+CHAPTER 306 (H.B. No. 289) AN ACT RELATING TO THE APPROPRIATION TO THE PUBLIC SCHOOLS EDUCATIONAL SUPPORT PRO- GRAM/DIVISION OF CENTRAL SERVICES FOR FISCAL YEAR 2018; PROVIDING FOR EXPENDITURES FOR THE PUBLIC SCHOOLS EDUCATIONAL SUPPORT PROGRAM/DIVI- SION OF CENTRAL SERVICES FOR FISCAL YEAR 2018; APPROPRIATING GENERAL FUND MONEYS FOR TRANSFER TO THE PUBLIC SCHOOL INCOME FUND; APPROPRIAT- ING FUNDS TO THE PUBLIC SCHOOLS EDUCATIONAL SUPPORT PROGRAM/DIVISION OF CENTRAL SERVICES FOR FISCAL YEAR 2018; DIRECTING THE USE OF FUNDS FOR LITERACY PROGRAMS, INTERVENTION SERVICES, MATH INITIATIVE PRO- GRAMS AND LIMITED ENGLISH PROFICIENCY PROGRAMS; DIRECTING THE USE OF FUNDS FOR STUDENT ASSESSMENTS; DIRECTING THE USE OF FUNDS FOR WIRELESS TECHNOLOGY INFRASTRUCTURE; DIRECTING THE USE OF FUNDS FOR PROFESSIONAL DEVELOPMENT; PROVIDING LEGISLATIVE INTENT FOR CONTENT AND CURRICULUM; PROVIDING GUIDANCE ON YEAR - END RECONCILIATION; PROVIDING LEGISLATIVE INTENT FOR TECHNOLOGY CONTENT AND CURRICULUM; AND DEFINING THE TERMS "DISTRIBUTED" AND "EXPENDED."
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. The following amount shall be expended for the Public Schools Educational Support Program/Division of Central Services for the period July 1, 2017, through June 30, 2018:
+
+818 IDAHO SESSION LAWS C. 306 2017 FROM: General Fund $13,975,800
+
+SECTION 2. There is hereby appropriated the following amount to be transferred to the Public School Income Fund for the period July 1, 2017, through June 30, 2018: FROM: General Fund $13,975,800
+
+SECTION 3. There is hereby appropriated to the Public Schools Educa- tional Support Program/Division of Central Services, the following amount to be expended for operating expenditures, from the listed fund for the pe- riod July 1, 2017, through June 30, 2018: FOR OPERATING EXPENDITURES TOTAL FROM: General Fund $13,975,800 $13,975,800
+
+SECTION 4. Of the moneys appropriated in Section 3 of this act, up to $2,775,300 shall be expended for the support of literacy programs, for in- tervention services for non - Title I schools that fail to achieve proficiency on Idaho's standards - based achievement tests, for math initiative programs and regional math labs, and for evaluation of the programs for students with non - English or limited English proficiency. The Superintendent of Public Instruction shall report to the Joint Finance - Appropriations Committee, the Senate Education Committee and the House Education Committee by no later than February 1, 2019, on the uses of funds and effectiveness of the programs and efforts.
+
+SECTION 5. Of the moneys appropriated in Section 3 of this act, the Su- perintendent of Public Instruction may expend up to $1,758,500 for the de- velopment or administration of student assessments, including a college en- trance exam for grade 11 students, an exam for grade 10 students that pro- vides preparation for the college entrance exam, and end - of - course exams for high school science subjects.
+
+SECTION 6. Of the moneys appropriated in Section 3 of this act, $2,142,000 of one - time moneys shall be expended or distributed, in whole or pro rata, by the Superintendent of Public Instruction for the installation, repair, replacement and support of a wireless technology infrastructure, in each public school serving high school grades, of sufficient capacity to support utilization of mobile computing devices by all users in the following ways: (1) Expend for any current contracts entered into by the State Depart- ment of Education for wireless technology infrastructure; and (2) Distribute $21.00 per student, certified staff, and administrative staff to school districts and charter schools that have wireless tech- nology infrastructures that meet or exceed the standards established in Idaho Code and that opted in fiscal year 2014 not to participate in the statewide contract for such services.
+
+C. 306 2017 IDAHO SESSION LAWS 819
+
+SECTION 7. Of the moneys appropriated in Section 3 of this act, the Su- perintendent of Public Instruction may expend up to $2,700,000 for profes- sional development, teacher training, and to track usage and effectiveness of professional development efforts at the state and local levels.
+
+SECTION 8. CONTENT AND CURRICULUM - - DIGITAL CONTENT AND CREDIT RECOV- ERY. Of the moneys appropriated in Section 3 of this act, up to $3,100,000 may be expended for the purchase of content and curriculum that includes up to $650,000 to provide a statewide approach for credit recovery and an alterna- tive pathway to graduation, up to $1,200,000 for adaptive math instruction, and up to $1,250,000 for research - based programs to assist with the instruc- tion of students with non - English or limited English proficiency.
+
+SECTION 9. If the funds appropriated and transferred to the Public School Income Fund and the funds appropriated from the General Fund in Sec- tion 1 of this act exceed the actual expenditures for the specified purposes, the difference shall be included in the year - end reconciliation used to calculate funding available to meet the requirements of Section 33 - 1018, Idaho Code, notwithstanding any laws to the contrary. If the funding amounts specified in Sections 5 and 6 of this act are insufficient to meet the actual expenditures, the difference shall be included in the year - end reconcilia- tion used to calculate funding available to meet the requirements of Section 33 - 1018, Idaho Code, notwithstanding any laws to the contrary.
+
+SECTION 10. CONTENT AND CURRICULUM - - TECHNOLOGY. Of the funds appro- priated in Section 3 of this act, an amount not to exceed $1,000,000 may be expended by the Superintendent of Public Instruction to contract for ser- vices that provide technology education opportunities and/or information technology certifications to students, including faculty, that prepare students for college, career or the workplace. Funding shall be awarded for projects that include three (3) or more of the following components: (1) Certification of skills and competencies; (2) Professional development for teachers; (3) Integration with curriculum standards; (4) Online access to research - based content and curriculum; or (5) Instructional software for classroom use. The Superintendent of Public Instruction shall provide a report to the Joint Finance - Appropriations Committee, the Senate Education Committee and the House Education Committee by February 1, 2019, regarding the number and type of certificates earned by students and faculty.
+
+SECTION 11. For the purposes of this appropriation, the term "dis- tributed" means moneys that are transferred to school districts and public charter schools with no funds withheld for any other contract or adminis- trative costs. The term "expended" means moneys that pay for the cost of contracts that provide services to school districts, public charter schools or students, or that pay for the State Department of Education's cost of administering the programs for which the moneys are allocated.
+
+Approved April 4, 2017
+
+820 IDAHO SESSION LAWS C. 307 2017
