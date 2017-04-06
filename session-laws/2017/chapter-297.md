@@ -1,0 +1,23 @@
+# 2017 Session Laws, Chapter 297 (S.B. No. 1194)
+
+CHAPTER 297 (S.B. No. 1194) AN ACT APPROPRIATING MONEYS TO THE DEPARTMENT OF ADMINISTRATION FOR THE DIVISION OF PUBLIC WORKS FOR FISCAL YEAR 2018; AUTHORIZING AND DIRECTING THE AL- LOCATION OF FUNDS FOR SPECIFIC PROJECTS FOR FISCAL YEAR 2018; PROVID- ING A GENERAL FUND CASH TRANSFER; PROVIDING LEGISLATIVE INTENT RELATING TO UTILIZATION OF MATCHING FUNDS; PROVIDING LEGISLATIVE INTENT RELAT- ING TO REALLOCATION OF PROJECT SAVINGS; AND PROVIDING DIRECTION ON THE TIMING OF THE USE OF FUNDS FOR SPECIFIC PROJECTS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Admin- istration for the Division of Public Works $71,425,700 from the Permanent Building Fund, to be expended for capital outlay, for the period July 1, 2017, through June 30, 2018.
+
+SECTION 2. ALLOCATION OF FUNDS FOR SPECIFIC PROJECTS. Moneys appropri- ated in Section 1 of this act, or so much thereof as in each case may be neces- sary, shall be used for the purpose of paying the cost of any land, building, equipment, or the rebuilding, renovation or repair of buildings, installa- tions, facilities or structures at the places, institutions and agencies, or their successors, including those listed in this section. The Permanent Building Fund Advisory Council is hereby authorized and directed to antici- pate revenues accruing to the Permanent Building Fund for the purpose of un- dertaking the construction, renovation, repair and acquisitions therein au- thorized, without delay, and to determine the priority of construction pur- suant to which the work hereunder will be undertaken. MAINTENANCE PROJECTS IN THE FOLLOWING AREAS: Alteration and Repair Projects $13,911,100 Asbestos Abatement 200,000 Statewide Americans with Disabilities Act Compliance 800,000 Capitol Mall Maintenance 1,216,500 TOTAL $16,127,600 CAPITAL PROJECTS: Department of Correction Waste Water Project $1,915,000 Idaho State University Gale Life Sciences Building Remodel 10,000,000 University of Idaho WWAMI Building Remodel 2,400,000 Military Division's Youth Challenge Project Roof Repair 686,900
+
+C. 297 2017 IDAHO SESSION LAWS 795 Psychiatric Hospital Transformation 10,296,200 Boise State University Center for Materials Science 10,000,000 Lewis - Clark State College Career - Technical Education Building 10,000,000 University of Idaho Center for Agriculture, Food and the Environment 10,000,000 TOTAL $55,298,100 GRAND TOTAL $71,425,700
+
+SECTION 3. GENERAL FUND CASH TRANSFER. There is hereby appropriated and the State Controller shall transfer $45,296,200 from the General Fund to the Permanent Building Fund, on July 1, 2017, or as soon thereafter as practica- ble.
+
+SECTION 4. UTILIZATION OF MATCHING FUNDS. It is legislative intent that the moneys appropriated in this act may be made available for matching any allocation of moneys now in existence or hereafter made available by agen- cies of the United States and/or private donations; and it is further the ex- press intention of the Legislature to authorize the Division of Public Works to expend, for the purpose of paying the cost of any land, building, equip- ment or the rebuilding, renovation or repair of buildings, moneys appropri- ated for public works to various agencies as part of the respective agency operating budgets; provided the express approval by the Permanent Building Fund Advisory Council is granted to make application for such moneys in each instance.
+
+SECTION 5. REALLOCATION OF PROJECT SAVINGS. It is the intent of the Leg- islature that the Division of Public Works have the flexibility to allocate any savings or unused appropriation from any project to any other requested and funded project. The reallocation of such appropriation must be approved by the Permanent Building Fund Advisory Council prior to the funds being spent.
+
+SECTION 6. TIMING OF THE USE OF PERMANENT BUILDING FUNDS FOR SPECIFIC PROJECTS. The appropriation of $20,000,000 in the Permanent Building Fund in Section 2 of this act shall be expended only after institution presidents have secured pledges for their portion of the project costs for the Lewis - Clark State College Career - Technical Education Building and the University of Idaho Center for Agriculture, Food, and the Environment. Verification of such pledges shall be confirmed by a signed attestation letter from the pres- idents of the University of Idaho and Lewis - Clark State College to the Divi- sion of Public Works in the Department of Administration.
+
+Approved April 6, 2017
+
+796 IDAHO SESSION LAWS C. 298 2017
