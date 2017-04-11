@@ -1,0 +1,23 @@
+# 2017 Session Laws, Chapter 335 (H.B. No. 328)
+
+CHAPTER 335 (H.B. No. 328) AN ACT APPROPRIATING MONEYS TO THE DEPARTMENT OF ADMINISTRATION FOR FISCAL YEAR 2018; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSI- TIONS; PROVIDING A DEDICATED FUND CASH TRANSFER; DIRECTING THE HEALTH INSURANCE PLAN FOR STATE EMPLOYEES; AND PROVIDING LEGISLATIVE INTENT FOR USE OF FUNDS FOR A SPECIFIC PURPOSE.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Adminis- tration, the following amounts to be expended according to the designated programs and expense classes, from the listed funds for the period July 1, 2017, through June 30, 2018: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL I. MANAGEMENT SERVICES: FROM: General Fund $167,800 $78,600 $246,400 Permanent Building Fund 146,100 100 146,200 Administration and Accounting Services Fund 428,600 13,500 442,100 Federal Surplus Property Revolving Fund 19,100 19,100 Employee Group Insurance Fund 75,900 100 76,000 Retained Risk Fund 56,500 56,500 Administrative Code Fund 17,500 17,500 Industrial Special Indemnity Fund 23,100 0 23,100 TOTAL $934,600 $92,300 $1,026,900 II. ADMINISTRATIVE RULES: FROM: Administrative Code Fund $243,700 $174,000 $417,700 III. INFORMATION TECHNOLOGY: FROM: General Fund $738,600 $453,100 $1,191,700
+
+C. 335 2017 IDAHO SESSION LAWS 869 FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL Permanent Building Fund 116,200 116,200 Administration and Accounting Services Fund 1,596,600 1,175,900 $270,000 3,042,500 Federal Surplus Property Revolving Fund 11,600 11,600 Employee Group Insurance Fund 24,100 24,100 Retained Risk Fund 26,000 26,000 Administrative Code Fund 11,600 11,600 Industrial Special Indemnity Fund 9,600 0 0 9,600 TOTAL $2,534,300 $1,629,000 $270,000 $4,433,300 IV. PUBLIC WORKS: FROM: General Fund $1,293,100 $1,293,100 Permanent Building Fund $2,086,900 329,500 $60,400 2,476,800 Administration and Accounting Services Fund 1,819,500 4,634,600 0 6,454,100 TOTAL $3,906,400 $6,257,200 $60,400 $10,224,000 V. PURCHASING: FROM: General Fund $616,200 $616,200 Administration and Accounting Services Fund 1,351,400 $959,100 $1,000,000 3,310,500 Federal Surplus Property Revolving Fund 184,200 417,400 0 601,600 TOTAL $2,151,800 $1,376,500 $1,000,000 $4,528,300
+
+870 IDAHO SESSION LAWS C. 335 2017 FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL VI. INSURANCE MANAGEMENT: FROM: Employee Group Insurance Fund $422,000 $397,700 $5,000 $824,700 Retained Risk Fund 577,700 101,200 678,900 Industrial Special Indemnity Fund 190,300 98,700 0 289,000 TOTAL $1,190,000 $597,600 $5,000 $1,792,600 GRAND TOTAL $10,960,800 $10,126,600 $1,335,400 $22,422,800
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Department of Administration is authorized no more than one hundred forty (140) full - time equivalent positions at any point during the period July 1, 2017, through June 30, 2018, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be noti- fied promptly of any increased positions so authorized.
+
+SECTION 3. CASH TRANSFER. There is hereby appropriated to the Depart- ment of Administration and the State Controller shall transfer $1,737,500 from the Permanent Building Fund to the Administrative and Accounting Ser- vices Fund on July 1, 2017, or as soon thereafter as necessary, for the Public Officials' Capitol Mall Facilities payment in the Division of Public Works due in fiscal year 2018.
+
+SECTION 4. HEALTH INSURANCE PREMIUM. The Office of Group Insurance shall maintain the current health insurance program structure and benefit package for state employees with the exception of the health insurance continuation premium, which should be reduced from thirty (30) months to six (6) months for employees on disability status. The office shall maintain the employer and employee cost - sharing split recommended by the Governor and the Legislature's Joint Change in Employee Compensation Committee.
+
+SECTION 5. LEGISLATIVE INTENT. It is the intent of the Legislature that funds appropriated for capital outlay for the Purchasing program in Section 1 of this act, from the Administration and Accounting Services Fund, shall be used to participate in the auction of the 590 West Washington Street property in Boise, Idaho, only if the Idaho Board of Land Commissioners proceeds with the disposition of the property during fiscal year 2018.
+
+Approved April 11, 2017
+
+C. 336 2017 IDAHO SESSION LAWS 871
