@@ -1,0 +1,9 @@
+# 2018 Session Laws, Chapter 5 (H.B. No. 381)
+
+CHAPTER 5 (H.B. No. 381) AN ACT RELATING TO INCOME TAXES; AMENDING SECTION 63 - 3022U, IDAHO CODE, TO PROVIDE A CORRECT CODE REFERENCE RELATING TO CHARITABLE CONTRIBUTION DEDUCTION CALCULATIONS FOR PART - YEAR RESIDENTS OR NONRESIDENTS AND TO MAKE A TECHNICAL CORRECTION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 63 - 3022U, Idaho Code, be, and the same is hereby amended to read as follows: 63 - 3022U. DEDUCTION FOR CERTAIN CHARITABLE CONTRIBUTIONS. A tax- payer may deduct from taxable income the amount by which the taxpayer must reduce its a charitable contribution deduction under section 170(d)(1)(B) or 170(d)(2)(B) of the Internal Revenue Code. The amount allowed to a part - year resident or nonresident will be determined pursuant to section 63 - 3026A( 4 6 ), Idaho Code. This deduction shall not apply to the calculation set forth in section 63 - 3022L, Idaho Code.
+
+Approved February 15, 2018
