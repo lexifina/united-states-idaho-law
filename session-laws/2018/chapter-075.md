@@ -1,0 +1,11 @@
+# 2018 Session Laws, Chapter 75 (H.B. No. 549)
+
+CHAPTER 75 (H.B. No. 549) AN ACT RELATING TO FISH AND GAME; AMENDING CHAPTER 5, TITLE 36, IDAHO CODE, BY THE ADDITION OF A NEW SECTION 36 - 506, IDAHO CODE, TO PROVIDE FOR THE SALVAGE OF CERTAIN ANIMALS UNINTENTIONALLY STRUCK AND KILLED BY A VEHICLE ON A ROADWAY, TO PROVIDE THAT CERTAIN SEVERELY INJURED ANIMALS MAY BE DIS- PATCHED, TO PROVIDE REPORTING REQUIREMENTS AND TO PROVIDE EXCEPTIONS TO APPLICABILITY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Chapter 5, Title 36, Idaho Code, be, and the same is hereby amended by the addition thereto of a NEW SECTION , to be known and des- ignated as Section 36 - 506, Idaho Code, and to read as follows: 36 - 506. WILDLIFE STRUCK WITH VEHICLE - - DISPATCH - - SALVAGE. (1) In the event a person unintentionally strikes and kills a big game animal, up- land game animal, upland game bird, furbearing animal, predatory wildlife or unprotected wildlife on a roadway with a vehicle, a person may salvage the animal. (2) In the event a person unintentionally strikes a big game animal, up- land game animal, upland game bird, furbearing animal, predatory wildlife or unprotected wildlife on a roadway with a vehicle, leaving the animal se- verely injured, a person may immediately thereafter, in a safe and humane manner, dispatch the severely injured animal and may salvage the animal. (3) Within twenty - four (24) hours of the incident in either subsection (1) or (2) of this section, the person shall report the incident to the de- partment of fish and game and, within seventy - two (72) hours of the incident, shall obtain a salvage permit from the department at no cost. The follow- ing wildlife must also be presented to the nearest fish and game office to satisfy mandatory check and reporting requirements: Moose, mountain goat, bighorn sheep, mountain lion, black bear, wolf, bobcat and river otter. (4) The provisions of this section do not apply to protected nongame wildlife, threatened or endangered species, migratory birds including wa- terfowl, and other wildlife species not lawfully hunted or trapped.
+
+Approved March 14, 2018
+
+C. 76 2018 IDAHO SESSION LAWS 171
