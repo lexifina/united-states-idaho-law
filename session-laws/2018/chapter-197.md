@@ -1,0 +1,31 @@
+# 2018 Session Laws, Chapter 197 (H.B. No. 580)
+
+CHAPTER 197 (H.B. No. 580) AN ACT RELATING TO EDUCATION; REPEALING SECTION 4, CHAPTER 252, LAWS OF 2014, RE- LATING TO THE REPEAL OF SECTION 33 - 507, IDAHO CODE; REPEALING SECTION 5, CHAPTER 252, LAWS OF 2014, RELATING TO THE REPEAL OF SECTION 33 - 514A, IDAHO CODE; REPEALING SECTION 6, CHAPTER 252, LAWS OF 2014, RELATING TO THE REPEAL OF SECTION 33 - 5204, IDAHO CODE; REPEALING SECTION 7, CHAPTER 252, LAWS OF 2014, RELATING TO THE ENACTMENT OF A NEW SECTION 33 - 507, IDAHO CODE; REPEALING SECTION 8, CHAPTER 252, LAWS OF 2014, RELATING TO THE ENACTMENT OF A NEW SECTION 33 - 514A, IDAHO CODE; REPEALING SEC- TION 9, CHAPTER 252, LAWS OF 2014, RELATING TO THE ENACTMENT OF A NEW SECTION 33 - 5204, IDAHO CODE; REPEALING SECTION 10, CHAPTER 252, LAWS OF 2014, RELATING TO AN EFFECTIVE DATE; REPEALING SECTION 71, CHAPTER 141, LAWS OF 2015, RELATING TO THE AMENDMENT OF THE NEW SECTION 33 - 5204, IDAHO CODE; REPEALING SECTION 198, CHAPTER 141, LAWS OF 2015, RELATING TO AN EFFECTIVE DATE; REPEALING SECTION 4, CHAPTER 271, LAWS OF 2016, RELATING TO THE AMENDMENT OF THE NEW SECTION 33 - 5204, IDAHO CODE; AND REPEALING SECTION 14, CHAPTER 271, LAWS OF 2016, RELATING TO AN EFFEC- TIVE DATE.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 4, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 2. That Section 5, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 3. That Section 6, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 4. That Section 7, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 5. That Section 8, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 6. That Section 9, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 7. That Section 10, Chapter 252, Laws of 2014, be, and the same is hereby repealed.
+
+SECTION 8. That Section 71, Chapter 141, Laws of 2015, be, and the same is hereby repealed.
+
+SECTION 9. That Section 198, Chapter 141, Laws of 2015, be, and the same is hereby repealed.
+
+SECTION 10. That Section 4, Chapter 271, Laws of 2016, be, and the same is hereby repealed.
+
+SECTION 11. That Section 14, Chapter 271, Laws of 2016, be, and the same is hereby repealed.
+
+Approved March 20, 2018
+
+C. 198 2018 IDAHO SESSION LAWS 445
