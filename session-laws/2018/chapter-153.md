@@ -1,0 +1,9 @@
+# 2018 Session Laws, Chapter 153 (S.B. No. 1207, As Amended)
+
+CHAPTER 153 (S.B. No. 1207, As Amended) AN ACT RELATING TO THE SEED INDEMNITY FUND LAW; AMENDING SECTION 22 - 5117, IDAHO CODE, TO PROVIDE THAT THE DIRECTOR OF THE IDAHO STATE DEPARTMENT OF AGRICULTURE MAY DENY THE ISSUANCE OF A LICENSE OR RENEWAL BASED ON SPEC- IFIED CRITERIA AND AFTER A PUBLIC HEARING AND TO PROVIDE FOR JUDICIAL REVIEW OF FINAL DETERMINATIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 22 - 5117, Idaho Code, be, and the same is hereby amended to read as follows: 22 - 5117. LICENSE DENIAL. (1) Any seed buyer against whose bond a claim has been ordered collected or has actually been collected shall not be li- censed by the department for a period of three (3) years from the date of such order or collection. License denial may be waived if the person can show, to the satisfaction of the director, that full settlement of all claims against the bond have been made. Full settlement does not include seed indemnity fund settlements. A change in a person's business name shall not absolve any unsettled claim against that person's prior bond. (2) The director may deny the issuance or renewal of a license to an ap- plicant after a public hearing and based on the following criteria: (a) The applicant failed or refused to make prior claimants whole due to a previous failure; (b) The applicant misrepresented material facts in the application for a license; (c) The industry required to pay into the seed indemnity fund presents relevant objections; or (d) Any material fact provided by a seed producer that demonstrates li- cense denial would serve the best interest of the public. (3) Any person adversely affected by the director's final determina- tion may secure judicial review as prescribed under the provisions of chap- ter 52, title 67, Idaho Code.
+
+Approved March 20, 2018
