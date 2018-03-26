@@ -1,0 +1,11 @@
+# 2018 Session Laws, Chapter 284 (S.B. No. 1225)
+
+CHAPTER 284 (S.B. No. 1225) AN ACT RELATING TO CIVIL ACTIONS; AMENDING SECTION 10 - 1111, IDAHO CODE, TO PROVIDE FOR ORDERS RENEWING JUDGMENT, TO PROVIDE FOR LIENS THAT ARE CONTINUED, TO PROVIDE FOR HOW ENTRY OF AN ORDER RENEWING JUDGMENT AFFECTS A CERTAIN DATE, THE PRIORITY OF COLLECTION AND THE TIME LIMITATION AND TO CLARIFY A PROVISION REGARDING THE MANNER OF ENFORCEMENT OF THE ORIGINAL JUDG- MENT.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 10 - 1111, Idaho Code, be, and the same is hereby amended to read as follows: 10 - 1111. RENEWAL OF ORDERS RENEWING JUDGMENT - - LIEN. (1) Unless the judgment has been satisfied, at any time prior to the expiration of the lien created by section 10 - 1110, Idaho Code, or any renewal thereof, the court that entered the judgment, other than a judgment for child support, may, upon motion, renew such judgment by entry of an order renewing judgment . The renewed order renewing judgment may be recorded in the same manner as the original judgment, and the lien established or continued thereby shall continue for ten (10) years from the date of the renewed order renewing judgment. Entry of an order renewing judgment maintains both the date of the original judgment and the priority of collection thereof, and it begins anew the time limitation for an action upon a judgment set forth in section 5 - 215, Idaho Code. (2) Unless the judgment has been satisfied, and prior to the expiration of the lien created in section 10 - 1110, Idaho Code, or any renewal thereof, a court that has entered a judgment for child support may, upon motion, renew such judgment by entry of an order renewing judgment . The renewed entry of an order renewing judgment may be enforced in shall not affect the same manner as of enforcement of the original judgment, and the lien established or con- tinued thereby shall continue for ten (10) years from the date of the renewed order renewing judgment. Entry of an order renewing judgment maintains both the date of the original judgment and the priority of collection thereof, and it begins anew the time limitation for an action upon a judgment set forth in section 5 - 215, Idaho Code.
+
+Approved March 26, 2018
+
+673 IDAHO SESSION LAWS C. 285 2018
