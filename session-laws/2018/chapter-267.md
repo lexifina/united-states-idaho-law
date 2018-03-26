@@ -1,0 +1,19 @@
+# 2018 Session Laws, Chapter 267 (H.B. No. 668)
+
+CHAPTER 267 (H.B. No. 668) AN ACT RELATING TO THE APPROPRIATION TO THE SUPREME COURT FOR FISCAL YEAR 2019; AP- PROPRIATING MONEYS TO THE SUPREME COURT FOR FISCAL YEAR 2019; EXEMPT- ING THE APPROPRIATION FROM OBJECT AND PROGRAM TRANSFER LIMITATIONS; AND PROVIDING LEGISLATIVE INTENT REGARDING RETIREMENT CONTRIBUTIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Supreme Court the fol- lowing amounts to be expended according to the designated programs and ex- pense classes from the listed funds for the period July 1, 2018, through June 30, 2019:
+
+C. 267 2018 IDAHO SESSION LAWS 640 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. COURT OPERATIONS: A. SUPREME COURT: FROM: General Fund $5,889,500 $1,417,400 $225,600 $7,532,500 Miscellaneous Revenue Fund 318,500 318,500 Federal Grant Fund 345,100 1,432,800 0 1,777,900 TOTAL $6,234,600 $3,168,700 $225,600 $9,628,900 B. COURT OF APPEALS: FROM: General Fund $2,185,000 $51,800 $2,236,800 C. DISTRICT COURTS: FROM: General Fund $15,448,900 $529,000 $15,977,900 Court Technology Fund 5,004,000 2,058,200 $3,640,000 10,702,200 Drug Court, Mental Health Court and Family Court Services Fund 1,098,400 2,567,800 3,666,200 Technology Infrastructure Stabilization Fund 0 0 3,358,000 3,358,000 TOTAL $21,551,300 $5,155,000 $6,998,000 $33,704,300 D. MAGISTRATE DIVISION: FROM: General Fund $14,953,100 $396,200 $2,500 $15,351,800 Drug Court, Mental Health Court and Family Court Services Fund 1,009,300 1,146,400 2,155,700 Guardianship Pilot Project Fund 292,800 78,300 371,100 Senior Magistrate Judges Fund 510,000 510,000 Federal Grant Fund 0 110,000 0 110,000 TOTAL $16,255,200 $2,240,900 $2,500 $18,498,600
+
+641 IDAHO SESSION LAWS C. 267 2018 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL E. WATER ADJUDICATION: FROM: General Fund $735,800 $166,300 $902,100 F. COMMUNITY - BASED SUBSTANCE ABUSE TREATMENT SERVICES: FROM: General Fund $1,826,100 $1,826,100 Substance Abuse Treatment Fund $210,000 $291,200 3,215,500 3,716,700 TOTAL $210,000 $291,200 $5,041,600 $5,542,800 G. SENIOR JUDGES: FROM: General Fund $1,181,900 $1,181,900 DIVISION TOTAL $48,353,800 $11,073,900 $7,000,500 $5,267,200 $71,695,400 II. GUARDIAN AD LITEM PROGRAM: FROM: General Fund $16,700 $1,092,500 $1,109,200 III. JUDICIAL COUNCIL: FROM: General Fund $1,800 $129,000 $130,800 GRAND TOTAL $48,372,300 $11,202,900 $7,000,500 $6,359,700 $72,935,400
+
+SECTION 2. EXEMPTIONS FROM OBJECT AND PROGRAM TRANSFER LIMITATIONS. For fiscal year 2019, the Supreme Court is hereby exempted from the provi- sions of Section 67 - 3511(1), (2) and (3), Idaho Code, allowing unlimited transfers between object codes and between programs for all moneys appropri- ated to it for the period July 1, 2018, through June 30, 2019. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+SECTION 3. RETIREMENT CONTRIBUTIONS. It is the intent of the Legisla- ture that, of the amount appropriated in Section 1 of this act from the Gen- eral Fund for the state's share of retirement contribution remittances to the Judges' Retirement Fund for justices' and judges' retirement benefits pursuant to Section 1 - 2004(2), Idaho Code, those amounts that are uncommit- ted shall be transferred monthly into operating expenditures and then paid
+
+C. 268 2018 IDAHO SESSION LAWS 642 by the Supreme Court into the Judges' Retirement Fund. Savings accrue when a position otherwise subject to payroll deductions is filled by a justice or judge who is exempt from employer and employee contributions because of twenty (20) or more years of service.
+
+Approved March 26, 2018
