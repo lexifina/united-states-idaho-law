@@ -1,0 +1,17 @@
+# 2018 Session Laws, Chapter 279 (H.B. No. 686)
+
+CHAPTER 279 (H.B. No. 686) AN ACT RELATING TO THE APPROPRIATION TO THE STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO FOR SPECIAL PROGRAMS FOR FISCAL YEAR 2019; APPROPRIATING MONEYS TO THE STATE BOARD OF EDUCATION AND THE BOARD OF REGENTS OF THE UNIVERSITY OF IDAHO FOR SPECIAL PROGRAMS FOR FISCAL YEAR 2019; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVA- LENT POSITIONS; AND PROVIDING LEGISLATIVE INTENT FOR THE OPPORTUNITY SCHOLARSHIP PROGRAM ACCOUNT.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the State Board of Education and the Board of Regents of the University of Idaho for Special Programs the following amounts to be expended according to the designated programs and expense classes from the listed funds for the period July 1, 2018, through June 30, 2019: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. FOREST UTILIZATION RESEARCH: FROM: General Fund $1,121,800 $159,300 $1,281,100 II. GEOLOGICAL SURVEY: FROM: General Fund $1,052,100 $33,000 $1,085,100 III. SCHOLARSHIPS AND GRANTS: FROM: General Fund $67,000 $15,163,300 $15,230,300
+
+663 IDAHO SESSION LAWS C. 279 2018 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL Miscellaneous Revenue Fund 1,000,000 1,000,000 Federal Grant Fund 19,000 $1,000 3,104,600 3,124,600 TOTAL $86,000 $1,000 $19,267,900 $19,354,900 IV. MUSEUM OF NATURAL HISTORY: FROM: General Fund $599,400 $16,800 $616,200 V. SMALL BUSINESS DEVELOPMENT CENTERS: FROM: General Fund $661,300 $8,000 $3,700 $673,000 VI. TECHHELP: FROM: General Fund $341,700 $14,800 $356,500 GRAND TOTAL $3,862,300 $232,900 $3,700 $19,267,900 $23,366,800
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, each of the programs in the State Board of Education and the Board of Regents of the University of Idaho specified in this section is authorized no more than the number of full - time equivalent positions shown at any point during the period July 1, 2018, through June 30, 2019, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized. Forest Utilization Research . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11.68 Geological Survey . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12.28 Scholarships and Grants . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1.35 Museum of Natural History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8.20 Small Business Development Centers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8.83 TechHelp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3.25
+
+SECTION 3. OPPORTUNITY SCHOLARSHIP PROGRAM ACCOUNT. Moneys appropri- ated from the General Fund to the Scholarship and Grants Program for the pe- riod July 1, 2017, to June 30, 2018, that are unexpended and unencumbered on June 30, 2018, are hereby appropriated and shall be transferred by the State Controller to the Opportunity Scholarship Program Account created in Sec- tion 33 - 4303, Idaho Code.
+
+Approved March 26, 2018
+
+C. 280 2018 IDAHO SESSION LAWS 664
