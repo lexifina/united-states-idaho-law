@@ -1,0 +1,15 @@
+# 2018 Session Laws, Chapter 351 (H.B. No. 675)
+
+CHAPTER 351 (H.B. No. 675) AN ACT RELATING TO TAXES; PROVIDING LEGISLATIVE INTENT REGARDING THE ANTICIPATED SALES TAX REVENUE INCREASE FROM CERTAIN INTERNET SALES; AMENDING SEC- TION 63 - 3029L, IDAHO CODE, AS ADDED IN SECTION 6 OF HOUSE BILL NO. 463, AS ENACTED BY THE SECOND REGULAR SESSION OF THE SIXTY - FOURTH IDAHO LEG- ISLATURE, TO INCREASE THE CHILD TAX CREDIT; AND DECLARING AN EMERGENCY AND PROVIDING RETROACTIVE APPLICATION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. LEGISLATIVE INTENT. It is the intent of the Legislature to apply the anticipated sales tax revenue increase resulting from the passage by the Second Regular Session of the Sixty - Fourth Idaho Legislature of House Bill No. 578, regarding the collection of Idaho sales tax on certain sales by out - of - state retailers to Idaho residents, toward providing income tax relief for Idaho families from the general fund.
+
+SECTION 2. That Section 63 - 3029L, Idaho Code, as added in Section 6 of House Bill No. 463, as enacted by the Second Regular Session of the Sixty - fourth Idaho Legislature, be, and the same is hereby amended to read as fol- lows: 63 - 3029L. CHILD TAX CREDIT. (1) For taxable years beginning on or af- ter January 1, 2018, and before January 1, 2026, there shall be allowed to a taxpayer a nonrefundable credit against the tax imposed by this chapter in the amount of one two hundred thirty five dollars ($ 130 205 ) with respect to each qualifying child of the taxpayer. For purposes of this section, the term "qualifying child" has the meaning as defined in section 24(c) of the Internal Revenue Code. In no event shall more than one (1) taxpayer be al- lowed this credit for the same qualifying child. (2) In the case of divorced parents or parents who do not live together, if the qualifying child is in the custody of one (1) or both of the child's parents for more than one - half of a calendar year, such child is the qualify- ing child of the custodial parent for the taxable year beginning during such calendar year. However, the child may be the qualifying child of the noncus- todial parent if either of the following requirements are met: (a) A court of competent jurisdiction has unconditionally awarded, in writing, the noncustodial parent the tax credit authorized under this section and the noncustodial parent attaches a copy of the court order to the noncustodial parent's income tax return for the taxable year; or (b) The custodial parent signs a written declaration that such custo- dial parent will not claim the credit of this section with respect to such child for any taxable year beginning in such calendar year and the noncustodial parent attaches such written declaration to the noncusto- dial parent's income tax return for the taxable year beginning during such calendar year.
+
+843 IDAHO SESSION LAWS C. 352 2018
+
+SECTION 3. An emergency existing therefor, which emergency is hereby declared to exist, this act shall be in full force and effect on and after its passage and approval, and retroactively to January 1, 2018.
+
+Approved March 28, 2018
