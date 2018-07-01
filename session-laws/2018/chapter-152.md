@@ -1,0 +1,9 @@
+# 2018 Session Laws, Chapter 152 (H.B. No. 592)
+
+CHAPTER 152 (H.B. No. 592) AN ACT RELATING TO THE SALES AND USE TAX; AMENDING SECTION 63 - 3622BB, IDAHO CODE, TO PROVIDE A CORRECT NAME FOR THE IDAHO NATIONAL LABORATORY, TO REVISE THE SALES AND USE TAX EXEMPTION FOR FACILITIES USED BY THE UNITED STATES OR ONE OF ITS MANAGEMENT AND OPERATING CONTRACTORS FOR RESEARCH AND DEVEL- OPMENT ACTIVITIES AT THE IDAHO NATIONAL LABORATORY AND TO PROVIDE FOR RULES BY THE STATE TAX COMMISSION.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 63 - 3622BB, Idaho Code, be, and the same is hereby amended to read as follows: 63 - 3622BB. RESEARCH AND DEVELOPMENT AT THE INEEL IDAHO NATIONAL LABO- RATORY . There is exempted from the taxes imposed by this chapter , : (1) t T he sale or use of that property primarily or directly used or consumed in connection with research, development, experimental and test- ing activities, when exclusively financed by the United States in connec- tion with the Idaho national engineering and environmental laboratory and any successor thereto. (2) If a facility is used by the United States or one (1) of its manage- ment and operating contractors for research and development activities at the Idaho national laboratory and also is used by a person or persons in addi- tion to the United States or one (1) of its management and operating contrac- tors, there is exempted from the taxes imposed by this chapter a percentage of each sale or use of tangible personal property used or consumed at or for the benefit of the facility in the amount that the research and development activities of the United States or its management and operating contractors bear to the total use of the facility by all persons. The state tax commis- sion shall adopt rules to govern the procedures for the calculation, verifi- cation and documentation of this allocation. Law without signature.
+
+C. 153 2018 IDAHO SESSION LAWS 311
