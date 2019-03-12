@@ -1,0 +1,11 @@
+# 2019 Session Laws, Chapter 74 (H.B. No. 73)
+
+CHAPTER 74 (H.B. No. 73) AN ACT RELATING TO THE DIVISION OF FINANCIAL MANAGEMENT; AMENDING SECTION 67 - 5202, IDAHO CODE, TO ESTABLISH THE OFFICE OF THE ADMINISTRATIVE RULES COORDI- NATOR IN THE DIVISION OF FINANCIAL MANAGEMENT, TO PROVIDE THAT THE COOR- DINATOR SHALL BE APPOINTED BY AND SERVE AT THE PLEASURE OF THE ADMINIS- TRATOR OF THE DIVISION OF FINANCIAL MANAGEMENT, TO REMOVE OBSOLETE LAN- GUAGE, AND TO MAKE TECHNICAL CORRECTIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. That Section 67 - 5202, Idaho Code, be, and the same is hereby amended to read as follows: 67 - 5202. OFFICE OF THE ADMINISTRATIVE RULES COORDINATOR. (1) There is hereby established the office of the administrative rules coordinator in the department division of administration financial management . The coordina- tor shall be a nonclassified employee and shall be appointed by and serve at the pleasure of the director administrator of the department division of administration financial management . All other employees of the office of the administrative rules employed on July 1, 1996, shall be classified em- ployees, but upon their termination their positions and any positions va- cant upon July 1, 1996, coordinator shall be nonclassified positions , and any persons employed to fill positions in the office of the administrative rules coordinator thereafter shall be exempt from the provisions of chapter 53, title 67, Idaho Code. (2) The coordinator shall have the authority to make clerical revisions or to correct manifest typographical or grammatical errors to both proposed and existing rules that do not alter the sense, meaning or effect of such rules. (3) The coordinator shall receive all notices and rules required in this chapter to be published in the bulletin or the administrative code. The coordinator shall prescribe a uniform style, form, and numbering system which shall apply to all rules adopted by all agencies. The coordinator shall review all submitted rules for style, form, and numbering , and may return a rule that is not in proper style, form, or number.
+
+Approved March 12, 2019
+
+174 IDAHO SESSION LAWS C. 75 2019
