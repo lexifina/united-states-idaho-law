@@ -1,0 +1,19 @@
+# 2019 Session Laws, Chapter 229 (H.B. No. 256)
+
+CHAPTER 229 (H.B. No. 256) AN ACT RELATING TO THE APPROPRIATION TO THE DEPARTMENT OF WATER RESOURCES FOR FISCAL YEAR 2020; APPROPRIATING MONEYS TO THE DEPARTMENT OF WATER RESOURCES FOR FISCAL YEAR 2020; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; APPROPRIATING AND TRANSFERRING MON- EYS FROM THE REVOLVING DEVELOPMENT FUND TO THE AQUIFER PLANNING AND MANAGEMENT FUND; AND TRANSFERRING MONEYS FROM THE GENERAL FUND TO THE SECONDARY AQUIFER PLANNING, MANAGEMENT AND IMPLEMENTATION FUND.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Water Resources the following amounts to be expended according to the designated programs and expense classes from the listed funds for the period July 1, 2019, through June 30, 2020: FOR FOR FOR FOR TRUSTEE AND FOR PERSONNEL OPERATING CAPITAL BENEFIT LUMP COSTS EXPENDITURES OUTLAY PAYMENTS SUM TOTAL I. MANAGEMENT AND SUPPORT SERVICES: FROM: General Fund $1,012,000 $779,000 $165,000 $1,956,000 Indirect Cost Recovery Fund 514,100 162,300 14,200 690,600 Technology Infrastructure Stabilization Fund 177,800 145,000 322,800 Water Administration Fund 53,100 22,100 75,200 Miscellaneous Revenue Fund 0 169,100 0 169,100 TOTAL $1,579,200 $1,310,300 $324,200 $3,213,700 II. PLANNING AND TECHNICAL SERVICES: FROM: General Fund $2,882,500 $735,400 $908,500 $5,000,000 $9,526,400 Indirect Cost Recovery Fund 16,600 16,600 Aquifer Planning and Management Fund 986,200 454,600 1,440,800 Miscellaneous Revenue Fund 164,600 164,600 Federal Grant Fund 313,900 833,300 0 0 1,147,200 TOTAL $4,182,600 $2,204,500 $908,500 $5,000,000 $12,295,600
+
+C. 229 2019 IDAHO SESSION LAWS 715 FOR FOR FOR FOR TRUSTEE AND FOR PERSONNEL OPERATING CAPITAL BENEFIT LUMP COSTS EXPENDITURES OUTLAY PAYMENTS SUM TOTAL III. WATER MANAGEMENT: FROM: General Fund $5,464,300 $2,158,600 $12,700 $7,635,600 Indirect Cost Recovery Fund 7,400 7,400 Water Administration Fund 1,286,800 233,900 10,000 1,530,700 Miscellaneous Revenue Fund 889,900 307,800 1,197,700 Federal Grant Fund 230,400 342,200 0 572,600 TOTAL $7,871,400 $3,049,900 $22,700 $10,944,000 IV. NORTHERN IDAHO ADJUDICATION: FROM: General Fund $355,000 $185,700 $540,700 Northern Idaho Adjudication Fund 0 38,000 38,000 TOTAL $355,000 $223,700 $578,700 GRAND TOTAL $13,988,200 $6,788,400 $346,900 $908,500 $5,000,000 $27,032,000
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Department of Water Resources is authorized no more than one hundred sixty - three (163.00) full - time equivalent positions at any point during the period July 1, 2019, through June 30, 2020, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. CASH TRANSFER FOR AQUIFER MONITORING, MEASUREMENT, AND MOD- ELING. There is hereby appropriated to the Department of Water Resources and the State Controller shall transfer $716,000 from the Revolving Development Fund to the Aquifer Planning and Management Fund on July 1, 2019, or as soon thereafter as practicable, for the period July 1, 2019, through June 30, 2020, to be used for aquifer monitoring, measurement, and modeling.
+
+SECTION 4. CASH TRANSFER FOR AQUIFER MANAGEMENT. Of the amount appro- priated to the Department of Water Resources in Section 1 of this act for the Planning and Technical Services Program from the General Fund for lump sum, the State Controller shall transfer $5,000,000 to the Secondary Aquifer Planning, Management and Implementation Fund on July 1, 2019, or as soon thereafter as practicable, for the period July 1, 2019, through June 30, 2020, to be used for aquifer recharge and management.
+
+Approved March 26, 2019
+
+716 IDAHO SESSION LAWS C. 230 2019
