@@ -1,0 +1,23 @@
+# 2019 Session Laws, Chapter 228 (H.B. No. 255)
+
+CHAPTER 228 (H.B. No. 255) AN ACT RELATING TO THE APPROPRIATION TO THE LEGISLATIVE BRANCH FOR FISCAL YEAR 2020; APPROPRIATING MONEYS TO THE LEGISLATIVE BRANCH FOR THE LEG- ISLATIVE SERVICES OFFICE AND THE OFFICE OF PERFORMANCE EVALUATIONS FOR FISCAL YEAR 2020; PROVIDING REAPPROPRIATION AUTHORITY FOR THE PROFESSIONAL SERVICES FUND; PROVIDING REAPPROPRIATION AUTHORITY FOR THE TECHNOLOGY INFRASTRUCTURE STABILIZATION FUND; PROVIDING REAPPRO- PRIATION AUTHORITY FOR THE REDISTRICTING COMMISSION; EXEMPTING THE APPROPRIATION TO THE LEGISLATIVE SERVICES OFFICE FROM OBJECT TRANSFER LIMITATIONS; AND EXEMPTING THE APPROPRIATION TO THE OFFICE OF PERFOR- MANCE EVALUATIONS FROM OBJECT TRANSFER LIMITATIONS.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Legislative Branch the following amounts to be expended according to the designated programs and expense classes from the listed funds for the period July 1, 2019, through June 30, 2020: FOR FOR FOR PERSONNEL OPERATING CAPITAL COSTS EXPENDITURES OUTLAY TOTAL I. LEGISLATIVE SERVICES OFFICE: FROM: General Fund $5,237,600 $226,000 $11,600 $5,475,200 Miscellaneous Revenue Fund 142,500 524,000 666,500 Legislative Capitol Facilities Fund 440,000 440,000 Professional Services Fund 1,430,500 104,600 6,800 1,541,900 TOTAL $6,810,600 $1,294,600 $18,400 $8,123,600 II. OFFICE OF PERFORMANCE EVALUATIONS: FROM: General Fund $881,600 $67,700 $2,800 $952,100 GRAND TOTAL $7,692,200 $1,362,300 $21,200 $9,075,700
+
+SECTION 2. REAPPROPRIATION AUTHORITY FOR THE PROFESSIONAL SERVICES FUND. There is hereby reappropriated to the Legislative Services Office any unexpended and unencumbered balances appropriated or reappropriated to the Legislative Services Office from the Professional Services Fund for fiscal year 2019, in an amount not to exceed $650,000 in personnel costs from the Professional Services Fund, to be used for nonrecurring expenditures for the period July 1, 2019, through June 30, 2020.
+
+C. 228 2019 IDAHO SESSION LAWS 713
+
+SECTION 3. REAPPROPRIATION AUTHORITY FOR THE TECHNOLOGY INFRASTRUC- TURE STABILIZATION FUND. There is hereby reappropriated to the Legislative Services Office any unexpended and unencumbered balances appropriated to the Legislative Services Office from the Technology Infrastructure Stabi- lization Fund for fiscal year 2019 to be used for nonrecurring expenditures for the period July 1, 2019, through June 30, 2020.
+
+SECTION 4. REAPPROPRIATION AUTHORITY FOR THE REDISTRICTING COMMIS- SION. There is hereby reappropriated to the Redistricting Commission any unexpended and unencumbered balances appropriated to the Redistricting Commission from the General Fund for fiscal year 2019 to be used for nonre- curring expenditures for the period July 1, 2019, through June 30, 2020. The reappropriation authority from the General Fund granted in this section shall be subject to the following provisions:(1) If the unexpended and unencumbered balance in the General Fund on June 30, 2019, is zero, the reappropriation from the General Fund in this section is hereby declared to be null and void; and (2) If the unexpended and unencumbered balance in the General Fund on June 30, 2019, is greater than zero but less than the total General Fund reappropriation authority granted to all state agencies, the amount reappropriated in this section shall be in proportion to the reappropriation that this agency bears in relation to the total General Fund reappropriation authority granted to all state agencies.
+
+SECTION 5. EXEMPTIONS FROM OBJECT TRANSFER LIMITATIONS FOR THE LEG- ISLATIVE SERVICES OFFICE. For fiscal year 2020, the Legislative Services Office is hereby exempted from the provisions of Section 67 - 3511(1) and (3), Idaho Code, allowing unlimited transfers between object codes for all moneys appropriated to it for the period July 1, 2019, through June 30, 2020. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+SECTION 6. EXEMPTIONS FROM OBJECT TRANSFER LIMITATIONS FOR THE OFFICE OF PERFORMANCE EVALUATIONS. For fiscal year 2020, the Office of Performance Evaluations is hereby exempted from the provisions of Section 67 - 3511(1) and (3), Idaho Code, allowing unlimited transfers between object codes for all moneys appropriated to it for the period July 1, 2019, through June 30, 2020. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+Approved March 26, 2019
+
+714 IDAHO SESSION LAWS C. 229 2019
