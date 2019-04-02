@@ -1,0 +1,21 @@
+# 2019 Session Laws, Chapter 275 (H.B. No. 254)
+
+CHAPTER 275 (H.B. No. 254) AN ACT RELATING TO THE APPROPRIATION TO THE DEPARTMENT OF PARKS AND RECREATION FOR FISCAL YEAR 2020; APPROPRIATING MONEYS TO THE DEPARTMENT OF PARKS AND RECREATION FOR FISCAL YEAR 2020; LIMITING THE NUMBER OF AUTHORIZED FULL - TIME EQUIVALENT POSITIONS; EXEMPTING THE APPROPRIATION FROM PRO- GRAM TRANSFER LIMITATIONS; AND PROVIDING REAPPROPRIATION AUTHORITY.
+
+Be It Enacted by the Legislature of the State of Idaho:
+
+SECTION 1. There is hereby appropriated to the Department of Parks and Recreation the following amounts to be expended according to the designated programs and expense classes from the listed funds for the period July 1, 2019, through June 30, 2020: FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL I. MANAGEMENT SERVICES: FROM: General Fund $394,300 $279,500 $673,800 Indirect Cost Recovery Fund 251,600 197,200 448,800 Parks and Recreation Fund 1,522,300 1,035,100 $84,300 $290,000 2,931,700 Recreational Fuels Fund 655,100 88,000 2,221,800 2,964,900
+
+808 IDAHO SESSION LAWS C. 275 2019 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL Parks and Recreation Registration Fund 334,400 145,100 8,650,000 9,129,500 Miscellaneous Revenue Fund 15,600 15,600 Federal Grant Fund 0 2,600 0 2,600,000 2,602,600 TOTAL $3,157,700 $1,763,100 $84,300 $13,761,800 $18,766,900 II. PARK OPERATIONS: FROM: General Fund $2,159,400 $600,700 $2,760,100 Indirect Cost Recovery Fund 2,400 2,400 Parks and Recreation Fund 4,931,000 1,584,800 $551,200 7,067,000 Recreational Fuels Fund 227,800 244,600 671,000 1,143,400 Parks and Recreation Registration Fund 868,500 801,300 194,500 $200,000 2,064,300 Miscellaneous Revenue Fund 19,400 76,500 95,900 Public Recreation Enterprise Fund 806,700 1,289,000 26,000 2,121,700 Parks and Recreation Expendable Trust Fund 506,500 405,600 912,100 Federal Grant Fund 1,064,100 628,600 310,000 1,227,500 3,230,200 TOTAL $10,583,400 $5,633,500 $1,752,700 $1,427,500 $19,397,100 III. CAPITAL DEVELOPMENT: FROM: General Fund $300,000 $300,000 Parks and Recreation Fund 1,060,000 1,060,000 Recreational Fuels Fund 1,835,000 1,835,000 Parks and Recreation Registration Fund 1,325,000 1,325,000 Public Recreation Enterprise Fund 200,000 200,000
+
+C. 275 2019 IDAHO SESSION LAWS 809 FOR FOR FOR FOR TRUSTEE AND PERSONNEL OPERATING CAPITAL BENEFIT COSTS EXPENDITURES OUTLAY PAYMENTS TOTAL Parks and Recreation Expendable Trust Fund 600,000 600,000 Federal Grant Fund 657,000 657,000 TOTAL $5,977,000 $5,977,000 GRAND TOTAL $13,741,100 $7,396,600 $7,814,000 $15,189,300 $44,141,000
+
+SECTION 2. FTP AUTHORIZATION. In accordance with Section 67 - 3519, Idaho Code, the Department of Parks and Recreation is authorized no more than one hundred fifty - eight and thirty - nine hundredths (158.39) full - time equivalent positions at any point during the period July 1, 2019, through June 30, 2020, unless specifically authorized by the Governor. The Joint Finance - Appropriations Committee will be notified promptly of any increased positions so authorized.
+
+SECTION 3. EXEMPTIONS FROM PROGRAM TRANSFER LIMITATIONS. Notwith- standing the provisions of Section 67 - 3511(2), Idaho Code, trustee and benefit payments appropriated for grants in the Management Services Program may be transferred to capital outlay in the Capital Development Program or to capital outlay in the Park Operations Program to reflect grants awarded to the Department of Parks and Recreation for the period July 1, 2019, through June 30, 2020. Legislative appropriations shall not be transferred from one fund to another fund unless expressly approved by the Legislature.
+
+SECTION 4. REAPPROPRIATION AUTHORITY. There is hereby reappropriated to the Department of Parks and Recreation any unexpended and unencumbered balances appropriated or reappropriated to the Department of Parks and Recreation for the Capital Development Program for fiscal year 2019 to be used for nonrecurring expenditures in the Capital Development Program for the period July 1, 2019, through June 30, 2020.
+
+Approved April 2, 2019
+
+810 IDAHO SESSION LAWS C. 276 2019
