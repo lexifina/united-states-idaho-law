@@ -1,0 +1,7 @@
+# Rule 54. Guardianships and Conservatorships Every individual seeking appointment as a guardian or conservator shall file with the court a certificate of completion of the Supreme Court's online training course prior to the issuance of permanent letters of guardianship or conservatorship. The Supreme Court may charge a $25.00 fee to participants to cover the cost of furnishing this training. This fee shall be deposited in the guardianship pilot project fund as provided in section 31-3201 G, Idaho Code. Completion of the course or fees may be waived by the court. (Adopted April 27, 2011, effective August 1, 2011; Amended September 7, 2011, effective September 15, 2011; Amended April 12, 2020, effective July 1, 2020.) Printer-friendly version
+
+Every individual seeking appointment as a guardian or conservator shall file with the court a certificate of completion of the Supreme Court's online training course prior to the issuance of permanent letters of guardianship or conservatorship. The Supreme Court may charge a $25.00 fee to participants to cover the cost of furnishing this training. This fee shall be deposited in the guardianship pilot project fund as provided in section 31-3201 G, Idaho Code. Completion of the course or fees may be waived by the court.
+
+(Adopted April 27, 2011, effective August 1, 2011; Amended September 7, 2011, effective September 15, 2011; Amended April 12, 2020, effective July 1, 2020.)
+
+Printer-friendly version
