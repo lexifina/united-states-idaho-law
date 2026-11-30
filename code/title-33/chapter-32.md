@@ -1,0 +1,3 @@
+# Idaho Code Title 33, Chapter 32
+
+TITLE 33 EDUCATION CHAPTER 32 SOUTHERN IDAHO COLLEGE OF EDUCATION 33 - 3202. TITLE TO PROPERTY. All the rights, powers, duties, and title to real estate or personal property belonging to or vested in said Southern Idaho College of Education are hereby vested in the state board of land com- missioners and their successors in office with full power vested in the state board of land commissioners to lease or sell such property in their name and in the name of the state of Idaho. [33 - 3202, added 1957, ch. 30, sec. 2, p. 46.] 33 - 3207. CONFLICT. All statues and laws of the state of Idaho that may conflict with this act shall be inapplicable. [33 - 3207, added 1957, ch. 30, sec. 7, p. 46.]
