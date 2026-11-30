@@ -1,0 +1,3 @@
+# Idaho Code Title 67, Chapter 86
+
+TITLE 67 STATE GOVERNMENT AND STATE AFFAIRS CHAPTER 86 LEWIS AND CLARK TRAIL COMMITTEE 67 - 8601. GOVERNOR'S IDAHO LEWIS AND CLARK TRAIL COMMITTEE FUND. There is hereby created the governor's Idaho Lewis and Clark trail committee fund in the state treasury. Moneys in the fund may consist of donations, ticket sale proceeds, contributions, appropriations, grants, gifts, bequests or other sources and shall be utilized in support of the efforts of the advisory board to preserve the Lewis and Clark trail. [67 - 8601, added 1998, ch. 314, sec. 1, p. 1037; am. 2011, ch. 87, sec. 1, p. 183.]
