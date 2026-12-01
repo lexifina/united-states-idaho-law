@@ -57,7 +57,7 @@ The Constitution of the State of Idaho and titles of the Idaho Statutes as a git
 | `title-0054-chapter-*/` | Idaho Statutes, Title 54: Professions, vocations, and businesses: 2 chapters (chapters 4, 6), 33 sections | 1 each | One version: the Legislature's online text, each section from its newest web capture, dated 2026-10-17 |
 | `title-0055-chapter-*/` | Idaho Statutes, Title 55: Property in general: 29 chapters (chapters 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32), 379 sections | 1 each | One version: the Legislature's online text, each section from its newest web capture, dated 2026-10-23 |
 
-That is all the law this repository holds today. This is a first build: most of the Idaho Statutes, the session laws and administrative rules are not in it, and it has no amendment history yet.
+That is all the law this repository holds today. Since 2026-11-30 it also holds session laws from 1995 (`session-laws/`), administrative rules (`administrative-code/`) and court rules (`court-rules/`); see corpus.json for how much of the Idaho Statutes is held. The statutes have no amendment history yet.
 
 ## Where the text comes from
 
